@@ -1,0 +1,864 @@
+{
+ "runs": {
+  "M1": "/Users/davidwoollard/Desktop/work/note13-order-of-things/results/main/m1",
+  "M2": "/Users/davidwoollard/Desktop/work/note13-order-of-things/results/main/m2",
+  "M3": "/Users/davidwoollard/Desktop/work/note13-order-of-things/results/main/m3"
+ },
+ "stages_executed": [
+  "M1",
+  "M2",
+  "M3"
+ ],
+ "planned_vs_executed": {
+  "M1": {
+   "planned_requests": 64,
+   "executed": 64,
+   "not_executed": []
+  },
+  "M2": {
+   "planned_requests": 64,
+   "executed": 64,
+   "not_executed": []
+  },
+  "M3": {
+   "planned_requests": 48,
+   "executed": 48,
+   "not_executed": []
+  }
+ },
+ "primary": {
+  "n_planned": 48,
+  "n_executed": 48,
+  "n_not_executed": 0,
+  "paired_accuracy_strict": {
+   "k": 48,
+   "n": 48,
+   "rate": 1.0,
+   "ci95": [
+    0.926,
+    1.0
+   ]
+  },
+  "paired_accuracy_valid_only": {
+   "k": 48,
+   "n": 48,
+   "rate": 1.0,
+   "ci95": [
+    0.926,
+    1.0
+   ]
+  },
+  "counterfactual_sensitivity": {
+   "k": 48,
+   "n": 48,
+   "rate": 1.0,
+   "ci95": [
+    0.926,
+    1.0
+   ]
+  },
+  "individual_accuracy": {
+   "k": 96,
+   "n": 96,
+   "rate": 1.0,
+   "ci95": [
+    0.9623,
+    1.0
+   ]
+  },
+  "outcomes": {
+   "both_correct": 48,
+   "both_incorrect": 0,
+   "invariant_A": 0,
+   "invariant_B": 0,
+   "incomplete": 0
+  },
+  "response_categories": {
+   "valid": 96
+  },
+  "metrics": {
+   "n_pairs": 48,
+   "n_complete": 48,
+   "counts": {
+    "both_correct": 48,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "paired_accuracy": 1.0,
+   "individual_accuracy": 1.0,
+   "counterfactual_sensitivity": 1.0,
+   "paired_accuracy_strict": 1.0,
+   "counterfactual_sensitivity_strict": 1.0,
+   "incomplete_rate": 0.0
+  },
+  "test": {
+   "H0": "paired accuracy <= 0.25",
+   "one_sided_alpha": 0.025,
+   "k": 48,
+   "n": 48,
+   "critical_k": 19,
+   "p_value": 1.262177448353619e-29,
+   "reject_H0": true,
+   "ci95": [
+    0.926,
+    1.0
+   ],
+   "n_planned": 48,
+   "complete_sample": true
+  },
+  "complete_sample": true,
+  "note": null
+ },
+ "by_kind": {
+  "rise": {
+   "n_planned": 16,
+   "n_executed": 16,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 32,
+    "n": 32,
+    "rate": 1.0,
+    "ci95": [
+     0.8911,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 16,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 32
+   },
+   "metrics": {
+    "n_pairs": 16,
+    "n_complete": 16,
+    "counts": {
+     "both_correct": 16,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  },
+  "region": {
+   "n_planned": 16,
+   "n_executed": 16,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 32,
+    "n": 32,
+    "rate": 1.0,
+    "ci95": [
+     0.8911,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 16,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 32
+   },
+   "metrics": {
+    "n_pairs": 16,
+    "n_complete": 16,
+    "counts": {
+     "both_correct": 16,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  },
+  "pulse": {
+   "n_planned": 16,
+   "n_executed": 16,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 32,
+    "n": 32,
+    "rate": 1.0,
+    "ci95": [
+     0.8911,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 16,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 32
+   },
+   "metrics": {
+    "n_pairs": 16,
+    "n_complete": 16,
+    "counts": {
+     "both_correct": 16,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  }
+ },
+ "by_anchor": {
+  "onset": {
+   "n_planned": 16,
+   "n_executed": 16,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 32,
+    "n": 32,
+    "rate": 1.0,
+    "ci95": [
+     0.8911,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 16,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 32
+   },
+   "metrics": {
+    "n_pairs": 16,
+    "n_complete": 16,
+    "counts": {
+     "both_correct": 16,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  },
+  "centre": {
+   "n_planned": 16,
+   "n_executed": 16,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 32,
+    "n": 32,
+    "rate": 1.0,
+    "ci95": [
+     0.8911,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 16,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 32
+   },
+   "metrics": {
+    "n_pairs": 16,
+    "n_complete": 16,
+    "counts": {
+     "both_correct": 16,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  },
+  "offset": {
+   "n_planned": 16,
+   "n_executed": 16,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 32,
+    "n": 32,
+    "rate": 1.0,
+    "ci95": [
+     0.8911,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 16,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 32
+   },
+   "metrics": {
+    "n_pairs": 16,
+    "n_complete": 16,
+    "counts": {
+     "both_correct": 16,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  }
+ },
+ "by_stage": {
+  "M1": {
+   "n_planned": 24,
+   "n_executed": 24,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+     0.8575,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+     0.8575,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+     0.8575,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 48,
+    "n": 48,
+    "rate": 1.0,
+    "ci95": [
+     0.926,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 24,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 48
+   },
+   "metrics": {
+    "n_pairs": 24,
+    "n_complete": 24,
+    "counts": {
+     "both_correct": 24,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  },
+  "M2": {
+   "n_planned": 24,
+   "n_executed": 24,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+     0.8575,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+     0.8575,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+     0.8575,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 48,
+    "n": 48,
+    "rate": 1.0,
+    "ci95": [
+     0.926,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 24,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 48
+   },
+   "metrics": {
+    "n_pairs": 24,
+    "n_complete": 24,
+    "counts": {
+     "both_correct": 24,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  }
+ },
+ "invariance_direction": {
+  "n": 0,
+  "side": {},
+  "colour": {},
+  "shape": {},
+  "option_position": {},
+  "mention_first": {},
+  "is_event_A_actor": {}
+ },
+ "direction_control": {
+  "M1": {
+   "n_planned": 8,
+   "n_executed": 8,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6306,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6306,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6306,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 8,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 16
+   },
+   "metrics": {
+    "n_pairs": 8,
+    "n_complete": 8,
+    "counts": {
+     "both_correct": 8,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  },
+  "M2": {
+   "n_planned": 8,
+   "n_executed": 8,
+   "n_not_executed": 0,
+   "paired_accuracy_strict": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6306,
+     1.0
+    ]
+   },
+   "paired_accuracy_valid_only": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6306,
+     1.0
+    ]
+   },
+   "counterfactual_sensitivity": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "ci95": [
+     0.6306,
+     1.0
+    ]
+   },
+   "individual_accuracy": {
+    "k": 16,
+    "n": 16,
+    "rate": 1.0,
+    "ci95": [
+     0.7941,
+     1.0
+    ]
+   },
+   "outcomes": {
+    "both_correct": 8,
+    "both_incorrect": 0,
+    "invariant_A": 0,
+    "invariant_B": 0,
+    "incomplete": 0
+   },
+   "response_categories": {
+    "valid": 16
+   },
+   "metrics": {
+    "n_pairs": 8,
+    "n_complete": 8,
+    "counts": {
+     "both_correct": 8,
+     "both_incorrect": 0,
+     "invariant_A": 0,
+     "invariant_B": 0,
+     "incomplete": 0
+    },
+    "paired_accuracy": 1.0,
+    "individual_accuracy": 1.0,
+    "counterfactual_sensitivity": 1.0,
+    "paired_accuracy_strict": 1.0,
+    "counterfactual_sensitivity_strict": 1.0,
+    "incomplete_rate": 0.0
+   }
+  }
+ },
+ "conditional_recognition": {
+  "label": "CONDITIONAL on primary-pair failure (frozen M3 rule); not a population estimate",
+  "n_executed_families": 0,
+  "items": []
+ },
+ "image_control": {
+  "label": "exploratory: identical input for both pair members; 'accuracy' is undefined",
+  "n_executed": 48,
+  "n_planned": 48,
+  "categories": {
+   "valid": 48
+  },
+  "named_lead_object": {
+   "k": 36,
+   "n": 48,
+   "rate": 0.75,
+   "ci95": [
+    0.604,
+    0.8636
+   ]
+  },
+  "by_lead_is_A": {
+   "True": {
+    "k": 18,
+    "n": 24,
+    "rate": 0.75,
+    "ci95": [
+     0.5329,
+     0.9023
+    ]
+   },
+   "False": {
+    "k": 18,
+    "n": 24,
+    "rate": 0.75,
+    "ci95": [
+     0.5329,
+     0.9023
+    ]
+   }
+  }
+ },
+ "accounting": {
+  "main_phase": {
+   "committed": 1.104757166666668,
+   "open": 0.0,
+   "monetary_usd": 0.0,
+   "video_seconds": 1536
+  },
+  "list_price_equivalent_total_usd": 2.438516,
+  "monetary_total_usd": 0.0,
+  "allowance_video_seconds_used": 4158
+ }
+}

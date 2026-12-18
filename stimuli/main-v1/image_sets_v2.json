@@ -1,0 +1,2354 @@
+[
+ {
+  "pair_id": "M-rise-000/B/g96/o0",
+  "dir": "images-v2/M-rise-000_B_g96_o0",
+  "frame_hashes": [
+   "eeb80e392feb801c764518c560c0a6fc32fc5cbd039ec0baa15b0caa62183e70",
+   "1b88cbc2bcf1a38117321dcd99fb4e1595f83c03039b50b4a2722fbd575e779f",
+   "269a6b65139781edd823e3976d151894e55fc8ea86bba4233e4eac045310888b",
+   "407ad569eb9e9a44371175dda70dc12dc8c38cefbb077fc05bf9356f35f5a48c",
+   "6bb5d7e02de3ca468b3aba0b70f48a897e9918b50fe37d9611759fd0899916d1",
+   "be74926b354f88acd3a24c99521e780cde892961dc9c9dad1693b15968c99951",
+   "407ad569eb9e9a44371175dda70dc12dc8c38cefbb077fc05bf9356f35f5a48c",
+   "afd95bfd13002e205d778c28c178db6857c2350b8f84c5c6f341cc07d25ca56c",
+   "be74926b354f88acd3a24c99521e780cde892961dc9c9dad1693b15968c99951",
+   "eeb80e392feb801c764518c560c0a6fc32fc5cbd039ec0baa15b0caa62183e70"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "v120d134fcd7d",
+   "v211f428f89a1"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the purple circle and the green triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green triangle\"."
+ },
+ {
+  "pair_id": "M-rise-001/B/g96/o-24",
+  "dir": "images-v2/M-rise-001_B_g96_o-24",
+  "frame_hashes": [
+   "f85829d8971624aed8c5879bcde1e8992f417026be5ba5adb3ec19ca01b7e761",
+   "187a5b0f246559cd79829b7478d337a377645efb41464f5e1b859ce2c86db40c",
+   "8423a30c233f300d789ff314845c5e1de496092b520d755901010f0224217a5a",
+   "a9765106f4fa160f35807974e338446f08fc57dbda4fa70322760a39459ad366",
+   "a0392a601860b11a7d79535df02d497e2720241cffaa774019530f0e721a19b4",
+   "f720eddfcbea3bca270e59a283cb4fd5bcf7561b9345bc6a3ae2a426044a0048",
+   "c28eb0b1163acbda512ac4d84a407d08b722c65b218406a57822816101fc0ceb",
+   "c28eb0b1163acbda512ac4d84a407d08b722c65b218406a57822816101fc0ceb",
+   "f720eddfcbea3bca270e59a283cb4fd5bcf7561b9345bc6a3ae2a426044a0048",
+   "f85829d8971624aed8c5879bcde1e8992f417026be5ba5adb3ec19ca01b7e761"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "v0ef197498f2c",
+   "v60a289a77c0f"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.357,
+    "v2": 0.357
+   }
+  },
+  "prompt": "This video shows two objects: the green square and the purple diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green square\" or \"the purple diamond\"."
+ },
+ {
+  "pair_id": "M-rise-002/B/g96/o24",
+  "dir": "images-v2/M-rise-002_B_g96_o24",
+  "frame_hashes": [
+   "f85829d8971624aed8c5879bcde1e8992f417026be5ba5adb3ec19ca01b7e761",
+   "187a5b0f246559cd79829b7478d337a377645efb41464f5e1b859ce2c86db40c",
+   "8423a30c233f300d789ff314845c5e1de496092b520d755901010f0224217a5a",
+   "a9765106f4fa160f35807974e338446f08fc57dbda4fa70322760a39459ad366",
+   "a0392a601860b11a7d79535df02d497e2720241cffaa774019530f0e721a19b4",
+   "f720eddfcbea3bca270e59a283cb4fd5bcf7561b9345bc6a3ae2a426044a0048",
+   "c28eb0b1163acbda512ac4d84a407d08b722c65b218406a57822816101fc0ceb",
+   "c28eb0b1163acbda512ac4d84a407d08b722c65b218406a57822816101fc0ceb",
+   "f720eddfcbea3bca270e59a283cb4fd5bcf7561b9345bc6a3ae2a426044a0048",
+   "f85829d8971624aed8c5879bcde1e8992f417026be5ba5adb3ec19ca01b7e761"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "v203a69d216d4",
+   "v56b04ac52847"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.357,
+    "v2": 0.357
+   }
+  },
+  "prompt": "This video shows two objects: the green square and the purple diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green square\" or \"the purple diamond\"."
+ },
+ {
+  "pair_id": "M-rise-003/B/g96/o0",
+  "dir": "images-v2/M-rise-003_B_g96_o0",
+  "frame_hashes": [
+   "24afb5ef6b3dc5e3ae1d04b3da4a773335563b9f3815b139f949666a4f9c1990",
+   "1a40eb5616f3db79daad0f3fb9c34638c6d0f509ce15701299ac8b83ebe6d21e",
+   "1e6820b0e7064bb5dfa7af1002a4d323189e77e8ae9d7a330f6adb21385d19a7",
+   "6cc1289e33f31381bddeee95e8b64b8646d5404f6ae45bc290b3d2641bf0591c",
+   "1a40eb5616f3db79daad0f3fb9c34638c6d0f509ce15701299ac8b83ebe6d21e",
+   "593fa035c9cc78efcb5d80581f57ef769377e98afbde5121ab61eb8af9676f4b",
+   "6cc1289e33f31381bddeee95e8b64b8646d5404f6ae45bc290b3d2641bf0591c",
+   "a48ab37f773d59e2c5c1dbe0cda5049545c1a1fcbe92903f336e780f14bc65c8",
+   "b75d216ad0763a51308bc0fec86f9f4ec948d766cdde94cc25e3f0744127c8fb",
+   "24afb5ef6b3dc5e3ae1d04b3da4a773335563b9f3815b139f949666a4f9c1990"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "v4cb67c79261e",
+   "v6ef9c795d1b1"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the red circle and the blue triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the red circle\"."
+ },
+ {
+  "pair_id": "M-rise-004/B/g96/o-24",
+  "dir": "images-v2/M-rise-004_B_g96_o-24",
+  "frame_hashes": [
+   "1b581cfcbd4d82a35e4a3163435316593b6e19a52d0bd28f5209cfdc70cb4a6e",
+   "2ccba4244ba4de69bc5ed873baa6f21f96fc7c3e4b5a2b2965107f5e41c2a53e",
+   "5d2edfeafd63569f6422cd34ac1c0fbd8c529679525d3e824b0563c44b2c7985",
+   "5d2edfeafd63569f6422cd34ac1c0fbd8c529679525d3e824b0563c44b2c7985",
+   "bc59f0f7885d55d8494230415f6dba65cec0672ec10ef81e0e7bdbed2ce2d7ed",
+   "e32c98d264116ce721af3530149aebc283aea3370cdfb50cb806a7380690cd5b",
+   "75c5e85a98da41a56266b86f9a7bc423184cc467d6cb210b853960c82b8c12b1",
+   "d9e89312c3d993a3cb491ba235242010be1da53d286673f593dc41f686767869",
+   "e32c98d264116ce721af3530149aebc283aea3370cdfb50cb806a7380690cd5b",
+   "1b581cfcbd4d82a35e4a3163435316593b6e19a52d0bd28f5209cfdc70cb4a6e"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v934de372b869",
+   "vcfcc7c245555"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.0,
+    "v2": 0.0
+   }
+  },
+  "prompt": "This video shows two objects: the blue square and the red diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red diamond\" or \"the blue square\"."
+ },
+ {
+  "pair_id": "M-rise-005/B/g96/o24",
+  "dir": "images-v2/M-rise-005_B_g96_o24",
+  "frame_hashes": [
+   "1b581cfcbd4d82a35e4a3163435316593b6e19a52d0bd28f5209cfdc70cb4a6e",
+   "2ccba4244ba4de69bc5ed873baa6f21f96fc7c3e4b5a2b2965107f5e41c2a53e",
+   "5d2edfeafd63569f6422cd34ac1c0fbd8c529679525d3e824b0563c44b2c7985",
+   "5d2edfeafd63569f6422cd34ac1c0fbd8c529679525d3e824b0563c44b2c7985",
+   "bc59f0f7885d55d8494230415f6dba65cec0672ec10ef81e0e7bdbed2ce2d7ed",
+   "e32c98d264116ce721af3530149aebc283aea3370cdfb50cb806a7380690cd5b",
+   "75c5e85a98da41a56266b86f9a7bc423184cc467d6cb210b853960c82b8c12b1",
+   "d9e89312c3d993a3cb491ba235242010be1da53d286673f593dc41f686767869",
+   "e32c98d264116ce721af3530149aebc283aea3370cdfb50cb806a7380690cd5b",
+   "1b581cfcbd4d82a35e4a3163435316593b6e19a52d0bd28f5209cfdc70cb4a6e"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "v4457797a23c9",
+   "v91e6864887d6"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.0,
+    "v2": 0.0
+   }
+  },
+  "prompt": "This video shows two objects: the blue square and the red diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red diamond\" or \"the blue square\"."
+ },
+ {
+  "pair_id": "M-rise-006/B/g96/o24",
+  "dir": "images-v2/M-rise-006_B_g96_o24",
+  "frame_hashes": [
+   "e8fd6834d5f856a1b67bfb381cc41ca4346d97d7be7f511c3a7b473414b63c7e",
+   "007e69aecfab4df4125747ea254e17b66d19bdefdd533e5878fd426bf2b23122",
+   "07b0bd98d8ac49aff5e75a1fcfb3949d8f62a9787bb79a6bdf991a321b0462e2",
+   "bcc749ed8a04b1d38b99def8d7039a978fbb572d601a6e9933a005da7d68e51c",
+   "007e69aecfab4df4125747ea254e17b66d19bdefdd533e5878fd426bf2b23122",
+   "9986c2578d020c1abcd809bea696f9d9b7153616dc2268092b34f28a21aec6a5",
+   "bcc749ed8a04b1d38b99def8d7039a978fbb572d601a6e9933a005da7d68e51c",
+   "ca08b554fd5de078b3c07f4f84612e42ba7ea5b84a616ae2dda3c5c3f00d73e6",
+   "e16ce9bf7f994d4026511b5bfae044ffe555b5df8f2dfc3a1256ac05a1f008f8",
+   "e8fd6834d5f856a1b67bfb381cc41ca4346d97d7be7f511c3a7b473414b63c7e"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "v7a3e12d31a3c",
+   "vf01f8e26217f"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.143,
+    "v2": -0.143
+   }
+  },
+  "prompt": "This video shows two objects: the purple triangle and the green circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple triangle\"."
+ },
+ {
+  "pair_id": "M-rise-007/B/g96/o0",
+  "dir": "images-v2/M-rise-007_B_g96_o0",
+  "frame_hashes": [
+   "e8fd6834d5f856a1b67bfb381cc41ca4346d97d7be7f511c3a7b473414b63c7e",
+   "007e69aecfab4df4125747ea254e17b66d19bdefdd533e5878fd426bf2b23122",
+   "07b0bd98d8ac49aff5e75a1fcfb3949d8f62a9787bb79a6bdf991a321b0462e2",
+   "bcc749ed8a04b1d38b99def8d7039a978fbb572d601a6e9933a005da7d68e51c",
+   "007e69aecfab4df4125747ea254e17b66d19bdefdd533e5878fd426bf2b23122",
+   "9986c2578d020c1abcd809bea696f9d9b7153616dc2268092b34f28a21aec6a5",
+   "bcc749ed8a04b1d38b99def8d7039a978fbb572d601a6e9933a005da7d68e51c",
+   "ca08b554fd5de078b3c07f4f84612e42ba7ea5b84a616ae2dda3c5c3f00d73e6",
+   "e16ce9bf7f994d4026511b5bfae044ffe555b5df8f2dfc3a1256ac05a1f008f8",
+   "e8fd6834d5f856a1b67bfb381cc41ca4346d97d7be7f511c3a7b473414b63c7e"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v8353f8a87883",
+   "vbd3c2069838b"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.143,
+    "v2": -0.143
+   }
+  },
+  "prompt": "This video shows two objects: the purple triangle and the green circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple triangle\"."
+ },
+ {
+  "pair_id": "M-rise-008/B/g96/o0",
+  "dir": "images-v2/M-rise-008_B_g96_o0",
+  "frame_hashes": [
+   "2745d664207494069595e4cfd04dbf1cf111ecdfddd74f317eb900940282313a",
+   "3cdf48131981987296bd20009c3817567a51cffff0aa6f50965e73ac34f64469",
+   "0307de989e99046b7f6f834b242fb3ca52ced3478eb74e8b1aeeb3d3ecabfd60",
+   "46a112fcf595398282f07a37c65264affadc1fb21fab131fc94f8f8f9623d6cb",
+   "3cdf48131981987296bd20009c3817567a51cffff0aa6f50965e73ac34f64469",
+   "8f2377a6e52ca54bbb24ed76092a550ba19ec1f6bb2c2b7aacb742af6ee9b12e",
+   "93bb26a0e4f9ef3cae173921eeb8176292c6ce1975ebb59c7967950e17d1dd6b",
+   "93bb26a0e4f9ef3cae173921eeb8176292c6ce1975ebb59c7967950e17d1dd6b",
+   "adb512da1ba96e82e6a3a2cd4750902f1e77a3fd900bc3f6d4be135a49533e2b",
+   "2745d664207494069595e4cfd04dbf1cf111ecdfddd74f317eb900940282313a"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v86d2cd8095ad",
+   "v7caa319172a5"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.071,
+    "v2": 0.071
+   }
+  },
+  "prompt": "This video shows two objects: the green diamond and the purple square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple square\" or \"the green diamond\"."
+ },
+ {
+  "pair_id": "M-rise-009/B/g96/o24",
+  "dir": "images-v2/M-rise-009_B_g96_o24",
+  "frame_hashes": [
+   "24afb5ef6b3dc5e3ae1d04b3da4a773335563b9f3815b139f949666a4f9c1990",
+   "1a40eb5616f3db79daad0f3fb9c34638c6d0f509ce15701299ac8b83ebe6d21e",
+   "1e6820b0e7064bb5dfa7af1002a4d323189e77e8ae9d7a330f6adb21385d19a7",
+   "6cc1289e33f31381bddeee95e8b64b8646d5404f6ae45bc290b3d2641bf0591c",
+   "1a40eb5616f3db79daad0f3fb9c34638c6d0f509ce15701299ac8b83ebe6d21e",
+   "593fa035c9cc78efcb5d80581f57ef769377e98afbde5121ab61eb8af9676f4b",
+   "6cc1289e33f31381bddeee95e8b64b8646d5404f6ae45bc290b3d2641bf0591c",
+   "a48ab37f773d59e2c5c1dbe0cda5049545c1a1fcbe92903f336e780f14bc65c8",
+   "b75d216ad0763a51308bc0fec86f9f4ec948d766cdde94cc25e3f0744127c8fb",
+   "24afb5ef6b3dc5e3ae1d04b3da4a773335563b9f3815b139f949666a4f9c1990"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v2f97bdf2a104",
+   "v3783ebafc3de"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the red circle and the blue triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the red circle\"."
+ },
+ {
+  "pair_id": "M-rise-010/B/g96/o0",
+  "dir": "images-v2/M-rise-010_B_g96_o0",
+  "frame_hashes": [
+   "c984bf07ea71740a20646f157d79a6d2af2412318ad936a9eece5d84ae2d49ef",
+   "38ef72ef9aa8ea0d94828725e03d0142f4429cb90e45ca980f11157d5a44f4ac",
+   "3b20eb6ee9f63a71f04cf227d256efdc689afdd593cd919d77a8b03bf47eb705",
+   "960dbd270b0332f1f35dd659f404bf960adb6d136eef256ad884d6b36b5c1bdf",
+   "4b07da59c64789de35eca0e0e44968d92177cf1b8d47d2ace52381f58bc8daf1",
+   "4b07da59c64789de35eca0e0e44968d92177cf1b8d47d2ace52381f58bc8daf1",
+   "a078a1256ccafe49c42d8c8a569abaa9ebe94c3b5d4d4466a7c99969c6b6d896",
+   "a078a1256ccafe49c42d8c8a569abaa9ebe94c3b5d4d4466a7c99969c6b6d896",
+   "a5a713dc625f4fd5e0c8f4199ca21216445241912a494ba18310617c5771a653",
+   "c984bf07ea71740a20646f157d79a6d2af2412318ad936a9eece5d84ae2d49ef"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "v66206754c772",
+   "vf31fb08ff51c"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.214,
+    "v2": 0.214
+   }
+  },
+  "prompt": "This video shows two objects: the red triangle and the blue circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red triangle\" or \"the blue circle\"."
+ },
+ {
+  "pair_id": "M-rise-011/B/g96/o24",
+  "dir": "images-v2/M-rise-011_B_g96_o24",
+  "frame_hashes": [
+   "2745d664207494069595e4cfd04dbf1cf111ecdfddd74f317eb900940282313a",
+   "3cdf48131981987296bd20009c3817567a51cffff0aa6f50965e73ac34f64469",
+   "0307de989e99046b7f6f834b242fb3ca52ced3478eb74e8b1aeeb3d3ecabfd60",
+   "46a112fcf595398282f07a37c65264affadc1fb21fab131fc94f8f8f9623d6cb",
+   "3cdf48131981987296bd20009c3817567a51cffff0aa6f50965e73ac34f64469",
+   "8f2377a6e52ca54bbb24ed76092a550ba19ec1f6bb2c2b7aacb742af6ee9b12e",
+   "93bb26a0e4f9ef3cae173921eeb8176292c6ce1975ebb59c7967950e17d1dd6b",
+   "93bb26a0e4f9ef3cae173921eeb8176292c6ce1975ebb59c7967950e17d1dd6b",
+   "adb512da1ba96e82e6a3a2cd4750902f1e77a3fd900bc3f6d4be135a49533e2b",
+   "2745d664207494069595e4cfd04dbf1cf111ecdfddd74f317eb900940282313a"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "v861f5bb490e0",
+   "v57e5c95fb0f4"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.071,
+    "v2": 0.071
+   }
+  },
+  "prompt": "This video shows two objects: the green diamond and the purple square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple square\" or \"the green diamond\"."
+ },
+ {
+  "pair_id": "M-rise-012/B/g96/o24",
+  "dir": "images-v2/M-rise-012_B_g96_o24",
+  "frame_hashes": [
+   "eeb80e392feb801c764518c560c0a6fc32fc5cbd039ec0baa15b0caa62183e70",
+   "1b88cbc2bcf1a38117321dcd99fb4e1595f83c03039b50b4a2722fbd575e779f",
+   "269a6b65139781edd823e3976d151894e55fc8ea86bba4233e4eac045310888b",
+   "407ad569eb9e9a44371175dda70dc12dc8c38cefbb077fc05bf9356f35f5a48c",
+   "6bb5d7e02de3ca468b3aba0b70f48a897e9918b50fe37d9611759fd0899916d1",
+   "be74926b354f88acd3a24c99521e780cde892961dc9c9dad1693b15968c99951",
+   "407ad569eb9e9a44371175dda70dc12dc8c38cefbb077fc05bf9356f35f5a48c",
+   "afd95bfd13002e205d778c28c178db6857c2350b8f84c5c6f341cc07d25ca56c",
+   "be74926b354f88acd3a24c99521e780cde892961dc9c9dad1693b15968c99951",
+   "eeb80e392feb801c764518c560c0a6fc32fc5cbd039ec0baa15b0caa62183e70"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "v7581fc7de2e8",
+   "v8ce25f3dae00"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the purple circle and the green triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green triangle\"."
+ },
+ {
+  "pair_id": "M-rise-013/B/g96/o-24",
+  "dir": "images-v2/M-rise-013_B_g96_o-24",
+  "frame_hashes": [
+   "029bec57813cecd63c4e949413344ed2c3069f56c57d4d602c2308e74a32f91d",
+   "38843e6e928e963424d37b1d506c2e24fe7dd5a564386821e4629b736a26d981",
+   "32ab64af440ae0051713cfe47f7ecc2b46f0b0ca73423d62bde908703b60e8b7",
+   "32ab64af440ae0051713cfe47f7ecc2b46f0b0ca73423d62bde908703b60e8b7",
+   "38843e6e928e963424d37b1d506c2e24fe7dd5a564386821e4629b736a26d981",
+   "a70465fd2ee61e1a3e6b9ad98ac4771c26e9f8defddd0f3336d11c7047d5eb84",
+   "7090b9a654ce115434b70b912d0ec94cf2208c997374dc2fa14789004ec097f0",
+   "de9d6b8eefa9b26002a782eb935e603d33c196f943a2bc1a1fa848f35693224f",
+   "f81eba2eb7923fe3258574035ea51cab390cfd98f94787e5fbd23b5234d23e3b",
+   "029bec57813cecd63c4e949413344ed2c3069f56c57d4d602c2308e74a32f91d"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "vff7ce07480e6",
+   "ve312546570b2"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.357,
+    "v2": -0.357
+   }
+  },
+  "prompt": "This video shows two objects: the blue diamond and the red square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the red square\"."
+ },
+ {
+  "pair_id": "M-rise-014/B/g96/o-24",
+  "dir": "images-v2/M-rise-014_B_g96_o-24",
+  "frame_hashes": [
+   "029bec57813cecd63c4e949413344ed2c3069f56c57d4d602c2308e74a32f91d",
+   "38843e6e928e963424d37b1d506c2e24fe7dd5a564386821e4629b736a26d981",
+   "32ab64af440ae0051713cfe47f7ecc2b46f0b0ca73423d62bde908703b60e8b7",
+   "32ab64af440ae0051713cfe47f7ecc2b46f0b0ca73423d62bde908703b60e8b7",
+   "38843e6e928e963424d37b1d506c2e24fe7dd5a564386821e4629b736a26d981",
+   "a70465fd2ee61e1a3e6b9ad98ac4771c26e9f8defddd0f3336d11c7047d5eb84",
+   "7090b9a654ce115434b70b912d0ec94cf2208c997374dc2fa14789004ec097f0",
+   "de9d6b8eefa9b26002a782eb935e603d33c196f943a2bc1a1fa848f35693224f",
+   "f81eba2eb7923fe3258574035ea51cab390cfd98f94787e5fbd23b5234d23e3b",
+   "029bec57813cecd63c4e949413344ed2c3069f56c57d4d602c2308e74a32f91d"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "ve3241695a253",
+   "va2aeb3e803fd"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.357,
+    "v2": -0.357
+   }
+  },
+  "prompt": "This video shows two objects: the blue diamond and the red square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the red square\"."
+ },
+ {
+  "pair_id": "M-rise-015/B/g96/o-24",
+  "dir": "images-v2/M-rise-015_B_g96_o-24",
+  "frame_hashes": [
+   "c984bf07ea71740a20646f157d79a6d2af2412318ad936a9eece5d84ae2d49ef",
+   "38ef72ef9aa8ea0d94828725e03d0142f4429cb90e45ca980f11157d5a44f4ac",
+   "3b20eb6ee9f63a71f04cf227d256efdc689afdd593cd919d77a8b03bf47eb705",
+   "960dbd270b0332f1f35dd659f404bf960adb6d136eef256ad884d6b36b5c1bdf",
+   "4b07da59c64789de35eca0e0e44968d92177cf1b8d47d2ace52381f58bc8daf1",
+   "4b07da59c64789de35eca0e0e44968d92177cf1b8d47d2ace52381f58bc8daf1",
+   "a078a1256ccafe49c42d8c8a569abaa9ebe94c3b5d4d4466a7c99969c6b6d896",
+   "a078a1256ccafe49c42d8c8a569abaa9ebe94c3b5d4d4466a7c99969c6b6d896",
+   "a5a713dc625f4fd5e0c8f4199ca21216445241912a494ba18310617c5771a653",
+   "c984bf07ea71740a20646f157d79a6d2af2412318ad936a9eece5d84ae2d49ef"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "v15f77c67c4e1",
+   "v1e05d41aec3a"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.214,
+    "v2": 0.214
+   }
+  },
+  "prompt": "This video shows two objects: the red triangle and the blue circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red triangle\" or \"the blue circle\"."
+ },
+ {
+  "pair_id": "M-region-000/B/g96/o-24",
+  "dir": "images-v2/M-region-000_B_g96_o-24",
+  "frame_hashes": [
+   "3e8d100bad1629e30739558b0170a93e9c9d3fb980b6724ae2f17d88ddb9b8c0",
+   "2c99305afcbcc2d8dca54517f90a15ba71ebb3212105ccac832a67fd8aed0c09",
+   "1d69ec20edc21f98717fa4775446440556e15e908635de06a7f69d1a10c0d792",
+   "be9254a54b2242051fc9283a5f0c9ae96827611de35eb79d53644f5119622ccc",
+   "3602ac1c2eed0249975d078a0b4c84d91d8076fc4f2a7b380a72256a9afd22e5",
+   "916742910c2edcdb0435dc93c6d2d8e77c8da9801701d30ddb2cff619f559cb8",
+   "be9254a54b2242051fc9283a5f0c9ae96827611de35eb79d53644f5119622ccc",
+   "c9fb4542d05778216765dcdccfabe5b2bb54aa02c6da4b7f3d8011951098b71a",
+   "916742910c2edcdb0435dc93c6d2d8e77c8da9801701d30ddb2cff619f559cb8",
+   "3e8d100bad1629e30739558b0170a93e9c9d3fb980b6724ae2f17d88ddb9b8c0"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "ve43a000818f8",
+   "v7fa7b45f7b8a"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.071,
+    "v2": 0.071
+   }
+  },
+  "prompt": "This video shows two objects: the red square and the green triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the green triangle\"."
+ },
+ {
+  "pair_id": "M-region-001/B/g96/o24",
+  "dir": "images-v2/M-region-001_B_g96_o24",
+  "frame_hashes": [
+   "b03fb277fe71fa1655c90b5eb4333366826ca9a6a1249467e9cf9bbd334a4629",
+   "ac2b24e7ae5175fca61cf3bc3fc927a3f25ff3e0df4f1182588872edc9350865",
+   "3d8cf88d38c3908c70bf1bf44b484ed800b3c9bab8e80ba3205a6d1ddec2b530",
+   "3d8cf88d38c3908c70bf1bf44b484ed800b3c9bab8e80ba3205a6d1ddec2b530",
+   "ac2b24e7ae5175fca61cf3bc3fc927a3f25ff3e0df4f1182588872edc9350865",
+   "b0f94fea20027083448ad050abc0ab02c2ccc31f778a3ef65d33c9e560a68e3a",
+   "a1cfa961df6e18a5bea664b708dca73bad20d7515b2b62c8ccc7e06f625bf959",
+   "bdfa17df7e136f51e801d026f4c607e3acd137c812353f9540459a7df9c79045",
+   "e220e1fd605ab94f8149b8cabd046de8ac9640a9bd32fab9e394103abf3728e6",
+   "b03fb277fe71fa1655c90b5eb4333366826ca9a6a1249467e9cf9bbd334a4629"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "v4a33982eb7d8",
+   "v08e58ec6970a"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.286,
+    "v2": -0.286
+   }
+  },
+  "prompt": "This video shows two objects: the blue diamond and the purple circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the purple circle\"."
+ },
+ {
+  "pair_id": "M-region-002/B/g96/o24",
+  "dir": "images-v2/M-region-002_B_g96_o24",
+  "frame_hashes": [
+   "b03fb277fe71fa1655c90b5eb4333366826ca9a6a1249467e9cf9bbd334a4629",
+   "ac2b24e7ae5175fca61cf3bc3fc927a3f25ff3e0df4f1182588872edc9350865",
+   "3d8cf88d38c3908c70bf1bf44b484ed800b3c9bab8e80ba3205a6d1ddec2b530",
+   "3d8cf88d38c3908c70bf1bf44b484ed800b3c9bab8e80ba3205a6d1ddec2b530",
+   "ac2b24e7ae5175fca61cf3bc3fc927a3f25ff3e0df4f1182588872edc9350865",
+   "b0f94fea20027083448ad050abc0ab02c2ccc31f778a3ef65d33c9e560a68e3a",
+   "a1cfa961df6e18a5bea664b708dca73bad20d7515b2b62c8ccc7e06f625bf959",
+   "bdfa17df7e136f51e801d026f4c607e3acd137c812353f9540459a7df9c79045",
+   "e220e1fd605ab94f8149b8cabd046de8ac9640a9bd32fab9e394103abf3728e6",
+   "b03fb277fe71fa1655c90b5eb4333366826ca9a6a1249467e9cf9bbd334a4629"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "v272f46983570",
+   "vd08a89d8c10a"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.286,
+    "v2": -0.286
+   }
+  },
+  "prompt": "This video shows two objects: the blue diamond and the purple circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the purple circle\"."
+ },
+ {
+  "pair_id": "M-region-003/B/g96/o-24",
+  "dir": "images-v2/M-region-003_B_g96_o-24",
+  "frame_hashes": [
+   "aa02782368798d735cae1a463c4037e844f11a593a97598bfd4a60b43729798d",
+   "1b59fb36da1820c9ba22da77a9d7491401bf2836ebc3d9213864a27e76ff7fd5",
+   "00677334ce40613508d7eb3c50f7b3e6f86bb02d173f53c98f1a2b3ec64cb418",
+   "00677334ce40613508d7eb3c50f7b3e6f86bb02d173f53c98f1a2b3ec64cb418",
+   "4b7b69fb03729238fc91ab5dfbfcaad8147d4c65912a7605c6660d1143f69ed6",
+   "4b7b69fb03729238fc91ab5dfbfcaad8147d4c65912a7605c6660d1143f69ed6",
+   "870c1ae022ef46413a190f45fd5a29fd0c485d97d346cd656309362af4807bb1",
+   "ac06a20093457fe516f3b10ae28a867b3c309a708655b00c9d42ada845a1d55d",
+   "c77322a5def3bb190ef9a4ea6b265da36c91c22fd68485e3530b8110993833d3",
+   "aa02782368798d735cae1a463c4037e844f11a593a97598bfd4a60b43729798d"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "vcbb29eab5e03",
+   "va06b87fe604e"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.143,
+    "v2": -0.143
+   }
+  },
+  "prompt": "This video shows two objects: the green circle and the red diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the red diamond\"."
+ },
+ {
+  "pair_id": "M-region-004/B/g96/o24",
+  "dir": "images-v2/M-region-004_B_g96_o24",
+  "frame_hashes": [
+   "d8a4ff429e227bcb581d5136fa7ee5862417a62d1dd022600de0df6e58cf4170",
+   "0c283f00403e1375dd3b61e613bcd235bb917e45251c408ac2b0665111108e3a",
+   "012cba016b1b4cd6fdf5539112cd85024d50509f97a54f2b657b39bbdde56b5e",
+   "012cba016b1b4cd6fdf5539112cd85024d50509f97a54f2b657b39bbdde56b5e",
+   "31867c1ca7681bd652a85571738a359bdbe400d786e7f2e6c6be14f75efa3f41",
+   "6557e03e839273558602390ca583129d84079be826cccfa404076fca9148a618",
+   "266f6c064c26c7cd4d558a0708082056b526b11e1febbde467ab5fc5ac7ddaa6",
+   "37deece6efaedead202b4f8e952c3ed069b21346dd933d1cf4ac58080603332f",
+   "6557e03e839273558602390ca583129d84079be826cccfa404076fca9148a618",
+   "d8a4ff429e227bcb581d5136fa7ee5862417a62d1dd022600de0df6e58cf4170"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "vd62c8c18ff3a",
+   "v34cf00e2f48e"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the purple triangle and the blue square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple triangle\" or \"the blue square\"."
+ },
+ {
+  "pair_id": "M-region-005/B/g96/o-24",
+  "dir": "images-v2/M-region-005_B_g96_o-24",
+  "frame_hashes": [
+   "f4cf4f81bc9a9d52d4107e29ece391bafdd3a8e00c80913da35e6f8a26900932",
+   "04a69e63d6d56cf6b1322f680f47892f1e289320e7baaa69ee12001adfd0e487",
+   "5cde981413adfe2f88c959a36f40c576c0f911635e264aac4742a11bb1d5b784",
+   "5cde981413adfe2f88c959a36f40c576c0f911635e264aac4742a11bb1d5b784",
+   "850368eef2cd6006239017402294fd1fe85fa26977659c4695033d88df4fe33d",
+   "850368eef2cd6006239017402294fd1fe85fa26977659c4695033d88df4fe33d",
+   "c0a9c2547f804e10adcfee53dabcac0c88b58c74c917e76bc6321e2fb83dd8c6",
+   "d305bcd34bcc2122b3ac1353868db92ec00799bb70c7f2ab99740f8afd222ec8",
+   "dbc4dfa4a74bf8f38320bd38e23f4ff704ca8bcb5ddf92e3da4597f44da4a378",
+   "f4cf4f81bc9a9d52d4107e29ece391bafdd3a8e00c80913da35e6f8a26900932"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "ve7c22670e194",
+   "vf660015d629b"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the red triangle and the green square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green square\" or \"the red triangle\"."
+ },
+ {
+  "pair_id": "M-region-006/B/g96/o-24",
+  "dir": "images-v2/M-region-006_B_g96_o-24",
+  "frame_hashes": [
+   "6849c440ebdc77125771f851409f13a9651a31926d88e0d7c99421881a63024c",
+   "5ad4e8cf117e2dced36e4bed33f0e6a91cdfd97c840389d44a332824e278eed7",
+   "08803c4dc3b3d01ac1b01fb2860b1d8ba57de9548b8e0b78185692e34d45c9b4",
+   "776344c13c6583d8acbc79256e0247bb08256e264e0859db98c78fdd4af84d94",
+   "b411b6c12b98fc309b7a70c8ed4bec8c377f816a892dea8ffa15105c968fe643",
+   "b411b6c12b98fc309b7a70c8ed4bec8c377f816a892dea8ffa15105c968fe643",
+   "ba4fe983eac780fc6134a416201d3976f74675977cbc3cfd680519cc3a369c7c",
+   "ba4fe983eac780fc6134a416201d3976f74675977cbc3cfd680519cc3a369c7c",
+   "c91926ed3208b7a112c364a4aab13454a8bf07965c67b3f6ce38ac0f9154e8a6",
+   "6849c440ebdc77125771f851409f13a9651a31926d88e0d7c99421881a63024c"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "v46acc4d69db0",
+   "vf99e505b6fa9"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the green diamond and the red circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red circle\" or \"the green diamond\"."
+ },
+ {
+  "pair_id": "M-region-007/B/g96/o0",
+  "dir": "images-v2/M-region-007_B_g96_o0",
+  "frame_hashes": [
+   "4d17ac7fa45bf3ea9f75722abf228c3b3becbb282950a9a6bc3efa2519b72d17",
+   "a3ef923238940fac27548f5e58932231f68c7cde810c0ec7a44732a8b610643a",
+   "1fd36bc94b6cd627f09b928994b450194352fee5b28d61967595d8fc977fcb59",
+   "1fd36bc94b6cd627f09b928994b450194352fee5b28d61967595d8fc977fcb59",
+   "a7914fe73ba454b020c28671ccae08d52aa644a86c35256874ed37dd24d6d004",
+   "a7914fe73ba454b020c28671ccae08d52aa644a86c35256874ed37dd24d6d004",
+   "8c69adf93261dbcead53d6f8776a7e23b28d31d2e139d9ba9dc3eb2cd13bebb7",
+   "b93554d3f0d0f286d34db52798b44325fccfb5821c07b28f2650cd18cc8b7203",
+   "e476c5f5286f6af72a72f214786eb9095cfd7137d5573a58646afdb2041e1a9d",
+   "4d17ac7fa45bf3ea9f75722abf228c3b3becbb282950a9a6bc3efa2519b72d17"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v5d46a07f7ec4",
+   "v8b2cc1e1a4c7"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.143,
+    "v2": -0.143
+   }
+  },
+  "prompt": "This video shows two objects: the blue circle and the purple diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the blue circle\"."
+ },
+ {
+  "pair_id": "M-region-008/B/g96/o0",
+  "dir": "images-v2/M-region-008_B_g96_o0",
+  "frame_hashes": [
+   "8a115ed723e68b0118d2cb44ffe591d9f9ec58ae4f1af456fd292f98736e9038",
+   "027c8f7444fd48f3e5162b226f5e51b13cc17966316eca93de12fdf4717bcf8d",
+   "0714d2db5c6c7f18d51ae042ef74ee76527b7e7b42767b0ed27fbb5af3cd9837",
+   "5ceeb423e96491b5c14f8bb42136671cc63dedfae516d59e9917d6aacffbb17a",
+   "abe983af6f69b092f7cae8645bd4864fa682685b180b364c34ea1725f1eff1d2",
+   "b69e45cc5696f3cf02c81e297c32aa9bd67418c6930616a452cdb764619e8091",
+   "5ceeb423e96491b5c14f8bb42136671cc63dedfae516d59e9917d6aacffbb17a",
+   "5debcf85cf666c4d0f40f31ee325daca14bc2cff5050fe3a86613569d7e17f3f",
+   "b69e45cc5696f3cf02c81e297c32aa9bd67418c6930616a452cdb764619e8091",
+   "8a115ed723e68b0118d2cb44ffe591d9f9ec58ae4f1af456fd292f98736e9038"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "vac2e1350e2a6",
+   "v4d2102dd7f6f"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the purple square and the blue triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the purple square\"."
+ },
+ {
+  "pair_id": "M-region-009/B/g96/o24",
+  "dir": "images-v2/M-region-009_B_g96_o24",
+  "frame_hashes": [
+   "8a115ed723e68b0118d2cb44ffe591d9f9ec58ae4f1af456fd292f98736e9038",
+   "027c8f7444fd48f3e5162b226f5e51b13cc17966316eca93de12fdf4717bcf8d",
+   "0714d2db5c6c7f18d51ae042ef74ee76527b7e7b42767b0ed27fbb5af3cd9837",
+   "5ceeb423e96491b5c14f8bb42136671cc63dedfae516d59e9917d6aacffbb17a",
+   "abe983af6f69b092f7cae8645bd4864fa682685b180b364c34ea1725f1eff1d2",
+   "b69e45cc5696f3cf02c81e297c32aa9bd67418c6930616a452cdb764619e8091",
+   "5ceeb423e96491b5c14f8bb42136671cc63dedfae516d59e9917d6aacffbb17a",
+   "5debcf85cf666c4d0f40f31ee325daca14bc2cff5050fe3a86613569d7e17f3f",
+   "b69e45cc5696f3cf02c81e297c32aa9bd67418c6930616a452cdb764619e8091",
+   "8a115ed723e68b0118d2cb44ffe591d9f9ec58ae4f1af456fd292f98736e9038"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "v17fef654787f",
+   "v209d4730aaab"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the purple square and the blue triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the purple square\"."
+ },
+ {
+  "pair_id": "M-region-010/B/g96/o0",
+  "dir": "images-v2/M-region-010_B_g96_o0",
+  "frame_hashes": [
+   "6849c440ebdc77125771f851409f13a9651a31926d88e0d7c99421881a63024c",
+   "5ad4e8cf117e2dced36e4bed33f0e6a91cdfd97c840389d44a332824e278eed7",
+   "08803c4dc3b3d01ac1b01fb2860b1d8ba57de9548b8e0b78185692e34d45c9b4",
+   "776344c13c6583d8acbc79256e0247bb08256e264e0859db98c78fdd4af84d94",
+   "b411b6c12b98fc309b7a70c8ed4bec8c377f816a892dea8ffa15105c968fe643",
+   "b411b6c12b98fc309b7a70c8ed4bec8c377f816a892dea8ffa15105c968fe643",
+   "ba4fe983eac780fc6134a416201d3976f74675977cbc3cfd680519cc3a369c7c",
+   "ba4fe983eac780fc6134a416201d3976f74675977cbc3cfd680519cc3a369c7c",
+   "c91926ed3208b7a112c364a4aab13454a8bf07965c67b3f6ce38ac0f9154e8a6",
+   "6849c440ebdc77125771f851409f13a9651a31926d88e0d7c99421881a63024c"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v1b881ca6fb97",
+   "vc99c08aa946c"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the green diamond and the red circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red circle\" or \"the green diamond\"."
+ },
+ {
+  "pair_id": "M-region-011/B/g96/o24",
+  "dir": "images-v2/M-region-011_B_g96_o24",
+  "frame_hashes": [
+   "f4cf4f81bc9a9d52d4107e29ece391bafdd3a8e00c80913da35e6f8a26900932",
+   "04a69e63d6d56cf6b1322f680f47892f1e289320e7baaa69ee12001adfd0e487",
+   "5cde981413adfe2f88c959a36f40c576c0f911635e264aac4742a11bb1d5b784",
+   "5cde981413adfe2f88c959a36f40c576c0f911635e264aac4742a11bb1d5b784",
+   "850368eef2cd6006239017402294fd1fe85fa26977659c4695033d88df4fe33d",
+   "850368eef2cd6006239017402294fd1fe85fa26977659c4695033d88df4fe33d",
+   "c0a9c2547f804e10adcfee53dabcac0c88b58c74c917e76bc6321e2fb83dd8c6",
+   "d305bcd34bcc2122b3ac1353868db92ec00799bb70c7f2ab99740f8afd222ec8",
+   "dbc4dfa4a74bf8f38320bd38e23f4ff704ca8bcb5ddf92e3da4597f44da4a378",
+   "f4cf4f81bc9a9d52d4107e29ece391bafdd3a8e00c80913da35e6f8a26900932"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "vfccc864f4b1b",
+   "v9ebbda61a034"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the red triangle and the green square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green square\" or \"the red triangle\"."
+ },
+ {
+  "pair_id": "M-region-012/B/g96/o0",
+  "dir": "images-v2/M-region-012_B_g96_o0",
+  "frame_hashes": [
+   "aa02782368798d735cae1a463c4037e844f11a593a97598bfd4a60b43729798d",
+   "1b59fb36da1820c9ba22da77a9d7491401bf2836ebc3d9213864a27e76ff7fd5",
+   "00677334ce40613508d7eb3c50f7b3e6f86bb02d173f53c98f1a2b3ec64cb418",
+   "00677334ce40613508d7eb3c50f7b3e6f86bb02d173f53c98f1a2b3ec64cb418",
+   "4b7b69fb03729238fc91ab5dfbfcaad8147d4c65912a7605c6660d1143f69ed6",
+   "4b7b69fb03729238fc91ab5dfbfcaad8147d4c65912a7605c6660d1143f69ed6",
+   "870c1ae022ef46413a190f45fd5a29fd0c485d97d346cd656309362af4807bb1",
+   "ac06a20093457fe516f3b10ae28a867b3c309a708655b00c9d42ada845a1d55d",
+   "c77322a5def3bb190ef9a4ea6b265da36c91c22fd68485e3530b8110993833d3",
+   "aa02782368798d735cae1a463c4037e844f11a593a97598bfd4a60b43729798d"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "v1d2d39d85d91",
+   "v4194f69835f7"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.143,
+    "v2": -0.143
+   }
+  },
+  "prompt": "This video shows two objects: the green circle and the red diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the red diamond\"."
+ },
+ {
+  "pair_id": "M-region-013/B/g96/o0",
+  "dir": "images-v2/M-region-013_B_g96_o0",
+  "frame_hashes": [
+   "4d17ac7fa45bf3ea9f75722abf228c3b3becbb282950a9a6bc3efa2519b72d17",
+   "a3ef923238940fac27548f5e58932231f68c7cde810c0ec7a44732a8b610643a",
+   "1fd36bc94b6cd627f09b928994b450194352fee5b28d61967595d8fc977fcb59",
+   "1fd36bc94b6cd627f09b928994b450194352fee5b28d61967595d8fc977fcb59",
+   "a7914fe73ba454b020c28671ccae08d52aa644a86c35256874ed37dd24d6d004",
+   "a7914fe73ba454b020c28671ccae08d52aa644a86c35256874ed37dd24d6d004",
+   "8c69adf93261dbcead53d6f8776a7e23b28d31d2e139d9ba9dc3eb2cd13bebb7",
+   "b93554d3f0d0f286d34db52798b44325fccfb5821c07b28f2650cd18cc8b7203",
+   "e476c5f5286f6af72a72f214786eb9095cfd7137d5573a58646afdb2041e1a9d",
+   "4d17ac7fa45bf3ea9f75722abf228c3b3becbb282950a9a6bc3efa2519b72d17"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "v937912d4a358",
+   "v4af6d14fe4ac"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.143,
+    "v2": -0.143
+   }
+  },
+  "prompt": "This video shows two objects: the blue circle and the purple diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the blue circle\"."
+ },
+ {
+  "pair_id": "M-region-014/B/g96/o-24",
+  "dir": "images-v2/M-region-014_B_g96_o-24",
+  "frame_hashes": [
+   "d8a4ff429e227bcb581d5136fa7ee5862417a62d1dd022600de0df6e58cf4170",
+   "0c283f00403e1375dd3b61e613bcd235bb917e45251c408ac2b0665111108e3a",
+   "012cba016b1b4cd6fdf5539112cd85024d50509f97a54f2b657b39bbdde56b5e",
+   "012cba016b1b4cd6fdf5539112cd85024d50509f97a54f2b657b39bbdde56b5e",
+   "31867c1ca7681bd652a85571738a359bdbe400d786e7f2e6c6be14f75efa3f41",
+   "6557e03e839273558602390ca583129d84079be826cccfa404076fca9148a618",
+   "266f6c064c26c7cd4d558a0708082056b526b11e1febbde467ab5fc5ac7ddaa6",
+   "37deece6efaedead202b4f8e952c3ed069b21346dd933d1cf4ac58080603332f",
+   "6557e03e839273558602390ca583129d84079be826cccfa404076fca9148a618",
+   "d8a4ff429e227bcb581d5136fa7ee5862417a62d1dd022600de0df6e58cf4170"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "vf039eff8dbdd",
+   "v95b58aa50382"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the purple triangle and the blue square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple triangle\" or \"the blue square\"."
+ },
+ {
+  "pair_id": "M-region-015/B/g96/o-24",
+  "dir": "images-v2/M-region-015_B_g96_o-24",
+  "frame_hashes": [
+   "3e8d100bad1629e30739558b0170a93e9c9d3fb980b6724ae2f17d88ddb9b8c0",
+   "2c99305afcbcc2d8dca54517f90a15ba71ebb3212105ccac832a67fd8aed0c09",
+   "1d69ec20edc21f98717fa4775446440556e15e908635de06a7f69d1a10c0d792",
+   "be9254a54b2242051fc9283a5f0c9ae96827611de35eb79d53644f5119622ccc",
+   "3602ac1c2eed0249975d078a0b4c84d91d8076fc4f2a7b380a72256a9afd22e5",
+   "916742910c2edcdb0435dc93c6d2d8e77c8da9801701d30ddb2cff619f559cb8",
+   "be9254a54b2242051fc9283a5f0c9ae96827611de35eb79d53644f5119622ccc",
+   "c9fb4542d05778216765dcdccfabe5b2bb54aa02c6da4b7f3d8011951098b71a",
+   "916742910c2edcdb0435dc93c6d2d8e77c8da9801701d30ddb2cff619f559cb8",
+   "3e8d100bad1629e30739558b0170a93e9c9d3fb980b6724ae2f17d88ddb9b8c0"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "v3e5b608851e6",
+   "v7ae5ca8c0f16"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.071,
+    "v2": 0.071
+   }
+  },
+  "prompt": "This video shows two objects: the red square and the green triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the green triangle\"."
+ },
+ {
+  "pair_id": "M-pulse-000/B/g96/o24",
+  "dir": "images-v2/M-pulse-000_B_g96_o24",
+  "frame_hashes": [
+   "e3a1658a659ef2b07e1a59a9fa751d57e409631978dfda4107e023bbe335bcb4",
+   "6f663c621fa17400a33cbe979c0bebdff305138bcae41db836bdcbef05707f52",
+   "0fd744495e2338d7de94f351cc6427d318d998e3d8bec15f1cef537b318c66d5",
+   "ac05c3103ec5937f489ce28eec412edda1832090d37c0866fc0204a80a0be781",
+   "727a5f973e12fab275803bd09ff0b698db4d286032c17e573fd80d3e9edd4242",
+   "a491fd5a80013f5db067b84a35297cf72ee08c7c4b9a15497a31899ea6825421",
+   "e19fbc4c2e40850635394c9d94677828458c9bf5ee474fea6d942ce8d31ac7f7",
+   "e19fbc4c2e40850635394c9d94677828458c9bf5ee474fea6d942ce8d31ac7f7",
+   "a491fd5a80013f5db067b84a35297cf72ee08c7c4b9a15497a31899ea6825421",
+   "e3a1658a659ef2b07e1a59a9fa751d57e409631978dfda4107e023bbe335bcb4"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v904e45eadb6a",
+   "vae16a538d368"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.214,
+    "v2": 0.214
+   }
+  },
+  "prompt": "This video shows two objects: the purple triangle and the green diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green diamond\" or \"the purple triangle\"."
+ },
+ {
+  "pair_id": "M-pulse-001/B/g96/o24",
+  "dir": "images-v2/M-pulse-001_B_g96_o24",
+  "frame_hashes": [
+   "f07e30c8be3259b4ee0c2fcf4735282dbc37efa9509814068704b00fbd769965",
+   "5efbdec467259daf27b1f9e6323087483c0f67e71460018e4918a51b09e93bb4",
+   "54f2c1483965f2bd938bb853a074e923bcf33886946ecb25e5801fc4e5cec857",
+   "8fa75dc0792d74c6f842ab9e2623b7b66055beed15f9dfa62d5183ec426783d3",
+   "ad72a60508b8b0ca8948078b8ab78845d41ee76ad1c96f2b53bfe2446e1460d7",
+   "bce1003bcae11b0766b9adf5393eb552dabe15cfb18ed48a266fa0365651aad8",
+   "8fa75dc0792d74c6f842ab9e2623b7b66055beed15f9dfa62d5183ec426783d3",
+   "debf8b55bb9afb53eb26564ddce36a299bef22175eff0018faa27ab8252cb87e",
+   "bce1003bcae11b0766b9adf5393eb552dabe15cfb18ed48a266fa0365651aad8",
+   "f07e30c8be3259b4ee0c2fcf4735282dbc37efa9509814068704b00fbd769965"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "ve28641761daa",
+   "v4c5fecc4b795"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the red triangle and the blue diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red triangle\" or \"the blue diamond\"."
+ },
+ {
+  "pair_id": "M-pulse-002/B/g96/o0",
+  "dir": "images-v2/M-pulse-002_B_g96_o0",
+  "frame_hashes": [
+   "f07e30c8be3259b4ee0c2fcf4735282dbc37efa9509814068704b00fbd769965",
+   "5efbdec467259daf27b1f9e6323087483c0f67e71460018e4918a51b09e93bb4",
+   "54f2c1483965f2bd938bb853a074e923bcf33886946ecb25e5801fc4e5cec857",
+   "8fa75dc0792d74c6f842ab9e2623b7b66055beed15f9dfa62d5183ec426783d3",
+   "ad72a60508b8b0ca8948078b8ab78845d41ee76ad1c96f2b53bfe2446e1460d7",
+   "bce1003bcae11b0766b9adf5393eb552dabe15cfb18ed48a266fa0365651aad8",
+   "8fa75dc0792d74c6f842ab9e2623b7b66055beed15f9dfa62d5183ec426783d3",
+   "debf8b55bb9afb53eb26564ddce36a299bef22175eff0018faa27ab8252cb87e",
+   "bce1003bcae11b0766b9adf5393eb552dabe15cfb18ed48a266fa0365651aad8",
+   "f07e30c8be3259b4ee0c2fcf4735282dbc37efa9509814068704b00fbd769965"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "vc4bc0ba4b98f",
+   "v3d2f425cdc12"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the red triangle and the blue diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red triangle\" or \"the blue diamond\"."
+ },
+ {
+  "pair_id": "M-pulse-003/B/g96/o-24",
+  "dir": "images-v2/M-pulse-003_B_g96_o-24",
+  "frame_hashes": [
+   "e3a1658a659ef2b07e1a59a9fa751d57e409631978dfda4107e023bbe335bcb4",
+   "6f663c621fa17400a33cbe979c0bebdff305138bcae41db836bdcbef05707f52",
+   "0fd744495e2338d7de94f351cc6427d318d998e3d8bec15f1cef537b318c66d5",
+   "ac05c3103ec5937f489ce28eec412edda1832090d37c0866fc0204a80a0be781",
+   "727a5f973e12fab275803bd09ff0b698db4d286032c17e573fd80d3e9edd4242",
+   "a491fd5a80013f5db067b84a35297cf72ee08c7c4b9a15497a31899ea6825421",
+   "e19fbc4c2e40850635394c9d94677828458c9bf5ee474fea6d942ce8d31ac7f7",
+   "e19fbc4c2e40850635394c9d94677828458c9bf5ee474fea6d942ce8d31ac7f7",
+   "a491fd5a80013f5db067b84a35297cf72ee08c7c4b9a15497a31899ea6825421",
+   "e3a1658a659ef2b07e1a59a9fa751d57e409631978dfda4107e023bbe335bcb4"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "v27f8a0e8481a",
+   "veac7b91955a2"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.214,
+    "v2": 0.214
+   }
+  },
+  "prompt": "This video shows two objects: the purple triangle and the green diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green diamond\" or \"the purple triangle\"."
+ },
+ {
+  "pair_id": "M-pulse-004/B/g96/o0",
+  "dir": "images-v2/M-pulse-004_B_g96_o0",
+  "frame_hashes": [
+   "55d9a2eed7a326613e7cedabc8178c4186eec3fe41c992bb9012c4fd03e252ca",
+   "35e5be47cf9e9515afe54cb98f52aff7aeff909dd46c04299a8046ca694d8eea",
+   "12b95e07e633dcaff361a2c18afe4db653c10944951398d07916ba9e608517e1",
+   "8dde9fe5f09588db19752d2c48bbdca329643b28b377e757fbcc0eafa4e182e0",
+   "35e5be47cf9e9515afe54cb98f52aff7aeff909dd46c04299a8046ca694d8eea",
+   "e2f686d9f6582625969e91939f92c2df4307c80f71da42e94c19b08224875d74",
+   "8dde9fe5f09588db19752d2c48bbdca329643b28b377e757fbcc0eafa4e182e0",
+   "bad4712ca53122a366e9659c3ccff4a29c2aae4c24e81028042acc9a7faf5080",
+   "ef8a24762795958cf974acffc30374932c7fc31ec16830731b6cc7f7caea2038",
+   "55d9a2eed7a326613e7cedabc8178c4186eec3fe41c992bb9012c4fd03e252ca"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "vc34d06d608b8",
+   "vd6d96760fd9b"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.143,
+    "v2": -0.143
+   }
+  },
+  "prompt": "This video shows two objects: the purple diamond and the green triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the green triangle\"."
+ },
+ {
+  "pair_id": "M-pulse-005/B/g96/o0",
+  "dir": "images-v2/M-pulse-005_B_g96_o0",
+  "frame_hashes": [
+   "9b16d1cff3a14d1cf9e274676cdd708e22fef397362ccc7da6bd872c7259607c",
+   "1f90603f88ca162289ab94e610a5f104289168e6b377a89c2c9e2fb84f288b52",
+   "3d503c2324b2964f4d0e7d351517b8818721d1d6336c0f60fa531a4fd1d0d09b",
+   "5aaed59823578f5764a240a065ad6fec05747ab9de153a070ca10cedeb87f32d",
+   "1f90603f88ca162289ab94e610a5f104289168e6b377a89c2c9e2fb84f288b52",
+   "65e94dc8b456e3dc7942f1ee9bcfe67c5113f64a6a30e2040a8234d39e85e704",
+   "5aaed59823578f5764a240a065ad6fec05747ab9de153a070ca10cedeb87f32d",
+   "9abbf057dbb34fba3a1e3d0a9e08deb6186cc1ccbc178225d2b97c62ac8ada44",
+   "c2fc428e07876fc7ca7e78a25afd3de242974e64cf402328f7a919597c96195c",
+   "9b16d1cff3a14d1cf9e274676cdd708e22fef397362ccc7da6bd872c7259607c"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v949728619165",
+   "v4a332b6380cc"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the green square and the purple circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green square\"."
+ },
+ {
+  "pair_id": "M-pulse-006/B/g96/o24",
+  "dir": "images-v2/M-pulse-006_B_g96_o24",
+  "frame_hashes": [
+   "2e74384334a8ed9d719a6f86ecb9dab942f340105aebff1b966f5c61cb36278c",
+   "4c2e0e163adc0ceaf3c29dad6a471413eb83255e780972fafb90ecfc6219d46a",
+   "0a5733102b61dd6d78b3065888045969b79326e06fd51db9c505a0159152b169",
+   "4cd4da8d09912f885559cf7e1c675a756f1ac1a2ef11ad4c7917c8766c8a3e02",
+   "59b1391e1e3090c8c8d755309917ad082e4d1f2851525947e519a3294eeacbd6",
+   "59b1391e1e3090c8c8d755309917ad082e4d1f2851525947e519a3294eeacbd6",
+   "a5274348606a4cdc362c0379dd0151e89b096a3c50f686e395b9aa609f781f2c",
+   "a5274348606a4cdc362c0379dd0151e89b096a3c50f686e395b9aa609f781f2c",
+   "b9ac9a4dfc73b8612b9e8855c7396362796e640de313e5290ea69ac304ff2f35",
+   "2e74384334a8ed9d719a6f86ecb9dab942f340105aebff1b966f5c61cb36278c"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "vb43b03d080d3",
+   "v7e4c2c715f77"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the blue square and the red circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue square\" or \"the red circle\"."
+ },
+ {
+  "pair_id": "M-pulse-007/B/g96/o-24",
+  "dir": "images-v2/M-pulse-007_B_g96_o-24",
+  "frame_hashes": [
+   "9b16d1cff3a14d1cf9e274676cdd708e22fef397362ccc7da6bd872c7259607c",
+   "1f90603f88ca162289ab94e610a5f104289168e6b377a89c2c9e2fb84f288b52",
+   "3d503c2324b2964f4d0e7d351517b8818721d1d6336c0f60fa531a4fd1d0d09b",
+   "5aaed59823578f5764a240a065ad6fec05747ab9de153a070ca10cedeb87f32d",
+   "1f90603f88ca162289ab94e610a5f104289168e6b377a89c2c9e2fb84f288b52",
+   "65e94dc8b456e3dc7942f1ee9bcfe67c5113f64a6a30e2040a8234d39e85e704",
+   "5aaed59823578f5764a240a065ad6fec05747ab9de153a070ca10cedeb87f32d",
+   "9abbf057dbb34fba3a1e3d0a9e08deb6186cc1ccbc178225d2b97c62ac8ada44",
+   "c2fc428e07876fc7ca7e78a25afd3de242974e64cf402328f7a919597c96195c",
+   "9b16d1cff3a14d1cf9e274676cdd708e22fef397362ccc7da6bd872c7259607c"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "vbeae69d46897",
+   "v7b36d2319c30"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the green square and the purple circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green square\"."
+ },
+ {
+  "pair_id": "M-pulse-008/B/g96/o0",
+  "dir": "images-v2/M-pulse-008_B_g96_o0",
+  "frame_hashes": [
+   "4658a1b482bb8bead303e912253952b71b35ff9620a7e4dbe9fecab4ed875f10",
+   "1d9773499ecff660744051b5283227e93e7bc4223b9b80fa9eee7bd575bdece3",
+   "059cca8e89640469f54a24616c393be53f654c91a91bb613d9d7d0e62e282b6f",
+   "059cca8e89640469f54a24616c393be53f654c91a91bb613d9d7d0e62e282b6f",
+   "1d9773499ecff660744051b5283227e93e7bc4223b9b80fa9eee7bd575bdece3",
+   "5371f8f5a705b58cba336ea85b23b627b4e87c8dabff74c4f240bc686cf73c29",
+   "2e37472c099f6eee35220f66e3a2b2e3634302fc6c47c05b1ef1618a60c20b69",
+   "e9af177592b003c1302d01b2ee715cdadfa4637ad825300dc8da93886886dc1b",
+   "5d1fbc0c71240b63518bfe88c3c2c0f5fe11dd8e7321dc86cb0e81644c5e57da",
+   "4658a1b482bb8bead303e912253952b71b35ff9620a7e4dbe9fecab4ed875f10"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v7512456531f1",
+   "vce7e635711d0"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.214,
+    "v2": -0.214
+   }
+  },
+  "prompt": "This video shows two objects: the red diamond and the blue triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the red diamond\"."
+ },
+ {
+  "pair_id": "M-pulse-009/B/g96/o-24",
+  "dir": "images-v2/M-pulse-009_B_g96_o-24",
+  "frame_hashes": [
+   "4658a1b482bb8bead303e912253952b71b35ff9620a7e4dbe9fecab4ed875f10",
+   "1d9773499ecff660744051b5283227e93e7bc4223b9b80fa9eee7bd575bdece3",
+   "059cca8e89640469f54a24616c393be53f654c91a91bb613d9d7d0e62e282b6f",
+   "059cca8e89640469f54a24616c393be53f654c91a91bb613d9d7d0e62e282b6f",
+   "1d9773499ecff660744051b5283227e93e7bc4223b9b80fa9eee7bd575bdece3",
+   "5371f8f5a705b58cba336ea85b23b627b4e87c8dabff74c4f240bc686cf73c29",
+   "2e37472c099f6eee35220f66e3a2b2e3634302fc6c47c05b1ef1618a60c20b69",
+   "e9af177592b003c1302d01b2ee715cdadfa4637ad825300dc8da93886886dc1b",
+   "5d1fbc0c71240b63518bfe88c3c2c0f5fe11dd8e7321dc86cb0e81644c5e57da",
+   "4658a1b482bb8bead303e912253952b71b35ff9620a7e4dbe9fecab4ed875f10"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "vfe8643f3078f",
+   "v380958f3719d"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.214,
+    "v2": -0.214
+   }
+  },
+  "prompt": "This video shows two objects: the red diamond and the blue triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the red diamond\"."
+ },
+ {
+  "pair_id": "M-pulse-010/B/g96/o-24",
+  "dir": "images-v2/M-pulse-010_B_g96_o-24",
+  "frame_hashes": [
+   "3dbf2a4f14026bfd93b53088ce364cec0dec68848665f2acab5b07f0a64f488e",
+   "0b150d45e3862025ff29d7b17a55ce8c6c4a0820533d71b5b3ec258e6b87f696",
+   "3719febb3b741ab53c804e832ec46f545304c6a4c231575497625857f64d4bb1",
+   "70279e00b41b0745e1b5c1c969cd8be11ea91b2ab8e6891d838f8fafbfef899d",
+   "0b150d45e3862025ff29d7b17a55ce8c6c4a0820533d71b5b3ec258e6b87f696",
+   "4aea25a750a9d38f2c430053d06082085a5f69e082812639345ee613ee26ae73",
+   "911b1f76125005a0ceaad4d5dddf7c54c4c511655d68b04bb15e8bf40cb98b03",
+   "911b1f76125005a0ceaad4d5dddf7c54c4c511655d68b04bb15e8bf40cb98b03",
+   "d480b594adab8ccd76e5a11a672d2e80036ff36635a57916fcc0c125b08b02e9",
+   "3dbf2a4f14026bfd93b53088ce364cec0dec68848665f2acab5b07f0a64f488e"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o0",
+  "videos": [
+   "v785b2baf7ae9",
+   "vd79dbc729794"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the blue circle and the red square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the blue circle\"."
+ },
+ {
+  "pair_id": "M-pulse-011/B/g96/o0",
+  "dir": "images-v2/M-pulse-011_B_g96_o0",
+  "frame_hashes": [
+   "2e74384334a8ed9d719a6f86ecb9dab942f340105aebff1b966f5c61cb36278c",
+   "4c2e0e163adc0ceaf3c29dad6a471413eb83255e780972fafb90ecfc6219d46a",
+   "0a5733102b61dd6d78b3065888045969b79326e06fd51db9c505a0159152b169",
+   "4cd4da8d09912f885559cf7e1c675a756f1ac1a2ef11ad4c7917c8766c8a3e02",
+   "59b1391e1e3090c8c8d755309917ad082e4d1f2851525947e519a3294eeacbd6",
+   "59b1391e1e3090c8c8d755309917ad082e4d1f2851525947e519a3294eeacbd6",
+   "a5274348606a4cdc362c0379dd0151e89b096a3c50f686e395b9aa609f781f2c",
+   "a5274348606a4cdc362c0379dd0151e89b096a3c50f686e395b9aa609f781f2c",
+   "b9ac9a4dfc73b8612b9e8855c7396362796e640de313e5290ea69ac304ff2f35",
+   "2e74384334a8ed9d719a6f86ecb9dab942f340105aebff1b966f5c61cb36278c"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "vab70755368d5",
+   "ve3e71410f7fe"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": 0.143,
+    "v2": 0.143
+   }
+  },
+  "prompt": "This video shows two objects: the blue square and the red circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue square\" or \"the red circle\"."
+ },
+ {
+  "pair_id": "M-pulse-012/B/g96/o24",
+  "dir": "images-v2/M-pulse-012_B_g96_o24",
+  "frame_hashes": [
+   "ca105c579df9dd9ef3c6c1b575fd64518d2b0c3a1e65d89bc2f4dc506d75a6b8",
+   "6a8e1698a504e69ae8da2eff7b50ee8471560abcdd830239752934864a09bc78",
+   "4b45078201f6b47d1c763216f5524cb5568e1c69ec3bc5227990e0884cc1e06e",
+   "4b45078201f6b47d1c763216f5524cb5568e1c69ec3bc5227990e0884cc1e06e",
+   "821391eae7b54ed5336a2b757586999647efa4237cd02a814c4a9fe8fd409d92",
+   "ae9c5549777b0cf590490c87f1ad33ac8100457904faa7c20f6395fee7ae7660",
+   "65a5911726ca437c641e83ca3ccb152153567d618ff29dc267dc1866092fb2fb",
+   "b1bdfca5304617935b440048c2f36a7807271ec3ed0caf3ec8d064adc3c4de85",
+   "ae9c5549777b0cf590490c87f1ad33ac8100457904faa7c20f6395fee7ae7660",
+   "ca105c579df9dd9ef3c6c1b575fd64518d2b0c3a1e65d89bc2f4dc506d75a6b8"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "v610598a2b996",
+   "ve410b72e385c"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the green circle and the purple square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple square\"."
+ },
+ {
+  "pair_id": "M-pulse-013/B/g96/o0",
+  "dir": "images-v2/M-pulse-013_B_g96_o0",
+  "frame_hashes": [
+   "55d9a2eed7a326613e7cedabc8178c4186eec3fe41c992bb9012c4fd03e252ca",
+   "35e5be47cf9e9515afe54cb98f52aff7aeff909dd46c04299a8046ca694d8eea",
+   "12b95e07e633dcaff361a2c18afe4db653c10944951398d07916ba9e608517e1",
+   "8dde9fe5f09588db19752d2c48bbdca329643b28b377e757fbcc0eafa4e182e0",
+   "35e5be47cf9e9515afe54cb98f52aff7aeff909dd46c04299a8046ca694d8eea",
+   "e2f686d9f6582625969e91939f92c2df4307c80f71da42e94c19b08224875d74",
+   "8dde9fe5f09588db19752d2c48bbdca329643b28b377e757fbcc0eafa4e182e0",
+   "bad4712ca53122a366e9659c3ccff4a29c2aae4c24e81028042acc9a7faf5080",
+   "ef8a24762795958cf974acffc30374932c7fc31ec16830731b6cc7f7caea2038",
+   "55d9a2eed7a326613e7cedabc8178c4186eec3fe41c992bb9012c4fd03e252ca"
+  ],
+  "still_objects": [
+   "rest",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "rest"
+  ],
+  "lead_object": "o1",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o1",
+  "videos": [
+   "vcce14b317c97",
+   "vae4767064386"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.143,
+    "v2": -0.143
+   }
+  },
+  "prompt": "This video shows two objects: the purple diamond and the green triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the green triangle\"."
+ },
+ {
+  "pair_id": "M-pulse-014/B/g96/o-24",
+  "dir": "images-v2/M-pulse-014_B_g96_o-24",
+  "frame_hashes": [
+   "ca105c579df9dd9ef3c6c1b575fd64518d2b0c3a1e65d89bc2f4dc506d75a6b8",
+   "6a8e1698a504e69ae8da2eff7b50ee8471560abcdd830239752934864a09bc78",
+   "4b45078201f6b47d1c763216f5524cb5568e1c69ec3bc5227990e0884cc1e06e",
+   "4b45078201f6b47d1c763216f5524cb5568e1c69ec3bc5227990e0884cc1e06e",
+   "821391eae7b54ed5336a2b757586999647efa4237cd02a814c4a9fe8fd409d92",
+   "ae9c5549777b0cf590490c87f1ad33ac8100457904faa7c20f6395fee7ae7660",
+   "65a5911726ca437c641e83ca3ccb152153567d618ff29dc267dc1866092fb2fb",
+   "b1bdfca5304617935b440048c2f36a7807271ec3ed0caf3ec8d064adc3c4de85",
+   "ae9c5549777b0cf590490c87f1ad33ac8100457904faa7c20f6395fee7ae7660",
+   "ca105c579df9dd9ef3c6c1b575fd64518d2b0c3a1e65d89bc2f4dc506d75a6b8"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": true,
+  "event_A_actor": "o0",
+  "videos": [
+   "vc6246c782b73",
+   "vf06db70f8bba"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the green circle and the purple square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple square\"."
+ },
+ {
+  "pair_id": "M-pulse-015/B/g96/o24",
+  "dir": "images-v2/M-pulse-015_B_g96_o24",
+  "frame_hashes": [
+   "3dbf2a4f14026bfd93b53088ce364cec0dec68848665f2acab5b07f0a64f488e",
+   "0b150d45e3862025ff29d7b17a55ce8c6c4a0820533d71b5b3ec258e6b87f696",
+   "3719febb3b741ab53c804e832ec46f545304c6a4c231575497625857f64d4bb1",
+   "70279e00b41b0745e1b5c1c969cd8be11ea91b2ab8e6891d838f8fafbfef899d",
+   "0b150d45e3862025ff29d7b17a55ce8c6c4a0820533d71b5b3ec258e6b87f696",
+   "4aea25a750a9d38f2c430053d06082085a5f69e082812639345ee613ee26ae73",
+   "911b1f76125005a0ceaad4d5dddf7c54c4c511655d68b04bb15e8bf40cb98b03",
+   "911b1f76125005a0ceaad4d5dddf7c54c4c511655d68b04bb15e8bf40cb98b03",
+   "d480b594adab8ccd76e5a11a672d2e80036ff36635a57916fcc0c125b08b02e9",
+   "3dbf2a4f14026bfd93b53088ce364cec0dec68848665f2acab5b07f0a64f488e"
+  ],
+  "still_objects": [
+   "rest",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "o0",
+   "o1",
+   "o1",
+   "o0",
+   "rest"
+  ],
+  "lead_object": "o0",
+  "lead_is_event_A_actor": false,
+  "event_A_actor": "o1",
+  "videos": [
+   "v8d31cd3e385d",
+   "ve18a082e0091"
+  ],
+  "ok": true,
+  "algorithm": "image_control v2 (stride 12 phase 6; rest x2; hash order within object; XYYXXYYX); lead = balanced block factor",
+  "checks": {
+   "sampled_multisets_equal": true,
+   "ordered_lists_equal": true,
+   "precedence_lead_over_other": 0.5,
+   "n_images": 10,
+   "n_rest": 2,
+   "kendall_tau_vs_time": {
+    "v1": -0.071,
+    "v2": -0.071
+   }
+  },
+  "prompt": "This video shows two objects: the blue circle and the red square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the blue circle\"."
+ }
+]

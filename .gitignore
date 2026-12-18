@@ -1,0 +1,20 @@
+# New outputs (reproductions, regenerated stimuli, reruns) go under runs/; the original records stay committed
+runs/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# OS
+.DS_Store

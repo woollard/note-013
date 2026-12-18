@@ -1,0 +1,270 @@
+{
+ "M1": {
+  "n_families": 24,
+  "by_kind": {
+   "rise": 8,
+   "region": 8,
+   "pulse": 8
+  },
+  "anchors": {
+   "centre": 8,
+   "onset": 8,
+   "offset": 8
+  },
+  "anchors_by_kind": {
+   "rise": {
+    "centre": 2,
+    "onset": 3,
+    "offset": 3
+   },
+   "region": {
+    "onset": 3,
+    "offset": 2,
+    "centre": 3
+   },
+   "pulse": {
+    "offset": 3,
+    "onset": 2,
+    "centre": 3
+   }
+  },
+  "factor_ones_by_kind": {
+   "rise": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "region": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "pulse": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "image_lead_is_A": {
+   "true": 12,
+   "false": 12
+  },
+  "colour_counts": {
+   "purple": 12,
+   "green": 12,
+   "red": 12,
+   "blue": 12
+  },
+  "shape_counts": {
+   "circle": 12,
+   "triangle": 12,
+   "diamond": 12,
+   "square": 12
+  },
+  "colour_x_actor_role": {
+   "green:actorA": 8,
+   "blue:actorA": 8,
+   "red:actorA": 4,
+   "purple:actorA": 4
+  }
+ },
+ "M2": {
+  "n_families": 24,
+  "by_kind": {
+   "rise": 8,
+   "region": 8,
+   "pulse": 8
+  },
+  "anchors": {
+   "onset": 8,
+   "offset": 8,
+   "centre": 8
+  },
+  "anchors_by_kind": {
+   "rise": {
+    "onset": 2,
+    "offset": 3,
+    "centre": 3
+   },
+   "region": {
+    "onset": 3,
+    "offset": 3,
+    "centre": 2
+   },
+   "pulse": {
+    "offset": 2,
+    "centre": 3,
+    "onset": 3
+   }
+  },
+  "factor_ones_by_kind": {
+   "rise": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "region": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "pulse": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "image_lead_is_A": {
+   "true": 12,
+   "false": 12
+  },
+  "colour_counts": {
+   "purple": 12,
+   "green": 12,
+   "red": 12,
+   "blue": 12
+  },
+  "shape_counts": {
+   "diamond": 12,
+   "square": 12,
+   "circle": 12,
+   "triangle": 12
+  },
+  "colour_x_actor_role": {
+   "purple:actorA": 8,
+   "red:actorA": 8,
+   "green:actorA": 4,
+   "blue:actorA": 4
+  }
+ },
+ "all": {
+  "n_families": 48,
+  "by_kind": {
+   "rise": 16,
+   "region": 16,
+   "pulse": 16
+  },
+  "anchors": {
+   "centre": 16,
+   "onset": 16,
+   "offset": 16
+  },
+  "anchors_by_kind": {
+   "rise": {
+    "centre": 5,
+    "onset": 5,
+    "offset": 6
+   },
+   "region": {
+    "onset": 6,
+    "offset": 5,
+    "centre": 5
+   },
+   "pulse": {
+    "offset": 5,
+    "centre": 6,
+    "onset": 5
+   }
+  },
+  "factor_ones_by_kind": {
+   "rise": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "region": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "pulse": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "image_lead_is_A": {
+   "true": 24,
+   "false": 24
+  },
+  "colour_counts": {
+   "purple": 24,
+   "green": 24,
+   "red": 24,
+   "blue": 24
+  },
+  "shape_counts": {
+   "circle": 24,
+   "triangle": 24,
+   "diamond": 24,
+   "square": 24
+  },
+  "colour_x_actor_role": {
+   "green:actorA": 12,
+   "purple:actorA": 12,
+   "red:actorA": 12,
+   "blue:actorA": 12
+  }
+ },
+ "direction": {
+  "M1": {
+   "n": 8,
+   "factor_ones": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "M2": {
+   "n": 8,
+   "factor_ones": [
+    4,
+    4,
+    4,
+    4
+   ]
+  }
+ },
+ "image_lead_x_actor_x_side_per_kind": {
+  "rise": {
+   "(True, 1, 1)": 2,
+   "(True, 0, 1)": 2,
+   "(True, 1, 0)": 2,
+   "(False, 0, 0)": 2,
+   "(False, 1, 0)": 2,
+   "(False, 0, 1)": 2,
+   "(False, 1, 1)": 2,
+   "(True, 0, 0)": 2
+  },
+  "region": {
+   "(True, 1, 0)": 2,
+   "(True, 0, 1)": 2,
+   "(True, 1, 1)": 2,
+   "(False, 0, 0)": 2,
+   "(False, 0, 1)": 2,
+   "(False, 1, 1)": 2,
+   "(False, 1, 0)": 2,
+   "(True, 0, 0)": 2
+  },
+  "pulse": {
+   "(False, 1, 0)": 2,
+   "(True, 0, 1)": 2,
+   "(True, 1, 0)": 2,
+   "(False, 0, 1)": 2,
+   "(True, 0, 0)": 2,
+   "(False, 1, 1)": 2,
+   "(True, 1, 1)": 2,
+   "(False, 0, 0)": 2
+  }
+ }
+}

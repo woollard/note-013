@@ -1,0 +1,533 @@
+{
+ "config_hash": "8917c8c26ed91070",
+ "determinism": {
+  "pulse": true,
+  "region": true,
+  "rise": true
+ },
+ "gap": 36,
+ "profiles": {
+  "h264_default": {
+   "pulse": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": false,
+     "D5_decoded_open_close": false,
+     "D8_source_to_decoded_function": false,
+     "D9_nonvisual_identical": false
+    },
+    "max_abs_err_vs_source_rgb": 107,
+    "neighbour_dependence": {
+     "max_abs_diff": 70,
+     "mean_abs_diff": 0.05320712269361802,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High",
+    "size_bytes": [
+     20523,
+     20309
+    ]
+   },
+   "region": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": false,
+     "D5_decoded_open_close": false,
+     "D8_source_to_decoded_function": false,
+     "D9_nonvisual_identical": false
+    },
+    "max_abs_err_vs_source_rgb": 110,
+    "neighbour_dependence": {
+     "max_abs_diff": 91,
+     "mean_abs_diff": 0.04943936365782905,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High",
+    "size_bytes": [
+     18728,
+     18570
+    ]
+   },
+   "rise": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": false,
+     "D5_decoded_open_close": false,
+     "D8_source_to_decoded_function": false,
+     "D9_nonvisual_identical": false
+    },
+    "max_abs_err_vs_source_rgb": 100,
+    "neighbour_dependence": {
+     "max_abs_diff": 46,
+     "mean_abs_diff": 0.037656966791472714,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High",
+    "size_bytes": [
+     16639,
+     16657
+    ]
+   }
+  },
+  "h264_intra_crf": {
+   "pulse": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": false,
+     "D8_source_to_decoded_function": false,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 98,
+    "neighbour_dependence": {
+     "max_abs_diff": 34,
+     "mean_abs_diff": 0.04789019281690617,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High",
+    "size_bytes": [
+     480595,
+     480595
+    ]
+   },
+   "region": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": false,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 97,
+    "neighbour_dependence": {
+     "max_abs_diff": 45,
+     "mean_abs_diff": 0.057731976910881735,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High",
+    "size_bytes": [
+     385672,
+     385672
+    ]
+   },
+   "rise": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": false,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 101,
+    "neighbour_dependence": {
+     "max_abs_diff": 21,
+     "mean_abs_diff": 0.035808999316939885,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High",
+    "size_bytes": [
+     327346,
+     327346
+    ]
+   }
+  },
+  "h264_intra_qp": {
+   "pulse": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": true,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 93,
+    "neighbour_dependence": {
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High",
+    "size_bytes": [
+     874906,
+     874906
+    ]
+   },
+   "region": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": true,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 96,
+    "neighbour_dependence": {
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High",
+    "size_bytes": [
+     647154,
+     647154
+    ]
+   },
+   "rise": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": true,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 96,
+    "neighbour_dependence": {
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High",
+    "size_bytes": [
+     522430,
+     522430
+    ]
+   }
+  },
+  "h264_lossless_420": {
+   "pulse": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": true,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 92,
+    "neighbour_dependence": {
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High 4:4:4 Predictive",
+    "size_bytes": [
+     45190,
+     45190
+    ]
+   },
+   "region": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": true,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 94,
+    "neighbour_dependence": {
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High 4:4:4 Predictive",
+    "size_bytes": [
+     28733,
+     28733
+    ]
+   },
+   "rise": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": true,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 93,
+    "neighbour_dependence": {
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv420p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High 4:4:4 Predictive",
+    "size_bytes": [
+     23265,
+     23265
+    ]
+   }
+  },
+  "h264_lossless_444": {
+   "pulse": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": true,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 2,
+    "neighbour_dependence": {
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv444p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High 4:4:4 Predictive",
+    "size_bytes": [
+     47258,
+     47258
+    ]
+   },
+   "region": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": true,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 1,
+    "neighbour_dependence": {
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv444p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High 4:4:4 Predictive",
+    "size_bytes": [
+     30816,
+     30816
+    ]
+   },
+   "rise": {
+    "checks": {
+     "D1_frame_count": true,
+     "D2_dims_fps": true,
+     "D3_duration": true,
+     "D4_decoded_multiset": true,
+     "D5_decoded_open_close": true,
+     "D8_source_to_decoded_function": true,
+     "D9_nonvisual_identical": true
+    },
+    "max_abs_err_vs_source_rgb": 1,
+    "neighbour_dependence": {
+     "max_abs_diff": 0,
+     "mean_abs_diff": 0.0,
+     "n_source_frames": 27
+    },
+    "pix_fmt": "yuv444p",
+    "pixel_oracle_correct": true,
+    "pixel_oracle_on_decoded": [
+     "o0",
+     "o1"
+    ],
+    "profile_reported": "High 4:4:4 Predictive",
+    "size_bytes": [
+     20612,
+     20612
+    ]
+   }
+  }
+ },
+ "signal": {
+  "pulse": {
+   "changed_px": 4739,
+   "mean_abs_diff_changed": 124.89104593092776
+  },
+  "region": {
+   "changed_px": 5832,
+   "mean_abs_diff_changed": 126.28898033836306
+  },
+  "rise": {
+   "changed_px": 5832,
+   "mean_abs_diff_changed": 70.17741197988111
+  }
+ },
+ "transcode_sim": {
+  "crf23_gop250": {
+   "pulse": {
+    "frames": [
+     288,
+     288
+    ],
+    "neighbour_dependence": {
+     "max_abs_diff": 64,
+     "mean_abs_diff": 0.051439704660831136,
+     "n_source_frames": 27
+    },
+    "pixel_oracle_correct": true
+   },
+   "region": {
+    "frames": [
+     288,
+     288
+    ],
+    "neighbour_dependence": {
+     "max_abs_diff": 85,
+     "mean_abs_diff": 0.048987366023240914,
+     "n_source_frames": 27
+    },
+    "pixel_oracle_correct": true
+   },
+   "rise": {
+    "frames": [
+     288,
+     288
+    ],
+    "neighbour_dependence": {
+     "max_abs_diff": 44,
+     "mean_abs_diff": 0.03553716142143966,
+     "n_source_frames": 27
+    },
+    "pixel_oracle_correct": true
+   }
+  },
+  "crf28_gop48": {
+   "pulse": {
+    "frames": [
+     288,
+     288
+    ],
+    "neighbour_dependence": {
+     "max_abs_diff": 113,
+     "mean_abs_diff": 0.1278602641376577,
+     "n_source_frames": 27
+    },
+    "pixel_oracle_correct": true
+   },
+   "region": {
+    "frames": [
+     288,
+     288
+    ],
+    "neighbour_dependence": {
+     "max_abs_diff": 120,
+     "mean_abs_diff": 0.1438213576452135,
+     "n_source_frames": 27
+    },
+    "pixel_oracle_correct": true
+   },
+   "rise": {
+    "frames": [
+     288,
+     288
+    ],
+    "neighbour_dependence": {
+     "max_abs_diff": 105,
+     "mean_abs_diff": 0.10076713289735546,
+     "n_source_frames": 27
+    },
+    "pixel_oracle_correct": true
+   }
+  }
+ }
+}

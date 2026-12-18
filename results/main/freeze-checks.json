@@ -1,0 +1,100 @@
+{
+ "date": "2026-11-26",
+ "build": {
+  "n_videos": 224,
+  "n_pairs_verified": 112,
+  "all_pairs_ok": true,
+  "image_sets_ok": true,
+  "n_image_sets": 48,
+  "by_condition_stage": {
+   "B_interior/M1": 24,
+   "C_recognition/M3-candidate": 48,
+   "B_interior/M2": 24,
+   "A_direction/M2": 8,
+   "A_direction/M1": 8
+  }
+ },
+ "rebuild_byte_identical": {
+  "manifest_assignment_images_byte_identical": true,
+  "files_on_disk_match_manifest": true,
+  "image_files_identical": true
+ },
+ "balance_audit": "stimuli/main-v1/balance_audit.json",
+ "hashes": {
+  "manifest": "e0b3ff9b65ebd07dafdd27b81d43b058e5819032ca4bb33c2fa5142b3f845828",
+  "assignment": "543c1ac8746081fb1f2e5beb21fb5d343e45a3e66914a3008782780b534e77ad",
+  "image_sets_v2": "4250961346311cf24037bf72dcebe47779d3dbd1b4483f9807e900f1f119689e",
+  "balance_audit": "3813d8507a87ee66f1cb2604486abb25a5076b6a4cf99cab5b0773bb205384ab",
+  "plan:main-m1": "1c868f340b01cbcb273aa2b59bbfd1305fc545b3231843218d8c89f13519ee26",
+  "plan:main-m2": "4f18aeaf79ac2be9d41c4d0481bd931df9335d44ccf788ea9a7e5aefa43f60c3",
+  "plan:main-m3-candidates": "90f51944601d8f9a9f46e1cf57a994ff86eff4be0b01b3670ddd8f7a8b293e34"
+ },
+ "integrity": {
+  "main-m1": {
+   "I1_no_answer_fields_in_plan": true,
+   "I2_files_match_hashes": true,
+   "I3_answer_key_consistent": true,
+   "I4_pairs_verified_at_build": true,
+   "I5_pair_members_matched": true,
+   "I6_interior_endpoints_identical": true,
+   "I7_image_control_v2": true,
+   "M1_required_decoded_endpoint_oracle_checks": true,
+   "M2_stage_membership_matches_manifest": true,
+   "M3_no_duplicate_requests": true,
+   "M4_pair_members_not_adjacent": true,
+   "M5_complete_pairs": true
+  },
+  "main-m2": {
+   "I1_no_answer_fields_in_plan": true,
+   "I2_files_match_hashes": true,
+   "I3_answer_key_consistent": true,
+   "I4_pairs_verified_at_build": true,
+   "I5_pair_members_matched": true,
+   "I6_interior_endpoints_identical": true,
+   "I7_image_control_v2": true,
+   "M1_required_decoded_endpoint_oracle_checks": true,
+   "M2_stage_membership_matches_manifest": true,
+   "M3_no_duplicate_requests": true,
+   "M4_pair_members_not_adjacent": true,
+   "M5_complete_pairs": true
+  },
+  "main-m3-candidates": {
+   "I1_no_answer_fields_in_plan": true,
+   "I2_files_match_hashes": true,
+   "I3_answer_key_consistent": true,
+   "I4_pairs_verified_at_build": true,
+   "I5_pair_members_matched": true,
+   "I6_interior_endpoints_identical": true,
+   "I7_image_control_v2": true,
+   "M1_required_decoded_endpoint_oracle_checks": true,
+   "M2_stage_membership_matches_manifest": true,
+   "M3_no_duplicate_requests": true,
+   "M4_pair_members_not_adjacent": true,
+   "M5_complete_pairs": true,
+   "M6_images_after_videos": true,
+   "M7_image_sets_verified": true
+  }
+ },
+ "preflight_m1": {
+  "fits": true,
+  "fits_video_seconds": true,
+  "plan_authorized": true,
+  "expected_usd": 0.632776,
+  "expected_plus_retry_allowance_usd": 0.696054,
+  "video_seconds": 768,
+  "phase_video_seconds_cap": 1716,
+  "allowance_video_seconds_used": 2622,
+  "allowance_video_seconds_cap": 5100
+ },
+ "retry_margin_cumulative": {
+  "M1": "0 + 768*1.1 = 844.8 <= 1716; 2622 + 844.8 <= 5100",
+  "M2": "768 + 844.8 = 1612.8 <= 1716; 3390 + 844.8 <= 5100",
+  "M3": "1536 + 120*1.1 = 1668 <= 1716; 4158 + 132 <= 5100"
+ },
+ "dashboard": {
+  "latest_settled_pct": 27,
+  "gate_M1": "27 + 845*2.8/100 = 50.7 <= 60; reading < 50",
+  "passes": true
+ },
+ "tests": "95/95 OK (PYTHONPATH=src python3 -m unittest discover -s tests)"
+}

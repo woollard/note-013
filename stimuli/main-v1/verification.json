@@ -1,0 +1,11717 @@
+{
+ "summary": {
+  "set": "main-v1",
+  "config_hash": "8917c8c26ed91070",
+  "n_videos": 224,
+  "n_pairs_verified": 112,
+  "all_pairs_ok": true,
+  "image_sets_ok": true,
+  "n_image_sets": 48,
+  "by_condition_stage": {
+   "B_interior/M1": 24,
+   "C_recognition/M3-candidate": 48,
+   "B_interior/M2": 24,
+   "A_direction/M2": 8,
+   "A_direction/M1": 8
+  },
+  "failures": []
+ },
+ "pairs": [
+  {
+   "pair_id": "M-rise-000/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M1",
+   "videos": [
+    "v120d134fcd7d",
+    "v211f428f89a1"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       801786,
+       801786
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-000/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v946a927fe43a",
+    "v2ce6d0318a45"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       805344,
+       801164
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-001/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M2",
+   "videos": [
+    "v0ef197498f2c",
+    "v60a289a77c0f"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       633530,
+       633530
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-001/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v9a399c613d80",
+    "vcf1e62cd0715"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       635326,
+       640494
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-002/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M2",
+   "videos": [
+    "v203a69d216d4",
+    "v56b04ac52847"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       633530,
+       633530
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-002/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v1bea09438a9e",
+    "v37af76e220f6"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       635326,
+       640494
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-003/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M2",
+   "videos": [
+    "v4cb67c79261e",
+    "v6ef9c795d1b1"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       862710,
+       862710
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-003/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v79c2142e3770",
+    "vbf52a14068b5"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       861392,
+       866232
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-004/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M1",
+   "videos": [
+    "v934de372b869",
+    "vcfcc7c245555"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       662464,
+       662464
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-004/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v89942a8ac24b",
+    "v91aa8b39f72a"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       668570,
+       662680
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-005/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M1",
+   "videos": [
+    "v4457797a23c9",
+    "v91e6864887d6"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       662464,
+       662464
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-005/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v070c0ff1a2f5",
+    "v415edb352f51"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       668570,
+       662680
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-006/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M1",
+   "videos": [
+    "v7a3e12d31a3c",
+    "vf01f8e26217f"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       800364,
+       800364
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-006/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "vdef03975dba2",
+    "vc5db3585c05f"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       799676,
+       803970
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-007/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M1",
+   "videos": [
+    "v8353f8a87883",
+    "vbd3c2069838b"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       800364,
+       800364
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-007/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "vc57b1c3d574a",
+    "v75c35b0c6969"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       799676,
+       803970
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-008/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M2",
+   "videos": [
+    "v86d2cd8095ad",
+    "v7caa319172a5"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       578552,
+       578552
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-008/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v954373f8bd56",
+    "vce65a2522539"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       584150,
+       578228
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-009/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M2",
+   "videos": [
+    "v2f97bdf2a104",
+    "v3783ebafc3de"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       862710,
+       862710
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-009/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v64a22d63c8e7",
+    "v2701b53cf3d6"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       861392,
+       866232
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-010/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M2",
+   "videos": [
+    "v66206754c772",
+    "vf31fb08ff51c"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       866210,
+       866210
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-010/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "vab49b0a354f1",
+    "va174a1948184"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       869528,
+       866204
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-011/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M2",
+   "videos": [
+    "v861f5bb490e0",
+    "v57e5c95fb0f4"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       578552,
+       578552
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-011/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v4fa5e840828f",
+    "v0c1564678949"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       584150,
+       578228
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-012/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M1",
+   "videos": [
+    "v7581fc7de2e8",
+    "v8ce25f3dae00"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       801786,
+       801786
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-012/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v6c6d3ec7bd2b",
+    "v695948a37687"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       805344,
+       801164
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-013/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M1",
+   "videos": [
+    "vff7ce07480e6",
+    "ve312546570b2"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       647310,
+       647310
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-013/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "va5495923dcb3",
+    "vb3ee155554f9"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       646848,
+       654560
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-014/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M1",
+   "videos": [
+    "ve3241695a253",
+    "va2aeb3e803fd"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       647310,
+       647310
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-014/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v94ce75ddebbb",
+    "v43dd2da24ee0"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       646848,
+       654560
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-rise-015/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "rise",
+   "stage": "M2",
+   "videos": [
+    "v15f77c67c4e1",
+    "v1e05d41aec3a"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       866210,
+       866210
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-rise-015/C/s120",
+   "condition": "C_recognition",
+   "kind": "rise",
+   "stage": "M3-candidate",
+   "videos": [
+    "v544e6a83bd63",
+    "v38c085fd6e5d"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       869528,
+       866204
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-000/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M2",
+   "videos": [
+    "ve43a000818f8",
+    "v7fa7b45f7b8a"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       547866,
+       547866
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-000/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "vdacd04966115",
+    "vc956ed17eb5c"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       548478,
+       547214
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-001/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M2",
+   "videos": [
+    "v4a33982eb7d8",
+    "v08e58ec6970a"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1041062,
+       1041062
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-001/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v876ea8be920a",
+    "v5da332af8966"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1041092,
+       1042004
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-002/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M2",
+   "videos": [
+    "v272f46983570",
+    "vd08a89d8c10a"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1041062,
+       1041062
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-002/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v3a80ef974875",
+    "v4bb2f885c70c"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1041092,
+       1042004
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-003/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M1",
+   "videos": [
+    "vcbb29eab5e03",
+    "va06b87fe604e"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1011142,
+       1011142
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-003/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v8bd70420874d",
+    "vd7e601ea64ba"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1011440,
+       1011784
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-004/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M1",
+   "videos": [
+    "vd62c8c18ff3a",
+    "v34cf00e2f48e"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       588654,
+       588654
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-004/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v0f2faacd1ed8",
+    "v869e18a24b4c"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       589568,
+       587808
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-005/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M2",
+   "videos": [
+    "ve7c22670e194",
+    "vf660015d629b"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       595504,
+       595504
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-005/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "vc10c3032ea8c",
+    "v5bed3ec99b35"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       595120,
+       596594
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-006/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M1",
+   "videos": [
+    "v46acc4d69db0",
+    "vf99e505b6fa9"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       993246,
+       993246
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-006/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v2ef11af917be",
+    "v6ca09ec02988"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       992946,
+       993662
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-007/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M2",
+   "videos": [
+    "v5d46a07f7ec4",
+    "v8b2cc1e1a4c7"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1042264,
+       1042264
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-007/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v7301bc8696ee",
+    "v3af44675cd64"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1043024,
+       1042138
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-008/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M1",
+   "videos": [
+    "vac2e1350e2a6",
+    "v4d2102dd7f6f"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       584652,
+       584652
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-008/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v109a14d14b89",
+    "v4edc0d78dad5"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       583548,
+       584930
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-009/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M1",
+   "videos": [
+    "v17fef654787f",
+    "v209d4730aaab"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       584652,
+       584652
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-009/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v5accdd545072",
+    "va808c60879ee"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       583548,
+       584930
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-010/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M1",
+   "videos": [
+    "v1b881ca6fb97",
+    "vc99c08aa946c"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       993246,
+       993246
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-010/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v24f037db6582",
+    "v755ae0154c91"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       992946,
+       993662
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-011/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M2",
+   "videos": [
+    "vfccc864f4b1b",
+    "v9ebbda61a034"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       595504,
+       595504
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-011/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "vfc60923d689b",
+    "vc9ac207616a3"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       595120,
+       596594
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-012/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M1",
+   "videos": [
+    "v1d2d39d85d91",
+    "v4194f69835f7"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1011142,
+       1011142
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-012/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "ve1aa901d7963",
+    "v090c0777016f"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1011440,
+       1011784
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-013/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M2",
+   "videos": [
+    "v937912d4a358",
+    "v4af6d14fe4ac"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1042264,
+       1042264
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-013/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v1b17fd8ef47b",
+    "vecbb2bcae2ff"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1043024,
+       1042138
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-014/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M1",
+   "videos": [
+    "vf039eff8dbdd",
+    "v95b58aa50382"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       588654,
+       588654
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-014/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v8b08abe1e352",
+    "ve003340fa2cb"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       589568,
+       587808
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-region-015/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "region",
+   "stage": "M2",
+   "videos": [
+    "v3e5b608851e6",
+    "v7ae5ca8c0f16"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       547866,
+       547866
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-region-015/C/s120",
+   "condition": "C_recognition",
+   "kind": "region",
+   "stage": "M3-candidate",
+   "videos": [
+    "v2c0dbb43692a",
+    "v6dd77b5f6473"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       548478,
+       547214
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-000/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M1",
+   "videos": [
+    "v904e45eadb6a",
+    "vae16a538d368"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       934058,
+       934058
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-000/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "va6cf44c0f025",
+    "v5f47e18eb373"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       905758,
+       909918
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-001/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M2",
+   "videos": [
+    "ve28641761daa",
+    "v4c5fecc4b795"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1024708,
+       1024708
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-001/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v07831cbdea52",
+    "v0858a7c503eb"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       997082,
+       995068
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-002/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M2",
+   "videos": [
+    "vc4bc0ba4b98f",
+    "v3d2f425cdc12"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1024708,
+       1024708
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-002/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "vcc290ce2a8de",
+    "v8a67dbc6dcc8"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       997082,
+       995068
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-003/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M1",
+   "videos": [
+    "v27f8a0e8481a",
+    "veac7b91955a2"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       934058,
+       934058
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-003/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v80c6f0abf59f",
+    "v539cd306c4b1"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       905758,
+       909918
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-004/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M1",
+   "videos": [
+    "vc34d06d608b8",
+    "vd6d96760fd9b"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       958030,
+       958030
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-004/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "vb6500edee4e8",
+    "vefbd6fd86b60"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       931606,
+       933098
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-005/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M2",
+   "videos": [
+    "v949728619165",
+    "v4a332b6380cc"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       568730,
+       568730
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-005/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v80bb160592a8",
+    "v255e2e2f6654"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       569370,
+       542578
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-006/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M1",
+   "videos": [
+    "vb43b03d080d3",
+    "v7e4c2c715f77"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       597584,
+       597584
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-006/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v4abf8f082f6a",
+    "v95937a2c23ec"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       570220,
+       597942
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-007/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M2",
+   "videos": [
+    "vbeae69d46897",
+    "v7b36d2319c30"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       568730,
+       568730
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-007/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v6287658623f4",
+    "v9f8ab1d6a927"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       569370,
+       542578
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-008/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M2",
+   "videos": [
+    "v7512456531f1",
+    "vce7e635711d0"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1022086,
+       1022086
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-008/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v983e644154eb",
+    "ved9d4e195590"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       993052,
+       993020
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-009/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M2",
+   "videos": [
+    "vfe8643f3078f",
+    "v380958f3719d"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       1022086,
+       1022086
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-009/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v9c1cf35d137f",
+    "v68517b5bae0e"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       993052,
+       993020
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-010/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M1",
+   "videos": [
+    "v785b2baf7ae9",
+    "vd79dbc729794"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       583038,
+       583038
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-010/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "ve57a8f914452",
+    "va8b044ce3c0a"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       582694,
+       555946
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-011/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M1",
+   "videos": [
+    "vab70755368d5",
+    "ve3e71410f7fe"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       597584,
+       597584
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-011/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v7ed710817515",
+    "v8a4778554506"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       570220,
+       597942
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-012/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M2",
+   "videos": [
+    "v610598a2b996",
+    "ve410b72e385c"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       524866,
+       524866
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-012/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v5a780fd611c4",
+    "ve214dccfe4b6"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       500150,
+       524446
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-013/B/g96/o0",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M1",
+   "videos": [
+    "vcce14b317c97",
+    "vae4767064386"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 48,
+      "c": 48
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       958030,
+       958030
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-013/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v2ea236cef14f",
+    "v72bca298d817"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       931606,
+       933098
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-014/B/g96/o-24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M2",
+   "videos": [
+    "vc6246c782b73",
+    "vf06db70f8bba"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 24,
+      "c": 72
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       524866,
+       524866
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-014/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v5797436034b8",
+    "v94b8dad7ad69"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       500150,
+       524446
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o0",
+      "o1"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-pulse-015/B/g96/o24",
+   "condition": "B_interior",
+   "kind": "pulse",
+   "stage": "M1",
+   "videos": [
+    "v8d31cd3e385d",
+    "ve18a082e0091"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "5_open_close",
+     "ok": true,
+     "detail": {
+      "a": 72,
+      "c": 24
+     }
+    },
+    {
+     "check": "5b_sequences_differ",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D5_decoded_open_close",
+     "ok": true
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       583038,
+       583038
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D10_decoded_endpoints_identical",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": {
+    "0.5": true,
+    "1": true,
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "pair_id": "M-pulse-015/C/s120",
+   "condition": "C_recognition",
+   "kind": "pulse",
+   "stage": "M3-candidate",
+   "videos": [
+    "v9df698dc53f5",
+    "v1205d1ed7b1f"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4c_recognition_matched_structure",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    },
+    {
+     "check": "7_scene_v1",
+     "ok": true
+    },
+    {
+     "check": "7_scene_v2",
+     "ok": true
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       582694,
+       555946
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "o1",
+      "o0"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-000/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M2",
+   "videos": [
+    "v253decd60779",
+    "v2ac4b59d2984"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       642457,
+       642457
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-001/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M1",
+   "videos": [
+    "v97c26628d7da",
+    "v0dba0391d782"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       582021,
+       582021
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-002/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M2",
+   "videos": [
+    "v94b12adb349c",
+    "vcf0bd41ef192"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       642457,
+       642457
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-003/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M2",
+   "videos": [
+    "vfe7d510aba03",
+    "v2c109981dc8d"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       820147,
+       820147
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-004/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M2",
+   "videos": [
+    "v3181d58f0bba",
+    "vfd1da602bd24"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       818111,
+       818111
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-005/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M1",
+   "videos": [
+    "vfdc2197df1c8",
+    "v44ecae3d5ed6"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       849150,
+       849150
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-006/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M1",
+   "videos": [
+    "v114e07a4d3b3",
+    "v3812a78f31e3"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       653881,
+       653881
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-007/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M1",
+   "videos": [
+    "va53606d4974c",
+    "v742b2223cda2"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       846462,
+       846462
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-008/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M2",
+   "videos": [
+    "ve31235cf5a89",
+    "v3f0b825186ba"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       818111,
+       818111
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-009/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M2",
+   "videos": [
+    "v882a3c4bb8a8",
+    "va34e1fa89518"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       649212,
+       649212
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-010/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M1",
+   "videos": [
+    "v2c13b173fdd7",
+    "vba863089cd06"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       582021,
+       582021
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-011/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M1",
+   "videos": [
+    "vbcad26cdd7f2",
+    "v55c3e2baefcf"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       846462,
+       846462
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-012/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M1",
+   "videos": [
+    "vaa1b4634b53d",
+    "vf5eef53764b4"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       849150,
+       849150
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-013/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M2",
+   "videos": [
+    "v761acc0af1db",
+    "vb3ddabc55b4f"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       649212,
+       649212
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "down",
+      "up"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-014/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M2",
+   "videos": [
+    "va621e751ba45",
+    "v2a5fd20651fa"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       820147,
+       820147
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  },
+  {
+   "pair_id": "M-vertical-015/A",
+   "condition": "A_direction",
+   "kind": "vertical",
+   "stage": "M1",
+   "videos": [
+    "v08ffafdf6eab",
+    "vf2e570da6cb8"
+   ],
+   "ok": true,
+   "checks": [
+    {
+     "check": "1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "4_multiset",
+     "ok": true
+    },
+    {
+     "check": "6_oracle_reverses",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    },
+    {
+     "check": "D1_frame_count",
+     "ok": true,
+     "detail": [
+      288,
+      288
+     ]
+    },
+    {
+     "check": "D2_dims_fps",
+     "ok": true
+    },
+    {
+     "check": "D3_duration",
+     "ok": true,
+     "detail": [
+      12.0,
+      12.0
+     ]
+    },
+    {
+     "check": "D4_decoded_multiset",
+     "ok": true
+    },
+    {
+     "check": "D8_source_to_decoded_function",
+     "ok": true,
+     "detail": {
+      "conflicts": 0
+     }
+    },
+    {
+     "check": "D9_nonvisual_identical",
+     "ok": true,
+     "detail": {
+      "size": [
+       653881,
+       653881
+      ],
+      "tags": {
+       "major_brand": "isom",
+       "minor_version": "512",
+       "compatible_brands": "isomiso2avc1mp41"
+      }
+     }
+    },
+    {
+     "check": "D11_decoded_reversal",
+     "ok": true
+    },
+    {
+     "check": "6b_pixel_oracle_decoded_matches",
+     "ok": true,
+     "detail": [
+      "up",
+      "down"
+     ]
+    }
+   ],
+   "uniform_sampler_multiset_equal": null
+  }
+ ]
+}

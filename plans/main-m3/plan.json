@@ -1,0 +1,4448 @@
+{
+ "analysis": "src/n13/main_analysis.py",
+ "derived_from": {
+  "not_executed_contingency_limit": [],
+  "order_rule": "candidate-plan relative order",
+  "plan_id": "main-m3-candidates",
+  "plan_sha256": "90f51944601d8f9a9f46e1cf57a994ff86eff4be0b01b3670ddd8f7a8b293e34",
+  "runs_used": [
+   "/Users/davidwoollard/Desktop/work/note13-order-of-things/results/main/m1",
+   "/Users/davidwoollard/Desktop/work/note13-order-of-things/results/main/m2"
+  ],
+  "selected_primary_pairs": []
+ },
+ "design": "docs/MAIN-STUDY-PROPOSAL.md (rev. 2)",
+ "max_conditional_families": 5,
+ "max_retries": 2,
+ "model_name": "pegasus1.6",
+ "order_seed": 13131003,
+ "phase": "main",
+ "plan_id": "main-m3",
+ "protocol": "docs/NOTE13-STAGED-EXECUTION.md",
+ "requests": [
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "85e8916a595500cca284325faa79e3e8a04dc8e8b152fdef5698c4b3b2e9212f"
+    },
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "01eff8eb0497c43d83716e25430719f0f394a74018319c9444ce9d5bb666162c"
+    },
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "0a7fc2ba59bb02f7bfe87521fcd55af763bfc000b1f1d9eaa55528a71003cfea"
+    },
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "cd62a8a0feb82b8887aad8809c0242bfb302cb3b21c00b15d4413085f039a0a0"
+    },
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "01eff8eb0497c43d83716e25430719f0f394a74018319c9444ce9d5bb666162c"
+    },
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "868865b96c2c2221f477cb2b880793666e97eda49d2c06c392c6d252747f8848"
+    },
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "cd62a8a0feb82b8887aad8809c0242bfb302cb3b21c00b15d4413085f039a0a0"
+    },
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "567b411723e658771a08371223ed4331531f8a07f403029f3a3f3a1b10651395"
+    },
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "f9c5750c5f2268a4b0c4d985daaab3f2f0a04ae230f8879fa1c7bd4d87df087a"
+    },
+    {
+     "file": "images-v2/M-rise-006_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "85e8916a595500cca284325faa79e3e8a04dc8e8b152fdef5698c4b3b2e9212f"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green circle"
+    },
+    {
+     "label": "o1",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_id": "M-rise-006/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple triangle and the green circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple triangle\".",
+   "purpose": "unordered images v2 rise lead=B",
+   "request_id": "M3-img-M-rise-006/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "e240e44076ec75cea9913c757c2bc31dca25b1925c5e8979df5d9f1814357daf"
+    },
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "fba55c9ff3b6bd3fdbfc25a4bc61f5bdc79c06988f78a60dac37bf59b29a960a"
+    },
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "24477a2e566ac19641ab000301a51dbd29fe84932d1cfb788769e1370b31990b"
+    },
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "f3d17f1282fb4782d9cdfb527d0d00a496e31894833dbdd8ff0ffc9f1a2c2de3"
+    },
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "39c42178faebaa7c4e272385112433ef0ced60753893a41ad3b3082caecd4c4c"
+    },
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "becb56f4705911c87177784623177c9ceffcba0cf1086913a21c772c0a97e74b"
+    },
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "f3d17f1282fb4782d9cdfb527d0d00a496e31894833dbdd8ff0ffc9f1a2c2de3"
+    },
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "567c17e824cc7e3324ee94c62097e5d293c5030749c04a2eebd5a332c994e4d1"
+    },
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "becb56f4705911c87177784623177c9ceffcba0cf1086913a21c772c0a97e74b"
+    },
+    {
+     "file": "images-v2/M-rise-000_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "e240e44076ec75cea9913c757c2bc31dca25b1925c5e8979df5d9f1814357daf"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple circle"
+    },
+    {
+     "label": "o1",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_id": "M-rise-000/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple circle and the green triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green triangle\".",
+   "purpose": "unordered images v2 rise lead=A",
+   "request_id": "M3-img-M-rise-000/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple circle|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "18346e118ece49c6399b8eaa284e0aca671d77cea2c5311fdc0ccc2497ab0fb2"
+    },
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "3a95c9af29cee6a36a62b3dd87200eaecdb4023ed5568c7e2da3d0a8243532e5"
+    },
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "bcf183966e5a1469c4f9d231c7a81b5f1d4d16e5cbc6b5bac1af9b27a1f3c4ec"
+    },
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "bcf183966e5a1469c4f9d231c7a81b5f1d4d16e5cbc6b5bac1af9b27a1f3c4ec"
+    },
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "fc9eecdadecde31d1c49d8204b8d3e1a48360a0524773aaac4aa91bb92d8e299"
+    },
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "c251820612d42f791f58285b79aca968d14bdb76392cba6239b3c77e973d633d"
+    },
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "91c9fa96b973913a770bd2002b3dee205f9bc4a6b51f15ab42394e9e186c0836"
+    },
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "86143923521afdf5a4d700f857235a10744fb8d0ac897c75fe53ceae7c094b6c"
+    },
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "c251820612d42f791f58285b79aca968d14bdb76392cba6239b3c77e973d633d"
+    },
+    {
+     "file": "images-v2/M-pulse-012_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "18346e118ece49c6399b8eaa284e0aca671d77cea2c5311fdc0ccc2497ab0fb2"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green circle"
+    },
+    {
+     "label": "o1",
+     "text": "the purple square"
+    }
+   ],
+   "pair_id": "M-pulse-012/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green circle and the purple square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple square\".",
+   "purpose": "unordered images v2 pulse lead=A",
+   "request_id": "M3-img-M-pulse-012/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the purple square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "e240e44076ec75cea9913c757c2bc31dca25b1925c5e8979df5d9f1814357daf"
+    },
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "fba55c9ff3b6bd3fdbfc25a4bc61f5bdc79c06988f78a60dac37bf59b29a960a"
+    },
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "24477a2e566ac19641ab000301a51dbd29fe84932d1cfb788769e1370b31990b"
+    },
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "f3d17f1282fb4782d9cdfb527d0d00a496e31894833dbdd8ff0ffc9f1a2c2de3"
+    },
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "39c42178faebaa7c4e272385112433ef0ced60753893a41ad3b3082caecd4c4c"
+    },
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "becb56f4705911c87177784623177c9ceffcba0cf1086913a21c772c0a97e74b"
+    },
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "f3d17f1282fb4782d9cdfb527d0d00a496e31894833dbdd8ff0ffc9f1a2c2de3"
+    },
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "567c17e824cc7e3324ee94c62097e5d293c5030749c04a2eebd5a332c994e4d1"
+    },
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "becb56f4705911c87177784623177c9ceffcba0cf1086913a21c772c0a97e74b"
+    },
+    {
+     "file": "images-v2/M-rise-012_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "e240e44076ec75cea9913c757c2bc31dca25b1925c5e8979df5d9f1814357daf"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple circle"
+    },
+    {
+     "label": "o0",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_id": "M-rise-012/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple circle and the green triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green triangle\".",
+   "purpose": "unordered images v2 rise lead=A",
+   "request_id": "M3-img-M-rise-012/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple circle|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "bec5aaac68babf47d7f7acfb4af2e3a6e6355688762643a3c3bed7ce7d583750"
+    },
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "29923be3fb6f909c5797d5189855422a8f81bd5ba5a6b064116c439de720b3cf"
+    },
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "758c175b40eb885124d7c269f620152ff6444766cef8ce0e76778d8a9dc4c1a6"
+    },
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "758c175b40eb885124d7c269f620152ff6444766cef8ce0e76778d8a9dc4c1a6"
+    },
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "830480eb21a623def639a12ed588e071ae13e9433fc2a4621acd79567f6f7540"
+    },
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "830480eb21a623def639a12ed588e071ae13e9433fc2a4621acd79567f6f7540"
+    },
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "c51c0759ca7295acd2d58cfff6428e0491925b1ec3d439c94f81f937400f7403"
+    },
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "0e789dfcbf5ccf4d64f0933e9081ea66a37a0eb7b364deb4d884ff1af12bfede"
+    },
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "0afd22d1f7720bff62f0d6882e13bb7b2d868fb32d3afe633bf303e14380455a"
+    },
+    {
+     "file": "images-v2/M-region-013_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "bec5aaac68babf47d7f7acfb4af2e3a6e6355688762643a3c3bed7ce7d583750"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_id": "M-region-013/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue circle and the purple diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the blue circle\".",
+   "purpose": "unordered images v2 region lead=B",
+   "request_id": "M3-img-M-region-013/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple diamond|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "23c77b29abc1c3a12703edee368cc8e2fa923d0b4ddafd73cc478085fd030f42"
+    },
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "c3d5850ec648fba505ea699d6c6f7af01a978aa693f0014b57ad7ff64e575b35"
+    },
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "5c96184dc39535c61970ec84a2dba1687036369367e6a33458bf9aa2879ea34f"
+    },
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "c8db15195ec71e4c586359beef32ebcc2df99bf40a23e25829d6fde7b56e1207"
+    },
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "c4b7776c4e8ea63e5d77d6b4ce93807cfa6a709e515c6e8c148c1e48b8c2b396"
+    },
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "81421600dbb74e21d9f8620c5b05977bc83c163c65bd7330e297d2776f49e7ea"
+    },
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "c8db15195ec71e4c586359beef32ebcc2df99bf40a23e25829d6fde7b56e1207"
+    },
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "148bbb3d46cc35a80f93b9271a38e0684c9fea29d910530089f53914c232ce27"
+    },
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "81421600dbb74e21d9f8620c5b05977bc83c163c65bd7330e297d2776f49e7ea"
+    },
+    {
+     "file": "images-v2/M-pulse-001_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "23c77b29abc1c3a12703edee368cc8e2fa923d0b4ddafd73cc478085fd030f42"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the blue diamond"
+    }
+   ],
+   "pair_id": "M-pulse-001/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red triangle and the blue diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red triangle\" or \"the blue diamond\".",
+   "purpose": "unordered images v2 pulse lead=A",
+   "request_id": "M3-img-M-pulse-001/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red triangle|the blue diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "87c8ae101ba412b1e9a2334548e6e9875e214d389f74550ae5659b78a871077e"
+    },
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "a614e5c9c52a51bb532d9ce54d31e472d3149053da2a1d53a48f1b07d9843654"
+    },
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "46848135967453de19759f1ad20453b6695bbd44e1149e4cc035b83bf2a643f4"
+    },
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "46848135967453de19759f1ad20453b6695bbd44e1149e4cc035b83bf2a643f4"
+    },
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "19882ba72422e6eac4472fb52462d40e13f18ba5c101a7d68d116b23488de616"
+    },
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "7e88e6d4e70611a0d46d54f8548c1359e59c59501f95a0c211d85f34863d51ed"
+    },
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "30f5f6725e4ae23fc6875d32fda82eb8924fbeb0032d11ddb171cc145c23c878"
+    },
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "bb53f085400195e86f996f52f0a72446202af1de83943ae66812b825eec054a0"
+    },
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "7e88e6d4e70611a0d46d54f8548c1359e59c59501f95a0c211d85f34863d51ed"
+    },
+    {
+     "file": "images-v2/M-rise-005_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "87c8ae101ba412b1e9a2334548e6e9875e214d389f74550ae5659b78a871077e"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the blue square"
+    }
+   ],
+   "pair_id": "M-rise-005/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue square and the red diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red diamond\" or \"the blue square\".",
+   "purpose": "unordered images v2 rise lead=B",
+   "request_id": "M3-img-M-rise-005/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red diamond|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "994cdfb80b0b9527ca6a5861e803ceb965737f439a331004f941a0544f4efc5d"
+    },
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "ab94204fa7b91d0ba939e3b75dd303a918a4d8b067708e6fe8aa1c4c02663baa"
+    },
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "d432b1ab6cae5949c16863b64246355b2697407182c437f45ab78f135aff04eb"
+    },
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "d432b1ab6cae5949c16863b64246355b2697407182c437f45ab78f135aff04eb"
+    },
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "881336fca4a55384e63658c72435b0a7b4388de4d33e5a3287d47fc0097bd1ae"
+    },
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "881336fca4a55384e63658c72435b0a7b4388de4d33e5a3287d47fc0097bd1ae"
+    },
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "e4cf633ff3c6c95f043857202e44740f80a86e98d4c4ec9a6fd8d48d4c5bfdb1"
+    },
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "4fa864011050f72e2fe179e58d60e66abd277d311684820c7a65a7a9c150473f"
+    },
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "c6b471254251c46cb5bf2b09ef31730d09141c1e392a2b3f365ee482ea049dd0"
+    },
+    {
+     "file": "images-v2/M-region-005_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "994cdfb80b0b9527ca6a5861e803ceb965737f439a331004f941a0544f4efc5d"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green square"
+    },
+    {
+     "label": "o1",
+     "text": "the red triangle"
+    }
+   ],
+   "pair_id": "M-region-005/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red triangle and the green square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green square\" or \"the red triangle\".",
+   "purpose": "unordered images v2 region lead=B",
+   "request_id": "M3-img-M-region-005/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green square|the red triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "2c01349e799572166d7752f86382cc8259a0c4125cef42e94651809506cc0131"
+    },
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "e75c0bc1ce188b84b0b50f45ca99ed57488fe1a4a56ba75dd212ac926ffb77ac"
+    },
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "dd007d9af5e91059b731f31cc1864fee9f3fa16a5179824f5ee4f7c0aecbe52f"
+    },
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "5922deb5731ed6f178366d5783f7b0c4f3ad572c7adaf7ad435261b4dcdf479b"
+    },
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "e75c0bc1ce188b84b0b50f45ca99ed57488fe1a4a56ba75dd212ac926ffb77ac"
+    },
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "350591b1fc85e347577cac58f8c14a295dcd9a3c782e1b738d1cdcb9eb4bb53e"
+    },
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "5922deb5731ed6f178366d5783f7b0c4f3ad572c7adaf7ad435261b4dcdf479b"
+    },
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "673a999f5b524c9035bea493b15ac10a1e0fe68ab0feaf7d0bb14c62327cb22e"
+    },
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "b548956a5d4168dd63010fc639bdb15aff9458d064b057cf9e9aa4d765a5b9e8"
+    },
+    {
+     "file": "images-v2/M-pulse-004_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "2c01349e799572166d7752f86382cc8259a0c4125cef42e94651809506cc0131"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_id": "M-pulse-004/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple diamond and the green triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the green triangle\".",
+   "purpose": "unordered images v2 pulse lead=A",
+   "request_id": "M3-img-M-pulse-004/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple diamond|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "ca5d90246b771719b34392783fbe60e612e26e033c94cfe1fc6fd25731d10517"
+    },
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "1f6d72649f758d968ddf31ef5c8bd0ac17125fbc0531eeae6a42b90dc16d0f26"
+    },
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "cd37fd21e32b4eb19f3687723692577f252c07517ae969be88f94642b521e31b"
+    },
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "cd37fd21e32b4eb19f3687723692577f252c07517ae969be88f94642b521e31b"
+    },
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "1f6d72649f758d968ddf31ef5c8bd0ac17125fbc0531eeae6a42b90dc16d0f26"
+    },
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "f5625e5a86f4a74748161cfcb9f7c6bdc7be338701d24cac6b15e5a8be255c1a"
+    },
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "7a6cb579507f05eccbff5446371571a401889841bf3b23dddbc3db486299f0b3"
+    },
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "01307df94c9b484a0559562039478ab21cac45e508cc0da8bf049271d9c40c6c"
+    },
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "a826a32baea8c2cc3d4c51308765b9867d1f95c016ecf2e23840838548a0342c"
+    },
+    {
+     "file": "images-v2/M-pulse-009_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "ca5d90246b771719b34392783fbe60e612e26e033c94cfe1fc6fd25731d10517"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the red diamond"
+    }
+   ],
+   "pair_id": "M-pulse-009/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red diamond and the blue triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the red diamond\".",
+   "purpose": "unordered images v2 pulse lead=B",
+   "request_id": "M3-img-M-pulse-009/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the red diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "2c01349e799572166d7752f86382cc8259a0c4125cef42e94651809506cc0131"
+    },
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "e75c0bc1ce188b84b0b50f45ca99ed57488fe1a4a56ba75dd212ac926ffb77ac"
+    },
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "dd007d9af5e91059b731f31cc1864fee9f3fa16a5179824f5ee4f7c0aecbe52f"
+    },
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "5922deb5731ed6f178366d5783f7b0c4f3ad572c7adaf7ad435261b4dcdf479b"
+    },
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "e75c0bc1ce188b84b0b50f45ca99ed57488fe1a4a56ba75dd212ac926ffb77ac"
+    },
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "350591b1fc85e347577cac58f8c14a295dcd9a3c782e1b738d1cdcb9eb4bb53e"
+    },
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "5922deb5731ed6f178366d5783f7b0c4f3ad572c7adaf7ad435261b4dcdf479b"
+    },
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "673a999f5b524c9035bea493b15ac10a1e0fe68ab0feaf7d0bb14c62327cb22e"
+    },
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "b548956a5d4168dd63010fc639bdb15aff9458d064b057cf9e9aa4d765a5b9e8"
+    },
+    {
+     "file": "images-v2/M-pulse-013_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "2c01349e799572166d7752f86382cc8259a0c4125cef42e94651809506cc0131"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_id": "M-pulse-013/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple diamond and the green triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the green triangle\".",
+   "purpose": "unordered images v2 pulse lead=A",
+   "request_id": "M3-img-M-pulse-013/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple diamond|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "3b000cd2079f222af294439f025e7c9e81861916ceb203a53b66ad8a7c04d12b"
+    },
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "1d96a2aafedb477fc306fc16b91b141674244d758e9590d6f7292b2cdfcb0bcd"
+    },
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "e048bbb8ad2f361ed1cffb63d831961bcc34198841aad6be1dd1233382414644"
+    },
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "c9e2c1f9906cbb7a2ff5d72cfdb944a29f4cb156998d60783cd810466bd20ff2"
+    },
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "6eaaedaaf65be7e2150ca6f84fcdbbcd2b8ee8ae6bd082ea0a2f31538ce1fe66"
+    },
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "e396997dd163d6a9f79e172a261e8046c6f4e54801e5139ee55ed0ede1f372ea"
+    },
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "d43bf15a3577efd2782b45b0d7e66ee88d238e127e5eec413cfccb9bdb00100e"
+    },
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "d43bf15a3577efd2782b45b0d7e66ee88d238e127e5eec413cfccb9bdb00100e"
+    },
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "e396997dd163d6a9f79e172a261e8046c6f4e54801e5139ee55ed0ede1f372ea"
+    },
+    {
+     "file": "images-v2/M-rise-001_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "3b000cd2079f222af294439f025e7c9e81861916ceb203a53b66ad8a7c04d12b"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green square"
+    },
+    {
+     "label": "o0",
+     "text": "the purple diamond"
+    }
+   ],
+   "pair_id": "M-rise-001/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green square and the purple diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green square\" or \"the purple diamond\".",
+   "purpose": "unordered images v2 rise lead=A",
+   "request_id": "M3-img-M-rise-001/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green square|the purple diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "6cacb4d1ff6f0eb28b9d72356d769ac95e31bf562d60ea900f260025a1065268"
+    },
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "dbf40b5867d71aa783e02b0943249f44dc57adb166441429657f282509760590"
+    },
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "b4b1956b249b29b0ab7de2b2fe619a01551326f0398d8a6295e5767b6ef0bad9"
+    },
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "b4b1956b249b29b0ab7de2b2fe619a01551326f0398d8a6295e5767b6ef0bad9"
+    },
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "dbf40b5867d71aa783e02b0943249f44dc57adb166441429657f282509760590"
+    },
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "ecff2aa07d53f96f5abaa58910b6c41932ed05729c25b505216505cd13899c3b"
+    },
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "a4998ae44eec5e8de312684c842dd7282de19c29cdea234ad97aef37ae36d5c5"
+    },
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "bd2e052b7659c3c4cf18f34f401b639ffa87be3ac480e1a040f1ec0cc959f713"
+    },
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "ed776abb227818b1a67808dcf010db9316ca3f8199384083dae7a65448925e6f"
+    },
+    {
+     "file": "images-v2/M-region-001_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "6cacb4d1ff6f0eb28b9d72356d769ac95e31bf562d60ea900f260025a1065268"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the purple circle"
+    }
+   ],
+   "pair_id": "M-region-001/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue diamond and the purple circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the purple circle\".",
+   "purpose": "unordered images v2 region lead=A",
+   "request_id": "M3-img-M-region-001/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue diamond|the purple circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "d2755859535959e8bc183cd0b1165293b99f9bfffeb6f863fb6f10139da9248e"
+    },
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "ed234e57e9430dbd72084a87c1ac84bdf91df9534d8207bb70fee41d0c970e64"
+    },
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "5ecdd4d2b7cb6b4c265810c627214a1dbb92e338137ff6b51601aa1fe16284ef"
+    },
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "0723d70daf2534b4c9025fe2984dcfe39956aa8e0a7e8f13372cf20f3c2084d1"
+    },
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "ba89501569db99b4ab28dd9471bbee02d770fbedf6e22563a0693fbb679d40ba"
+    },
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "0dd254eaf7e051a19fdc165c94d074ccb3cc84766fab774c462da6ef951e34e7"
+    },
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "0723d70daf2534b4c9025fe2984dcfe39956aa8e0a7e8f13372cf20f3c2084d1"
+    },
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "77181dc727e5619eb31f14a5caea8961c416efb8f58f1f574239d979aa3a1c76"
+    },
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "0dd254eaf7e051a19fdc165c94d074ccb3cc84766fab774c462da6ef951e34e7"
+    },
+    {
+     "file": "images-v2/M-region-015_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "d2755859535959e8bc183cd0b1165293b99f9bfffeb6f863fb6f10139da9248e"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red square"
+    },
+    {
+     "label": "o0",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_id": "M-region-015/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red square and the green triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the green triangle\".",
+   "purpose": "unordered images v2 region lead=A",
+   "request_id": "M3-img-M-region-015/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red square|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "c1507e4a05b77befc0b90e63d20d56ac5bf9c0ba742bbb081ec65649ff024f85"
+    },
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "c507612314342a6ac37d6e84fc89c68d56d16c87ef040abe227dff35cb28d03c"
+    },
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "305c7a238dce8c4e420324459b09487810c08c6d9b35246083f4e7f3a4cfc745"
+    },
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "2eaf72d80845c1248d4bae1ce5ced769378ca8e3ed51aace949ac117d43dba7b"
+    },
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "2cdd47781d2d3b788e722d3f1705bf6e12b085571549f8dc989cfb85435c1496"
+    },
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "c4c2da2e60687d89f4d7b09722ff8879bdbe57f4140bed73f9a39e1c597b1527"
+    },
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "2eaf72d80845c1248d4bae1ce5ced769378ca8e3ed51aace949ac117d43dba7b"
+    },
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "57a888362070ac9540efadfbe2a452e270a5af535fb58f492790365020d576e7"
+    },
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "c4c2da2e60687d89f4d7b09722ff8879bdbe57f4140bed73f9a39e1c597b1527"
+    },
+    {
+     "file": "images-v2/M-region-009_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "c1507e4a05b77befc0b90e63d20d56ac5bf9c0ba742bbb081ec65649ff024f85"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the purple square"
+    }
+   ],
+   "pair_id": "M-region-009/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple square and the blue triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the purple square\".",
+   "purpose": "unordered images v2 region lead=B",
+   "request_id": "M3-img-M-region-009/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the purple square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "ca5d90246b771719b34392783fbe60e612e26e033c94cfe1fc6fd25731d10517"
+    },
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "1f6d72649f758d968ddf31ef5c8bd0ac17125fbc0531eeae6a42b90dc16d0f26"
+    },
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "cd37fd21e32b4eb19f3687723692577f252c07517ae969be88f94642b521e31b"
+    },
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "cd37fd21e32b4eb19f3687723692577f252c07517ae969be88f94642b521e31b"
+    },
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "1f6d72649f758d968ddf31ef5c8bd0ac17125fbc0531eeae6a42b90dc16d0f26"
+    },
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "f5625e5a86f4a74748161cfcb9f7c6bdc7be338701d24cac6b15e5a8be255c1a"
+    },
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "7a6cb579507f05eccbff5446371571a401889841bf3b23dddbc3db486299f0b3"
+    },
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "01307df94c9b484a0559562039478ab21cac45e508cc0da8bf049271d9c40c6c"
+    },
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "a826a32baea8c2cc3d4c51308765b9867d1f95c016ecf2e23840838548a0342c"
+    },
+    {
+     "file": "images-v2/M-pulse-008_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "ca5d90246b771719b34392783fbe60e612e26e033c94cfe1fc6fd25731d10517"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the red diamond"
+    }
+   ],
+   "pair_id": "M-pulse-008/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red diamond and the blue triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the red diamond\".",
+   "purpose": "unordered images v2 pulse lead=B",
+   "request_id": "M3-img-M-pulse-008/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the red diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "d05c9ddc5db8b3253869447f9817c00a8fb0d3607c385ddffcc01a0ca96d2056"
+    },
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "a42a6aeedb010e288e92611f66c1f6e2c7c788b1426be6426c42f10b54edfe1f"
+    },
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "45166ea14f66f6be9f54b656343b2d756451506c59f48b1796c83ba849a9c727"
+    },
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "e7aae013b938eb09ad0ea3ad2bd77340c8367bf34f9788fdc8865b1645cf66b6"
+    },
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "52591ec58dab65bdd062c8e9c6fe71c823717c84fb10f49add1586c3ec140182"
+    },
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "6395a8c889452881b79b7500c5c60ac52d8ce4134fc181b75ca3410764c963f4"
+    },
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "18c7302db9248e65429a065fb4178477161cc7b774886b87a7ff79b3f9552b4e"
+    },
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "18c7302db9248e65429a065fb4178477161cc7b774886b87a7ff79b3f9552b4e"
+    },
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "6395a8c889452881b79b7500c5c60ac52d8ce4134fc181b75ca3410764c963f4"
+    },
+    {
+     "file": "images-v2/M-pulse-003_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "d05c9ddc5db8b3253869447f9817c00a8fb0d3607c385ddffcc01a0ca96d2056"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_id": "M-pulse-003/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple triangle and the green diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green diamond\" or \"the purple triangle\".",
+   "purpose": "unordered images v2 pulse lead=B",
+   "request_id": "M3-img-M-pulse-003/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green diamond|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "6cacb4d1ff6f0eb28b9d72356d769ac95e31bf562d60ea900f260025a1065268"
+    },
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "dbf40b5867d71aa783e02b0943249f44dc57adb166441429657f282509760590"
+    },
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "b4b1956b249b29b0ab7de2b2fe619a01551326f0398d8a6295e5767b6ef0bad9"
+    },
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "b4b1956b249b29b0ab7de2b2fe619a01551326f0398d8a6295e5767b6ef0bad9"
+    },
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "dbf40b5867d71aa783e02b0943249f44dc57adb166441429657f282509760590"
+    },
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "ecff2aa07d53f96f5abaa58910b6c41932ed05729c25b505216505cd13899c3b"
+    },
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "a4998ae44eec5e8de312684c842dd7282de19c29cdea234ad97aef37ae36d5c5"
+    },
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "bd2e052b7659c3c4cf18f34f401b639ffa87be3ac480e1a040f1ec0cc959f713"
+    },
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "ed776abb227818b1a67808dcf010db9316ca3f8199384083dae7a65448925e6f"
+    },
+    {
+     "file": "images-v2/M-region-002_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "6cacb4d1ff6f0eb28b9d72356d769ac95e31bf562d60ea900f260025a1065268"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the purple circle"
+    }
+   ],
+   "pair_id": "M-region-002/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue diamond and the purple circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the purple circle\".",
+   "purpose": "unordered images v2 region lead=A",
+   "request_id": "M3-img-M-region-002/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue diamond|the purple circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "a20f4c607ed4728e596f70ada29e8bd3b9fd67e729f429b204e6cc5ed728cc27"
+    },
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "a38f32582d03aa34cd438e874067016bb61f6734a69e687b13510ff6fc0c8227"
+    },
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "d1662ceacd85abc816ba3aac7a48f429818237b882cfb5b58611e4ce7a586cba"
+    },
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "292af45bd2f259269ab8d13078b9ab7dfeffeb2fae6ecd338d2e5fc6313f0424"
+    },
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "a38f32582d03aa34cd438e874067016bb61f6734a69e687b13510ff6fc0c8227"
+    },
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "df31725e9045396c554f453f0d910fe9af41e688c3a7720f981a8512d721b760"
+    },
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "292af45bd2f259269ab8d13078b9ab7dfeffeb2fae6ecd338d2e5fc6313f0424"
+    },
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "bc51b99e480ab07e028c16d2eebb0b7b4c22068e47eab970709a7e78d7ce080f"
+    },
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "abad8e6a5c539f7288d157bcb8ae3cfb8e52e51ae026106ba7dac0d7bb61e0fb"
+    },
+    {
+     "file": "images-v2/M-rise-009_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "a20f4c607ed4728e596f70ada29e8bd3b9fd67e729f429b204e6cc5ed728cc27"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the red circle"
+    }
+   ],
+   "pair_id": "M-rise-009/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red circle and the blue triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the red circle\".",
+   "purpose": "unordered images v2 rise lead=B",
+   "request_id": "M3-img-M-rise-009/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the red circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "994cdfb80b0b9527ca6a5861e803ceb965737f439a331004f941a0544f4efc5d"
+    },
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "ab94204fa7b91d0ba939e3b75dd303a918a4d8b067708e6fe8aa1c4c02663baa"
+    },
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "d432b1ab6cae5949c16863b64246355b2697407182c437f45ab78f135aff04eb"
+    },
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "d432b1ab6cae5949c16863b64246355b2697407182c437f45ab78f135aff04eb"
+    },
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "881336fca4a55384e63658c72435b0a7b4388de4d33e5a3287d47fc0097bd1ae"
+    },
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "881336fca4a55384e63658c72435b0a7b4388de4d33e5a3287d47fc0097bd1ae"
+    },
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "e4cf633ff3c6c95f043857202e44740f80a86e98d4c4ec9a6fd8d48d4c5bfdb1"
+    },
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "4fa864011050f72e2fe179e58d60e66abd277d311684820c7a65a7a9c150473f"
+    },
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "c6b471254251c46cb5bf2b09ef31730d09141c1e392a2b3f365ee482ea049dd0"
+    },
+    {
+     "file": "images-v2/M-region-011_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "994cdfb80b0b9527ca6a5861e803ceb965737f439a331004f941a0544f4efc5d"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green square"
+    },
+    {
+     "label": "o0",
+     "text": "the red triangle"
+    }
+   ],
+   "pair_id": "M-region-011/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red triangle and the green square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green square\" or \"the red triangle\".",
+   "purpose": "unordered images v2 region lead=B",
+   "request_id": "M3-img-M-region-011/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green square|the red triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "3b000cd2079f222af294439f025e7c9e81861916ceb203a53b66ad8a7c04d12b"
+    },
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "1d96a2aafedb477fc306fc16b91b141674244d758e9590d6f7292b2cdfcb0bcd"
+    },
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "e048bbb8ad2f361ed1cffb63d831961bcc34198841aad6be1dd1233382414644"
+    },
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "c9e2c1f9906cbb7a2ff5d72cfdb944a29f4cb156998d60783cd810466bd20ff2"
+    },
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "6eaaedaaf65be7e2150ca6f84fcdbbcd2b8ee8ae6bd082ea0a2f31538ce1fe66"
+    },
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "e396997dd163d6a9f79e172a261e8046c6f4e54801e5139ee55ed0ede1f372ea"
+    },
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "d43bf15a3577efd2782b45b0d7e66ee88d238e127e5eec413cfccb9bdb00100e"
+    },
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "d43bf15a3577efd2782b45b0d7e66ee88d238e127e5eec413cfccb9bdb00100e"
+    },
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "e396997dd163d6a9f79e172a261e8046c6f4e54801e5139ee55ed0ede1f372ea"
+    },
+    {
+     "file": "images-v2/M-rise-002_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "3b000cd2079f222af294439f025e7c9e81861916ceb203a53b66ad8a7c04d12b"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green square"
+    },
+    {
+     "label": "o1",
+     "text": "the purple diamond"
+    }
+   ],
+   "pair_id": "M-rise-002/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green square and the purple diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green square\" or \"the purple diamond\".",
+   "purpose": "unordered images v2 rise lead=A",
+   "request_id": "M3-img-M-rise-002/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green square|the purple diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "39ed7a2ed05f1c7a11ddd01f46ea5d6b1ed42bbed2b17faf6c88702414b4e3b2"
+    },
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "7d6e203dd57e2111e922366c215f887e6295f5298b8978b7ac8c33e5c43e35f3"
+    },
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "2bfdf1f87be52780a568a5d6f7c01da239ca722d922d083174e1266da380af0f"
+    },
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "b49ca26c0f82fa62206cb6e6b607f7fd9d3107e2e84c5d890cb3f12454922422"
+    },
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "7d6e203dd57e2111e922366c215f887e6295f5298b8978b7ac8c33e5c43e35f3"
+    },
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "4aededb81432ed191a2d333e4a276371ba08bdd2d51f14c7af6d3766bdf9b56f"
+    },
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "caadba9ff96bcde024b8c7cf3845f3eb6517b04836835e01d73c83a3bb2477fc"
+    },
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "caadba9ff96bcde024b8c7cf3845f3eb6517b04836835e01d73c83a3bb2477fc"
+    },
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "fa3aff3fe697dbdb50274e731bd9e42a03f9b56b3df06dfc3a406f1ad71b4fb2"
+    },
+    {
+     "file": "images-v2/M-pulse-015_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "39ed7a2ed05f1c7a11ddd01f46ea5d6b1ed42bbed2b17faf6c88702414b4e3b2"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red square"
+    },
+    {
+     "label": "o1",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_id": "M-pulse-015/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue circle and the red square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the blue circle\".",
+   "purpose": "unordered images v2 pulse lead=B",
+   "request_id": "M3-img-M-pulse-015/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red square|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "39ed7a2ed05f1c7a11ddd01f46ea5d6b1ed42bbed2b17faf6c88702414b4e3b2"
+    },
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "7d6e203dd57e2111e922366c215f887e6295f5298b8978b7ac8c33e5c43e35f3"
+    },
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "2bfdf1f87be52780a568a5d6f7c01da239ca722d922d083174e1266da380af0f"
+    },
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "b49ca26c0f82fa62206cb6e6b607f7fd9d3107e2e84c5d890cb3f12454922422"
+    },
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "7d6e203dd57e2111e922366c215f887e6295f5298b8978b7ac8c33e5c43e35f3"
+    },
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "4aededb81432ed191a2d333e4a276371ba08bdd2d51f14c7af6d3766bdf9b56f"
+    },
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "caadba9ff96bcde024b8c7cf3845f3eb6517b04836835e01d73c83a3bb2477fc"
+    },
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "caadba9ff96bcde024b8c7cf3845f3eb6517b04836835e01d73c83a3bb2477fc"
+    },
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "fa3aff3fe697dbdb50274e731bd9e42a03f9b56b3df06dfc3a406f1ad71b4fb2"
+    },
+    {
+     "file": "images-v2/M-pulse-010_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "39ed7a2ed05f1c7a11ddd01f46ea5d6b1ed42bbed2b17faf6c88702414b4e3b2"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red square"
+    },
+    {
+     "label": "o0",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_id": "M-pulse-010/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue circle and the red square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the blue circle\".",
+   "purpose": "unordered images v2 pulse lead=B",
+   "request_id": "M3-img-M-pulse-010/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red square|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "fccc1d3e8e1a7c57b3d8567152c4c40656774a605a22ba59d41fcbfc6c704dea"
+    },
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "4d2fefdc612ef0d782ce6eaf59c56daca24aaa20af0fa4a273af183b4d6f040e"
+    },
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "d8b25670ae1eedc289503e0eddc1335da02acd726af20f7456a4e9edf012403b"
+    },
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "6de321b8096ff992ffe3ac1f0179f66cc86684230d900acd706664cca110b98c"
+    },
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "8b4c7f159cb10d9dad4f62e447e915cfb3809078a154a459353ae0286493536f"
+    },
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "8b4c7f159cb10d9dad4f62e447e915cfb3809078a154a459353ae0286493536f"
+    },
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "22ef2663c0ab7845777f75ca89e18fb694cabbca75c04877ecf46e593597c053"
+    },
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "22ef2663c0ab7845777f75ca89e18fb694cabbca75c04877ecf46e593597c053"
+    },
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "000d6bced77faa203bf1679401df4905ab05bfa8a04501146e4bbb23c124ed9a"
+    },
+    {
+     "file": "images-v2/M-rise-015_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "fccc1d3e8e1a7c57b3d8567152c4c40656774a605a22ba59d41fcbfc6c704dea"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_id": "M-rise-015/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red triangle and the blue circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red triangle\" or \"the blue circle\".",
+   "purpose": "unordered images v2 rise lead=A",
+   "request_id": "M3-img-M-rise-015/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red triangle|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "87c8ae101ba412b1e9a2334548e6e9875e214d389f74550ae5659b78a871077e"
+    },
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "a614e5c9c52a51bb532d9ce54d31e472d3149053da2a1d53a48f1b07d9843654"
+    },
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "46848135967453de19759f1ad20453b6695bbd44e1149e4cc035b83bf2a643f4"
+    },
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "46848135967453de19759f1ad20453b6695bbd44e1149e4cc035b83bf2a643f4"
+    },
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "19882ba72422e6eac4472fb52462d40e13f18ba5c101a7d68d116b23488de616"
+    },
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "7e88e6d4e70611a0d46d54f8548c1359e59c59501f95a0c211d85f34863d51ed"
+    },
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "30f5f6725e4ae23fc6875d32fda82eb8924fbeb0032d11ddb171cc145c23c878"
+    },
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "bb53f085400195e86f996f52f0a72446202af1de83943ae66812b825eec054a0"
+    },
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "7e88e6d4e70611a0d46d54f8548c1359e59c59501f95a0c211d85f34863d51ed"
+    },
+    {
+     "file": "images-v2/M-rise-004_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "87c8ae101ba412b1e9a2334548e6e9875e214d389f74550ae5659b78a871077e"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the blue square"
+    }
+   ],
+   "pair_id": "M-rise-004/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue square and the red diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red diamond\" or \"the blue square\".",
+   "purpose": "unordered images v2 rise lead=B",
+   "request_id": "M3-img-M-rise-004/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red diamond|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "23c77b29abc1c3a12703edee368cc8e2fa923d0b4ddafd73cc478085fd030f42"
+    },
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "c3d5850ec648fba505ea699d6c6f7af01a978aa693f0014b57ad7ff64e575b35"
+    },
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "5c96184dc39535c61970ec84a2dba1687036369367e6a33458bf9aa2879ea34f"
+    },
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "c8db15195ec71e4c586359beef32ebcc2df99bf40a23e25829d6fde7b56e1207"
+    },
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "c4b7776c4e8ea63e5d77d6b4ce93807cfa6a709e515c6e8c148c1e48b8c2b396"
+    },
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "81421600dbb74e21d9f8620c5b05977bc83c163c65bd7330e297d2776f49e7ea"
+    },
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "c8db15195ec71e4c586359beef32ebcc2df99bf40a23e25829d6fde7b56e1207"
+    },
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "148bbb3d46cc35a80f93b9271a38e0684c9fea29d910530089f53914c232ce27"
+    },
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "81421600dbb74e21d9f8620c5b05977bc83c163c65bd7330e297d2776f49e7ea"
+    },
+    {
+     "file": "images-v2/M-pulse-002_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "23c77b29abc1c3a12703edee368cc8e2fa923d0b4ddafd73cc478085fd030f42"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the blue diamond"
+    }
+   ],
+   "pair_id": "M-pulse-002/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red triangle and the blue diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red triangle\" or \"the blue diamond\".",
+   "purpose": "unordered images v2 pulse lead=A",
+   "request_id": "M3-img-M-pulse-002/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red triangle|the blue diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "cb96f8f1f27f2ec8192fa0812aa5f99d7ad912839b5d0c4e11f9e8f585370158"
+    },
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "f09f22cd6dceaa79f5901629584d8a7dad9c7ddcabb78c4dbb5b9c61d66bd9ca"
+    },
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "c70ae97ede2bbba90a29c50208aeef49ab16aaa5f12f10d98e43bebfe6fa7813"
+    },
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "20944f49c2738b12fd6fe0e8e6dedf77e268894179df8cd23b3736961073e4ce"
+    },
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "f09f22cd6dceaa79f5901629584d8a7dad9c7ddcabb78c4dbb5b9c61d66bd9ca"
+    },
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "a78a5f837c8ba3c207e4de580622ab923a5e091550ee1619e89c4fa048e44da3"
+    },
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "4a9d56b328118b4ed141159ab08f9aa297ba9c9dfa554c2a9bb8d80e5ad866de"
+    },
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "4a9d56b328118b4ed141159ab08f9aa297ba9c9dfa554c2a9bb8d80e5ad866de"
+    },
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "d7b716d6cee41ce243eab755a717653b7444cfe8052ea1cc4e2a5fb6773b6f8a"
+    },
+    {
+     "file": "images-v2/M-rise-011_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "cb96f8f1f27f2ec8192fa0812aa5f99d7ad912839b5d0c4e11f9e8f585370158"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple square"
+    },
+    {
+     "label": "o1",
+     "text": "the green diamond"
+    }
+   ],
+   "pair_id": "M-rise-011/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green diamond and the purple square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple square\" or \"the green diamond\".",
+   "purpose": "unordered images v2 rise lead=B",
+   "request_id": "M3-img-M-rise-011/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple square|the green diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "cdcb226db8243406fd4c99afceb03c3851c25dfac7f9b8f32085c9978dd4723d"
+    },
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "50de7c9cbcff1bcb407c8a23a24d04f12f85bf2731228d092fbf8a49a37737c6"
+    },
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "072645e6c57f94ac53ae9a1fb3af15ab78647a503e3093ddbacae42e16542690"
+    },
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "072645e6c57f94ac53ae9a1fb3af15ab78647a503e3093ddbacae42e16542690"
+    },
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "50de7c9cbcff1bcb407c8a23a24d04f12f85bf2731228d092fbf8a49a37737c6"
+    },
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "849489db02f8a63cdcec173210c2233d68b2c5807d87da0c2cb381c062aba4f4"
+    },
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "3cce9e95f8b9448ebd1caacf297fd3c3fe5be032dcb41a04ac4cca03c9ca8f97"
+    },
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "42ce1079ad6882e2882b3323edd1f965edd2d533abc8ce02e65f65a0c9663be1"
+    },
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "415d59ca69434d0f67f081c28bccb207433c56b019318879cdd5095e02847734"
+    },
+    {
+     "file": "images-v2/M-rise-013_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "cdcb226db8243406fd4c99afceb03c3851c25dfac7f9b8f32085c9978dd4723d"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the red square"
+    }
+   ],
+   "pair_id": "M-rise-013/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue diamond and the red square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the red square\".",
+   "purpose": "unordered images v2 rise lead=A",
+   "request_id": "M3-img-M-rise-013/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue diamond|the red square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "85e8916a595500cca284325faa79e3e8a04dc8e8b152fdef5698c4b3b2e9212f"
+    },
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "01eff8eb0497c43d83716e25430719f0f394a74018319c9444ce9d5bb666162c"
+    },
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "0a7fc2ba59bb02f7bfe87521fcd55af763bfc000b1f1d9eaa55528a71003cfea"
+    },
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "cd62a8a0feb82b8887aad8809c0242bfb302cb3b21c00b15d4413085f039a0a0"
+    },
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "01eff8eb0497c43d83716e25430719f0f394a74018319c9444ce9d5bb666162c"
+    },
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "868865b96c2c2221f477cb2b880793666e97eda49d2c06c392c6d252747f8848"
+    },
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "cd62a8a0feb82b8887aad8809c0242bfb302cb3b21c00b15d4413085f039a0a0"
+    },
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "567b411723e658771a08371223ed4331531f8a07f403029f3a3f3a1b10651395"
+    },
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "f9c5750c5f2268a4b0c4d985daaab3f2f0a04ae230f8879fa1c7bd4d87df087a"
+    },
+    {
+     "file": "images-v2/M-rise-007_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "85e8916a595500cca284325faa79e3e8a04dc8e8b152fdef5698c4b3b2e9212f"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green circle"
+    },
+    {
+     "label": "o0",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_id": "M-rise-007/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple triangle and the green circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple triangle\".",
+   "purpose": "unordered images v2 rise lead=B",
+   "request_id": "M3-img-M-rise-007/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "d0359cd9e258c0f701b97a6b0c0a3f923ea6f34ee934b087667237d6c265546b"
+    },
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "a96c7c8ac9a3734ecb4bd5a653403a59e12f749993d58e1b61f936fdeffa17c8"
+    },
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "3e3cef8d596bda6868a5dc646eb881cce1b5d7e7e78d5a44bc7fd35453e5545f"
+    },
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "ce25edf1275a71f811c8c03ff6e1ce4ae77675da844c40ff90c15eb1953bf507"
+    },
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "5e8eac78dc36f7af83bb7b46702854b0c508e84e4ce15c219f62a588f76e27ea"
+    },
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "5e8eac78dc36f7af83bb7b46702854b0c508e84e4ce15c219f62a588f76e27ea"
+    },
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "864ec370584e9f488ef0d747d1e1d0d25361a352fd4b16c9a1bb3b0521b425da"
+    },
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "864ec370584e9f488ef0d747d1e1d0d25361a352fd4b16c9a1bb3b0521b425da"
+    },
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "a835c9ebc2b6c02809a2f1f3ad740dfd2ce349c85b75ed47b024b115f8a49b4a"
+    },
+    {
+     "file": "images-v2/M-pulse-011_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "d0359cd9e258c0f701b97a6b0c0a3f923ea6f34ee934b087667237d6c265546b"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue square"
+    },
+    {
+     "label": "o1",
+     "text": "the red circle"
+    }
+   ],
+   "pair_id": "M-pulse-011/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue square and the red circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue square\" or \"the red circle\".",
+   "purpose": "unordered images v2 pulse lead=A",
+   "request_id": "M3-img-M-pulse-011/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue square|the red circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "a20f4c607ed4728e596f70ada29e8bd3b9fd67e729f429b204e6cc5ed728cc27"
+    },
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "a38f32582d03aa34cd438e874067016bb61f6734a69e687b13510ff6fc0c8227"
+    },
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "d1662ceacd85abc816ba3aac7a48f429818237b882cfb5b58611e4ce7a586cba"
+    },
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "292af45bd2f259269ab8d13078b9ab7dfeffeb2fae6ecd338d2e5fc6313f0424"
+    },
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "a38f32582d03aa34cd438e874067016bb61f6734a69e687b13510ff6fc0c8227"
+    },
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "df31725e9045396c554f453f0d910fe9af41e688c3a7720f981a8512d721b760"
+    },
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "292af45bd2f259269ab8d13078b9ab7dfeffeb2fae6ecd338d2e5fc6313f0424"
+    },
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "bc51b99e480ab07e028c16d2eebb0b7b4c22068e47eab970709a7e78d7ce080f"
+    },
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "abad8e6a5c539f7288d157bcb8ae3cfb8e52e51ae026106ba7dac0d7bb61e0fb"
+    },
+    {
+     "file": "images-v2/M-rise-003_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "a20f4c607ed4728e596f70ada29e8bd3b9fd67e729f429b204e6cc5ed728cc27"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the red circle"
+    }
+   ],
+   "pair_id": "M-rise-003/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red circle and the blue triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the red circle\".",
+   "purpose": "unordered images v2 rise lead=B",
+   "request_id": "M3-img-M-rise-003/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the red circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "c1507e4a05b77befc0b90e63d20d56ac5bf9c0ba742bbb081ec65649ff024f85"
+    },
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "c507612314342a6ac37d6e84fc89c68d56d16c87ef040abe227dff35cb28d03c"
+    },
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "305c7a238dce8c4e420324459b09487810c08c6d9b35246083f4e7f3a4cfc745"
+    },
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "2eaf72d80845c1248d4bae1ce5ced769378ca8e3ed51aace949ac117d43dba7b"
+    },
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "2cdd47781d2d3b788e722d3f1705bf6e12b085571549f8dc989cfb85435c1496"
+    },
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "c4c2da2e60687d89f4d7b09722ff8879bdbe57f4140bed73f9a39e1c597b1527"
+    },
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "2eaf72d80845c1248d4bae1ce5ced769378ca8e3ed51aace949ac117d43dba7b"
+    },
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "57a888362070ac9540efadfbe2a452e270a5af535fb58f492790365020d576e7"
+    },
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "c4c2da2e60687d89f4d7b09722ff8879bdbe57f4140bed73f9a39e1c597b1527"
+    },
+    {
+     "file": "images-v2/M-region-008_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "c1507e4a05b77befc0b90e63d20d56ac5bf9c0ba742bbb081ec65649ff024f85"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the purple square"
+    }
+   ],
+   "pair_id": "M-region-008/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple square and the blue triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the purple square\".",
+   "purpose": "unordered images v2 region lead=B",
+   "request_id": "M3-img-M-region-008/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the purple square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "18346e118ece49c6399b8eaa284e0aca671d77cea2c5311fdc0ccc2497ab0fb2"
+    },
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "3a95c9af29cee6a36a62b3dd87200eaecdb4023ed5568c7e2da3d0a8243532e5"
+    },
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "bcf183966e5a1469c4f9d231c7a81b5f1d4d16e5cbc6b5bac1af9b27a1f3c4ec"
+    },
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "bcf183966e5a1469c4f9d231c7a81b5f1d4d16e5cbc6b5bac1af9b27a1f3c4ec"
+    },
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "fc9eecdadecde31d1c49d8204b8d3e1a48360a0524773aaac4aa91bb92d8e299"
+    },
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "c251820612d42f791f58285b79aca968d14bdb76392cba6239b3c77e973d633d"
+    },
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "91c9fa96b973913a770bd2002b3dee205f9bc4a6b51f15ab42394e9e186c0836"
+    },
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "86143923521afdf5a4d700f857235a10744fb8d0ac897c75fe53ceae7c094b6c"
+    },
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "c251820612d42f791f58285b79aca968d14bdb76392cba6239b3c77e973d633d"
+    },
+    {
+     "file": "images-v2/M-pulse-014_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "18346e118ece49c6399b8eaa284e0aca671d77cea2c5311fdc0ccc2497ab0fb2"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green circle"
+    },
+    {
+     "label": "o0",
+     "text": "the purple square"
+    }
+   ],
+   "pair_id": "M-pulse-014/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green circle and the purple square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple square\".",
+   "purpose": "unordered images v2 pulse lead=A",
+   "request_id": "M3-img-M-pulse-014/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the purple square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "98b789418aa452d1b386204287912133b4f9efccfa9851a76a05fdec804f4c8c"
+    },
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "0b3daed21f84b1a02afa06751061977dcd16d49c324913f2bd7e2539d6286f21"
+    },
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "b219449b53099a22011fcf48453ecc14dddf0b53182032138a0cd4643c778516"
+    },
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "35fb4341b5c2f67c6d0c5f0f5757e385c5379a9f0c02758da89659d3ba4b6cb7"
+    },
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "0b3daed21f84b1a02afa06751061977dcd16d49c324913f2bd7e2539d6286f21"
+    },
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "07f203a8e8089f1ff8a549f4809d49a94eacb6fee4a5236d725eae54695d6eb9"
+    },
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "35fb4341b5c2f67c6d0c5f0f5757e385c5379a9f0c02758da89659d3ba4b6cb7"
+    },
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "82f957f89d405d959e5094180ab2083e7e25b5c1b4234ca90198a89c4d8015c4"
+    },
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "3b153fb9241e190793e0b4177ce659dd4d0b51ac75b284e64b1ad754e11fc9f7"
+    },
+    {
+     "file": "images-v2/M-pulse-007_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "98b789418aa452d1b386204287912133b4f9efccfa9851a76a05fdec804f4c8c"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple circle"
+    },
+    {
+     "label": "o1",
+     "text": "the green square"
+    }
+   ],
+   "pair_id": "M-pulse-007/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green square and the purple circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green square\".",
+   "purpose": "unordered images v2 pulse lead=B",
+   "request_id": "M3-img-M-pulse-007/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple circle|the green square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "d0359cd9e258c0f701b97a6b0c0a3f923ea6f34ee934b087667237d6c265546b"
+    },
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "a96c7c8ac9a3734ecb4bd5a653403a59e12f749993d58e1b61f936fdeffa17c8"
+    },
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "3e3cef8d596bda6868a5dc646eb881cce1b5d7e7e78d5a44bc7fd35453e5545f"
+    },
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "ce25edf1275a71f811c8c03ff6e1ce4ae77675da844c40ff90c15eb1953bf507"
+    },
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "5e8eac78dc36f7af83bb7b46702854b0c508e84e4ce15c219f62a588f76e27ea"
+    },
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "5e8eac78dc36f7af83bb7b46702854b0c508e84e4ce15c219f62a588f76e27ea"
+    },
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "864ec370584e9f488ef0d747d1e1d0d25361a352fd4b16c9a1bb3b0521b425da"
+    },
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "864ec370584e9f488ef0d747d1e1d0d25361a352fd4b16c9a1bb3b0521b425da"
+    },
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "a835c9ebc2b6c02809a2f1f3ad740dfd2ce349c85b75ed47b024b115f8a49b4a"
+    },
+    {
+     "file": "images-v2/M-pulse-006_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "d0359cd9e258c0f701b97a6b0c0a3f923ea6f34ee934b087667237d6c265546b"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue square"
+    },
+    {
+     "label": "o0",
+     "text": "the red circle"
+    }
+   ],
+   "pair_id": "M-pulse-006/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue square and the red circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue square\" or \"the red circle\".",
+   "purpose": "unordered images v2 pulse lead=A",
+   "request_id": "M3-img-M-pulse-006/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue square|the red circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "cdcb226db8243406fd4c99afceb03c3851c25dfac7f9b8f32085c9978dd4723d"
+    },
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "50de7c9cbcff1bcb407c8a23a24d04f12f85bf2731228d092fbf8a49a37737c6"
+    },
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "072645e6c57f94ac53ae9a1fb3af15ab78647a503e3093ddbacae42e16542690"
+    },
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "072645e6c57f94ac53ae9a1fb3af15ab78647a503e3093ddbacae42e16542690"
+    },
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "50de7c9cbcff1bcb407c8a23a24d04f12f85bf2731228d092fbf8a49a37737c6"
+    },
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "849489db02f8a63cdcec173210c2233d68b2c5807d87da0c2cb381c062aba4f4"
+    },
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "3cce9e95f8b9448ebd1caacf297fd3c3fe5be032dcb41a04ac4cca03c9ca8f97"
+    },
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "42ce1079ad6882e2882b3323edd1f965edd2d533abc8ce02e65f65a0c9663be1"
+    },
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "415d59ca69434d0f67f081c28bccb207433c56b019318879cdd5095e02847734"
+    },
+    {
+     "file": "images-v2/M-rise-014_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "cdcb226db8243406fd4c99afceb03c3851c25dfac7f9b8f32085c9978dd4723d"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the red square"
+    }
+   ],
+   "pair_id": "M-rise-014/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue diamond and the red square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the red square\".",
+   "purpose": "unordered images v2 rise lead=A",
+   "request_id": "M3-img-M-rise-014/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue diamond|the red square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "cb96f8f1f27f2ec8192fa0812aa5f99d7ad912839b5d0c4e11f9e8f585370158"
+    },
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "f09f22cd6dceaa79f5901629584d8a7dad9c7ddcabb78c4dbb5b9c61d66bd9ca"
+    },
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "c70ae97ede2bbba90a29c50208aeef49ab16aaa5f12f10d98e43bebfe6fa7813"
+    },
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "20944f49c2738b12fd6fe0e8e6dedf77e268894179df8cd23b3736961073e4ce"
+    },
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "f09f22cd6dceaa79f5901629584d8a7dad9c7ddcabb78c4dbb5b9c61d66bd9ca"
+    },
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "a78a5f837c8ba3c207e4de580622ab923a5e091550ee1619e89c4fa048e44da3"
+    },
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "4a9d56b328118b4ed141159ab08f9aa297ba9c9dfa554c2a9bb8d80e5ad866de"
+    },
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "4a9d56b328118b4ed141159ab08f9aa297ba9c9dfa554c2a9bb8d80e5ad866de"
+    },
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "d7b716d6cee41ce243eab755a717653b7444cfe8052ea1cc4e2a5fb6773b6f8a"
+    },
+    {
+     "file": "images-v2/M-rise-008_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "cb96f8f1f27f2ec8192fa0812aa5f99d7ad912839b5d0c4e11f9e8f585370158"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple square"
+    },
+    {
+     "label": "o0",
+     "text": "the green diamond"
+    }
+   ],
+   "pair_id": "M-rise-008/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green diamond and the purple square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple square\" or \"the green diamond\".",
+   "purpose": "unordered images v2 rise lead=B",
+   "request_id": "M3-img-M-rise-008/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple square|the green diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "de2e7ea34c1acdb13bb8ba446ce97e4c1800946af3417778f47cef742dc0c55a"
+    },
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "583e920a2767cff91405da4ea9820049787e82187cabe698956c30dc79b7b4bd"
+    },
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "4c6d60ac6e6243f251a525a5aefc6f4a4ab291bdf0eb4baa55656822464108f2"
+    },
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "0814bdafb9ffe5b28ea0fcc3a950dd707c8b3b79357844291e55a02ca0f4b0d3"
+    },
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "da3b65a1f204e0abb9a290f330f2be911e788934daac674ef40c506b4dffebb4"
+    },
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "da3b65a1f204e0abb9a290f330f2be911e788934daac674ef40c506b4dffebb4"
+    },
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "2e69bfdecbf725e46fd3d0a6ecce697b8f079a109347ac81f8fe623427549b26"
+    },
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "2e69bfdecbf725e46fd3d0a6ecce697b8f079a109347ac81f8fe623427549b26"
+    },
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "6bcdfc12c4224597f8333b0b404e87823db1d0a7d02d92c619aeea22e574b216"
+    },
+    {
+     "file": "images-v2/M-region-010_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "de2e7ea34c1acdb13bb8ba446ce97e4c1800946af3417778f47cef742dc0c55a"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red circle"
+    },
+    {
+     "label": "o0",
+     "text": "the green diamond"
+    }
+   ],
+   "pair_id": "M-region-010/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green diamond and the red circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red circle\" or \"the green diamond\".",
+   "purpose": "unordered images v2 region lead=B",
+   "request_id": "M3-img-M-region-010/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red circle|the green diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "912ec67078a2ee36370795cf7c7c792265b68c85769639e505d582806126effd"
+    },
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "5c6cbd423b2e4b55c45a3ec9d3a416824488bb728ef18d5115703dfd1bf1e8e7"
+    },
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "d8a0e4b6ea63b237b56e04c517e33596fb55dc574b91b3dbd0010f43c6b73410"
+    },
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "d8a0e4b6ea63b237b56e04c517e33596fb55dc574b91b3dbd0010f43c6b73410"
+    },
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "446a3afc2cc8102e10bfa4d56b7f65f0d8d19abb549e1feff352be3790d8d245"
+    },
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "f56794738ed2a2fff69d5aaecbcec77efead9e6e1d49d817284ea00040d91123"
+    },
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "aa9634335204a701530c46e036789740f73b469ddad3015a9c423e216e3183ab"
+    },
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "28b0c833b020b695a986a8f1c51d6eb233c88a6082a4cd6c93b7737040f7d6e8"
+    },
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "f56794738ed2a2fff69d5aaecbcec77efead9e6e1d49d817284ea00040d91123"
+    },
+    {
+     "file": "images-v2/M-region-004_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "912ec67078a2ee36370795cf7c7c792265b68c85769639e505d582806126effd"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the blue square"
+    }
+   ],
+   "pair_id": "M-region-004/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple triangle and the blue square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple triangle\" or \"the blue square\".",
+   "purpose": "unordered images v2 region lead=A",
+   "request_id": "M3-img-M-region-004/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple triangle|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img00.png",
+     "name": "img00",
+     "sha256": "d05c9ddc5db8b3253869447f9817c00a8fb0d3607c385ddffcc01a0ca96d2056"
+    },
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img01.png",
+     "name": "img01",
+     "sha256": "a42a6aeedb010e288e92611f66c1f6e2c7c788b1426be6426c42f10b54edfe1f"
+    },
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img02.png",
+     "name": "img02",
+     "sha256": "45166ea14f66f6be9f54b656343b2d756451506c59f48b1796c83ba849a9c727"
+    },
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img03.png",
+     "name": "img03",
+     "sha256": "e7aae013b938eb09ad0ea3ad2bd77340c8367bf34f9788fdc8865b1645cf66b6"
+    },
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img04.png",
+     "name": "img04",
+     "sha256": "52591ec58dab65bdd062c8e9c6fe71c823717c84fb10f49add1586c3ec140182"
+    },
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img05.png",
+     "name": "img05",
+     "sha256": "6395a8c889452881b79b7500c5c60ac52d8ce4134fc181b75ca3410764c963f4"
+    },
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img06.png",
+     "name": "img06",
+     "sha256": "18c7302db9248e65429a065fb4178477161cc7b774886b87a7ff79b3f9552b4e"
+    },
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img07.png",
+     "name": "img07",
+     "sha256": "18c7302db9248e65429a065fb4178477161cc7b774886b87a7ff79b3f9552b4e"
+    },
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img08.png",
+     "name": "img08",
+     "sha256": "6395a8c889452881b79b7500c5c60ac52d8ce4134fc181b75ca3410764c963f4"
+    },
+    {
+     "file": "images-v2/M-pulse-000_B_g96_o24/img09.png",
+     "name": "img09",
+     "sha256": "d05c9ddc5db8b3253869447f9817c00a8fb0d3607c385ddffcc01a0ca96d2056"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_id": "M-pulse-000/B/g96/o24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple triangle and the green diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green diamond\" or \"the purple triangle\".",
+   "purpose": "unordered images v2 pulse lead=B",
+   "request_id": "M3-img-M-pulse-000/B/g96/o24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green diamond|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "98b789418aa452d1b386204287912133b4f9efccfa9851a76a05fdec804f4c8c"
+    },
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "0b3daed21f84b1a02afa06751061977dcd16d49c324913f2bd7e2539d6286f21"
+    },
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "b219449b53099a22011fcf48453ecc14dddf0b53182032138a0cd4643c778516"
+    },
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "35fb4341b5c2f67c6d0c5f0f5757e385c5379a9f0c02758da89659d3ba4b6cb7"
+    },
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "0b3daed21f84b1a02afa06751061977dcd16d49c324913f2bd7e2539d6286f21"
+    },
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "07f203a8e8089f1ff8a549f4809d49a94eacb6fee4a5236d725eae54695d6eb9"
+    },
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "35fb4341b5c2f67c6d0c5f0f5757e385c5379a9f0c02758da89659d3ba4b6cb7"
+    },
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "82f957f89d405d959e5094180ab2083e7e25b5c1b4234ca90198a89c4d8015c4"
+    },
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "3b153fb9241e190793e0b4177ce659dd4d0b51ac75b284e64b1ad754e11fc9f7"
+    },
+    {
+     "file": "images-v2/M-pulse-005_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "98b789418aa452d1b386204287912133b4f9efccfa9851a76a05fdec804f4c8c"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple circle"
+    },
+    {
+     "label": "o0",
+     "text": "the green square"
+    }
+   ],
+   "pair_id": "M-pulse-005/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green square and the purple circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green square\".",
+   "purpose": "unordered images v2 pulse lead=B",
+   "request_id": "M3-img-M-pulse-005/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple circle|the green square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "86a6efca20a336d0f47c856d1b11feb9803475a253e4034b39f7300da2d71d91"
+    },
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "33a2f70561b921d25dd1ea91fb056352456b07d4df52db8f6a449245f6c2edc4"
+    },
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "2b78355471ab1d063ef688ba273df173cadca7613c08245cd5933bc91c78f8d1"
+    },
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "2b78355471ab1d063ef688ba273df173cadca7613c08245cd5933bc91c78f8d1"
+    },
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "ced9a14632e164a42a6807d4bea7d207c82fd13f5a9d40414e311f1d1445b661"
+    },
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "ced9a14632e164a42a6807d4bea7d207c82fd13f5a9d40414e311f1d1445b661"
+    },
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "310bb92e9d460ac9f0fc9b83e1a4438496452175c956944e0d72055542e102ff"
+    },
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "0c355f793512ea3b48d5ddc7abbfcf232d16c712275ddc7a4363369b825978f1"
+    },
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "5eedd320dcd93b777cc69071b4060eb8fed0a99e5228e0c054e8fe6c89114ee9"
+    },
+    {
+     "file": "images-v2/M-region-012_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "86a6efca20a336d0f47c856d1b11feb9803475a253e4034b39f7300da2d71d91"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green circle"
+    },
+    {
+     "label": "o0",
+     "text": "the red diamond"
+    }
+   ],
+   "pair_id": "M-region-012/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green circle and the red diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the red diamond\".",
+   "purpose": "unordered images v2 region lead=A",
+   "request_id": "M3-img-M-region-012/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the red diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "de2e7ea34c1acdb13bb8ba446ce97e4c1800946af3417778f47cef742dc0c55a"
+    },
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "583e920a2767cff91405da4ea9820049787e82187cabe698956c30dc79b7b4bd"
+    },
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "4c6d60ac6e6243f251a525a5aefc6f4a4ab291bdf0eb4baa55656822464108f2"
+    },
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "0814bdafb9ffe5b28ea0fcc3a950dd707c8b3b79357844291e55a02ca0f4b0d3"
+    },
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "da3b65a1f204e0abb9a290f330f2be911e788934daac674ef40c506b4dffebb4"
+    },
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "da3b65a1f204e0abb9a290f330f2be911e788934daac674ef40c506b4dffebb4"
+    },
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "2e69bfdecbf725e46fd3d0a6ecce697b8f079a109347ac81f8fe623427549b26"
+    },
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "2e69bfdecbf725e46fd3d0a6ecce697b8f079a109347ac81f8fe623427549b26"
+    },
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "6bcdfc12c4224597f8333b0b404e87823db1d0a7d02d92c619aeea22e574b216"
+    },
+    {
+     "file": "images-v2/M-region-006_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "de2e7ea34c1acdb13bb8ba446ce97e4c1800946af3417778f47cef742dc0c55a"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red circle"
+    },
+    {
+     "label": "o1",
+     "text": "the green diamond"
+    }
+   ],
+   "pair_id": "M-region-006/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green diamond and the red circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red circle\" or \"the green diamond\".",
+   "purpose": "unordered images v2 region lead=B",
+   "request_id": "M3-img-M-region-006/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red circle|the green diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "fccc1d3e8e1a7c57b3d8567152c4c40656774a605a22ba59d41fcbfc6c704dea"
+    },
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "4d2fefdc612ef0d782ce6eaf59c56daca24aaa20af0fa4a273af183b4d6f040e"
+    },
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "d8b25670ae1eedc289503e0eddc1335da02acd726af20f7456a4e9edf012403b"
+    },
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "6de321b8096ff992ffe3ac1f0179f66cc86684230d900acd706664cca110b98c"
+    },
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "8b4c7f159cb10d9dad4f62e447e915cfb3809078a154a459353ae0286493536f"
+    },
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "8b4c7f159cb10d9dad4f62e447e915cfb3809078a154a459353ae0286493536f"
+    },
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "22ef2663c0ab7845777f75ca89e18fb694cabbca75c04877ecf46e593597c053"
+    },
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "22ef2663c0ab7845777f75ca89e18fb694cabbca75c04877ecf46e593597c053"
+    },
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "000d6bced77faa203bf1679401df4905ab05bfa8a04501146e4bbb23c124ed9a"
+    },
+    {
+     "file": "images-v2/M-rise-010_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "fccc1d3e8e1a7c57b3d8567152c4c40656774a605a22ba59d41fcbfc6c704dea"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_id": "M-rise-010/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red triangle and the blue circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red triangle\" or \"the blue circle\".",
+   "purpose": "unordered images v2 rise lead=A",
+   "request_id": "M3-img-M-rise-010/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red triangle|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "912ec67078a2ee36370795cf7c7c792265b68c85769639e505d582806126effd"
+    },
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "5c6cbd423b2e4b55c45a3ec9d3a416824488bb728ef18d5115703dfd1bf1e8e7"
+    },
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "d8a0e4b6ea63b237b56e04c517e33596fb55dc574b91b3dbd0010f43c6b73410"
+    },
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "d8a0e4b6ea63b237b56e04c517e33596fb55dc574b91b3dbd0010f43c6b73410"
+    },
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "446a3afc2cc8102e10bfa4d56b7f65f0d8d19abb549e1feff352be3790d8d245"
+    },
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "f56794738ed2a2fff69d5aaecbcec77efead9e6e1d49d817284ea00040d91123"
+    },
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "aa9634335204a701530c46e036789740f73b469ddad3015a9c423e216e3183ab"
+    },
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "28b0c833b020b695a986a8f1c51d6eb233c88a6082a4cd6c93b7737040f7d6e8"
+    },
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "f56794738ed2a2fff69d5aaecbcec77efead9e6e1d49d817284ea00040d91123"
+    },
+    {
+     "file": "images-v2/M-region-014_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "912ec67078a2ee36370795cf7c7c792265b68c85769639e505d582806126effd"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the blue square"
+    }
+   ],
+   "pair_id": "M-region-014/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the purple triangle and the blue square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple triangle\" or \"the blue square\".",
+   "purpose": "unordered images v2 region lead=A",
+   "request_id": "M3-img-M-region-014/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple triangle|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "86a6efca20a336d0f47c856d1b11feb9803475a253e4034b39f7300da2d71d91"
+    },
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "33a2f70561b921d25dd1ea91fb056352456b07d4df52db8f6a449245f6c2edc4"
+    },
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "2b78355471ab1d063ef688ba273df173cadca7613c08245cd5933bc91c78f8d1"
+    },
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "2b78355471ab1d063ef688ba273df173cadca7613c08245cd5933bc91c78f8d1"
+    },
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "ced9a14632e164a42a6807d4bea7d207c82fd13f5a9d40414e311f1d1445b661"
+    },
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "ced9a14632e164a42a6807d4bea7d207c82fd13f5a9d40414e311f1d1445b661"
+    },
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "310bb92e9d460ac9f0fc9b83e1a4438496452175c956944e0d72055542e102ff"
+    },
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "0c355f793512ea3b48d5ddc7abbfcf232d16c712275ddc7a4363369b825978f1"
+    },
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "5eedd320dcd93b777cc69071b4060eb8fed0a99e5228e0c054e8fe6c89114ee9"
+    },
+    {
+     "file": "images-v2/M-region-003_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "86a6efca20a336d0f47c856d1b11feb9803475a253e4034b39f7300da2d71d91"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green circle"
+    },
+    {
+     "label": "o1",
+     "text": "the red diamond"
+    }
+   ],
+   "pair_id": "M-region-003/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the green circle and the red diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the red diamond\".",
+   "purpose": "unordered images v2 region lead=A",
+   "request_id": "M3-img-M-region-003/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the red diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img00.png",
+     "name": "img00",
+     "sha256": "bec5aaac68babf47d7f7acfb4af2e3a6e6355688762643a3c3bed7ce7d583750"
+    },
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img01.png",
+     "name": "img01",
+     "sha256": "29923be3fb6f909c5797d5189855422a8f81bd5ba5a6b064116c439de720b3cf"
+    },
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img02.png",
+     "name": "img02",
+     "sha256": "758c175b40eb885124d7c269f620152ff6444766cef8ce0e76778d8a9dc4c1a6"
+    },
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img03.png",
+     "name": "img03",
+     "sha256": "758c175b40eb885124d7c269f620152ff6444766cef8ce0e76778d8a9dc4c1a6"
+    },
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img04.png",
+     "name": "img04",
+     "sha256": "830480eb21a623def639a12ed588e071ae13e9433fc2a4621acd79567f6f7540"
+    },
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img05.png",
+     "name": "img05",
+     "sha256": "830480eb21a623def639a12ed588e071ae13e9433fc2a4621acd79567f6f7540"
+    },
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img06.png",
+     "name": "img06",
+     "sha256": "c51c0759ca7295acd2d58cfff6428e0491925b1ec3d439c94f81f937400f7403"
+    },
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img07.png",
+     "name": "img07",
+     "sha256": "0e789dfcbf5ccf4d64f0933e9081ea66a37a0eb7b364deb4d884ff1af12bfede"
+    },
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img08.png",
+     "name": "img08",
+     "sha256": "0afd22d1f7720bff62f0d6882e13bb7b2d868fb32d3afe633bf303e14380455a"
+    },
+    {
+     "file": "images-v2/M-region-007_B_g96_o0/img09.png",
+     "name": "img09",
+     "sha256": "bec5aaac68babf47d7f7acfb4af2e3a6e6355688762643a3c3bed7ce7d583750"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_id": "M-region-007/B/g96/o0",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the blue circle and the purple diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the blue circle\".",
+   "purpose": "unordered images v2 region lead=B",
+   "request_id": "M3-img-M-region-007/B/g96/o0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple diamond|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  },
+  {
+   "images": [
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img00.png",
+     "name": "img00",
+     "sha256": "d2755859535959e8bc183cd0b1165293b99f9bfffeb6f863fb6f10139da9248e"
+    },
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img01.png",
+     "name": "img01",
+     "sha256": "ed234e57e9430dbd72084a87c1ac84bdf91df9534d8207bb70fee41d0c970e64"
+    },
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img02.png",
+     "name": "img02",
+     "sha256": "5ecdd4d2b7cb6b4c265810c627214a1dbb92e338137ff6b51601aa1fe16284ef"
+    },
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img03.png",
+     "name": "img03",
+     "sha256": "0723d70daf2534b4c9025fe2984dcfe39956aa8e0a7e8f13372cf20f3c2084d1"
+    },
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img04.png",
+     "name": "img04",
+     "sha256": "ba89501569db99b4ab28dd9471bbee02d770fbedf6e22563a0693fbb679d40ba"
+    },
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img05.png",
+     "name": "img05",
+     "sha256": "0dd254eaf7e051a19fdc165c94d074ccb3cc84766fab774c462da6ef951e34e7"
+    },
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img06.png",
+     "name": "img06",
+     "sha256": "0723d70daf2534b4c9025fe2984dcfe39956aa8e0a7e8f13372cf20f3c2084d1"
+    },
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img07.png",
+     "name": "img07",
+     "sha256": "77181dc727e5619eb31f14a5caea8961c416efb8f58f1f574239d979aa3a1c76"
+    },
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img08.png",
+     "name": "img08",
+     "sha256": "0dd254eaf7e051a19fdc165c94d074ccb3cc84766fab774c462da6ef951e34e7"
+    },
+    {
+     "file": "images-v2/M-region-000_B_g96_o-24/img09.png",
+     "name": "img09",
+     "sha256": "d2755859535959e8bc183cd0b1165293b99f9bfffeb6f863fb6f10139da9248e"
+    }
+   ],
+   "kind": "images",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red square"
+    },
+    {
+     "label": "o1",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_id": "M-region-000/B/g96/o-24",
+   "pair_key": null,
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "prompt": "These images show two objects: the red square and the green triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the green triangle\".",
+   "purpose": "unordered images v2 region lead=A",
+   "request_id": "M3-img-M-region-000/B/g96/o-24",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red square|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M3"
+  }
+ ],
+ "selection_rule": "a family qualifies iff its primary pair was EXECUTED (both members answered) and its outcome is\n  not both_correct (both_incorrect, invariant_A, invariant_B, or incomplete = a non-valid answer).\n  Qualifying families are taken in the frozen order in which their primary pair first appears in\n  main-m1 then main-m2, up to 5 families (10 videos). Further qualifying families are listed as\n  \"not executed (contingency limit)\". The derivation writes only the plan and request ids.",
+ "settlement_model": "A_list_price",
+ "stage": "M3",
+ "status": "derived by the frozen conditional-recognition rule; runs only after owner authorisation",
+ "stimulus_dir": "stimuli/main-v1",
+ "stimulus_manifest_sha256": "e0b3ff9b65ebd07dafdd27b81d43b058e5819032ca4bb33c2fa5142b3f845828",
+ "stimulus_set": "main-v1",
+ "uploads": []
+}

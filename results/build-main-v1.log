@@ -1,0 +1,17 @@
+{
+ "set": "main-v1",
+ "config_hash": "8917c8c26ed91070",
+ "n_videos": 224,
+ "n_pairs_verified": 112,
+ "all_pairs_ok": true,
+ "image_sets_ok": true,
+ "n_image_sets": 48,
+ "by_condition_stage": {
+  "B_interior/M1": 24,
+  "C_recognition/M3-candidate": 48,
+  "B_interior/M2": 24,
+  "A_direction/M2": 8,
+  "A_direction/M1": 8
+ }
+}
+exit=0

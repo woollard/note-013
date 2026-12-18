@@ -1,0 +1,1378 @@
+[
+ {
+  "family_id": "M-rise-000",
+  "kind": "rise",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": true,
+  "colours": [
+   "purple",
+   "green"
+  ],
+  "shapes": [
+   "circle",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-rise-001",
+  "kind": "rise",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": true,
+  "colours": [
+   "purple",
+   "green"
+  ],
+  "shapes": [
+   "diamond",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-rise-002",
+  "kind": "rise",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": true,
+  "colours": [
+   "green",
+   "purple"
+  ],
+  "shapes": [
+   "square",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-rise-003",
+  "kind": "rise",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": false,
+  "colours": [
+   "red",
+   "blue"
+  ],
+  "shapes": [
+   "circle",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-rise-004",
+  "kind": "rise",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": false,
+  "colours": [
+   "red",
+   "blue"
+  ],
+  "shapes": [
+   "diamond",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-rise-005",
+  "kind": "rise",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": false,
+  "colours": [
+   "blue",
+   "red"
+  ],
+  "shapes": [
+   "square",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-rise-006",
+  "kind": "rise",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": false,
+  "colours": [
+   "green",
+   "purple"
+  ],
+  "shapes": [
+   "circle",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-rise-007",
+  "kind": "rise",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": false,
+  "colours": [
+   "purple",
+   "green"
+  ],
+  "shapes": [
+   "triangle",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-rise-008",
+  "kind": "rise",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": false,
+  "colours": [
+   "green",
+   "purple"
+  ],
+  "shapes": [
+   "diamond",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-rise-009",
+  "kind": "rise",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": false,
+  "colours": [
+   "blue",
+   "red"
+  ],
+  "shapes": [
+   "triangle",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-rise-010",
+  "kind": "rise",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": true,
+  "colours": [
+   "red",
+   "blue"
+  ],
+  "shapes": [
+   "triangle",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-rise-011",
+  "kind": "rise",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": false,
+  "colours": [
+   "purple",
+   "green"
+  ],
+  "shapes": [
+   "square",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-rise-012",
+  "kind": "rise",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": true,
+  "colours": [
+   "green",
+   "purple"
+  ],
+  "shapes": [
+   "triangle",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-rise-013",
+  "kind": "rise",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": true,
+  "colours": [
+   "blue",
+   "red"
+  ],
+  "shapes": [
+   "diamond",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-rise-014",
+  "kind": "rise",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": true,
+  "colours": [
+   "red",
+   "blue"
+  ],
+  "shapes": [
+   "square",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-rise-015",
+  "kind": "rise",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": true,
+  "colours": [
+   "blue",
+   "red"
+  ],
+  "shapes": [
+   "circle",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-region-000",
+  "kind": "region",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": true,
+  "colours": [
+   "red",
+   "green"
+  ],
+  "shapes": [
+   "square",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-region-001",
+  "kind": "region",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": true,
+  "colours": [
+   "blue",
+   "purple"
+  ],
+  "shapes": [
+   "diamond",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-region-002",
+  "kind": "region",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": true,
+  "colours": [
+   "purple",
+   "blue"
+  ],
+  "shapes": [
+   "circle",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-region-003",
+  "kind": "region",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": true,
+  "colours": [
+   "green",
+   "red"
+  ],
+  "shapes": [
+   "circle",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-region-004",
+  "kind": "region",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": true,
+  "colours": [
+   "blue",
+   "purple"
+  ],
+  "shapes": [
+   "square",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-region-005",
+  "kind": "region",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": false,
+  "colours": [
+   "green",
+   "red"
+  ],
+  "shapes": [
+   "square",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-region-006",
+  "kind": "region",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": false,
+  "colours": [
+   "red",
+   "green"
+  ],
+  "shapes": [
+   "circle",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-region-007",
+  "kind": "region",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": false,
+  "colours": [
+   "purple",
+   "blue"
+  ],
+  "shapes": [
+   "diamond",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-region-008",
+  "kind": "region",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": false,
+  "colours": [
+   "blue",
+   "purple"
+  ],
+  "shapes": [
+   "triangle",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-region-009",
+  "kind": "region",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": false,
+  "colours": [
+   "purple",
+   "blue"
+  ],
+  "shapes": [
+   "square",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-region-010",
+  "kind": "region",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": false,
+  "colours": [
+   "green",
+   "red"
+  ],
+  "shapes": [
+   "diamond",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-region-011",
+  "kind": "region",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": false,
+  "colours": [
+   "red",
+   "green"
+  ],
+  "shapes": [
+   "triangle",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-region-012",
+  "kind": "region",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": true,
+  "colours": [
+   "red",
+   "green"
+  ],
+  "shapes": [
+   "diamond",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-region-013",
+  "kind": "region",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": false,
+  "colours": [
+   "blue",
+   "purple"
+  ],
+  "shapes": [
+   "circle",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-region-014",
+  "kind": "region",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": true,
+  "colours": [
+   "purple",
+   "blue"
+  ],
+  "shapes": [
+   "triangle",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-region-015",
+  "kind": "region",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": true,
+  "colours": [
+   "green",
+   "red"
+  ],
+  "shapes": [
+   "triangle",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-pulse-000",
+  "kind": "pulse",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": false,
+  "colours": [
+   "purple",
+   "green"
+  ],
+  "shapes": [
+   "triangle",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-pulse-001",
+  "kind": "pulse",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": true,
+  "colours": [
+   "red",
+   "blue"
+  ],
+  "shapes": [
+   "triangle",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-pulse-002",
+  "kind": "pulse",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": true,
+  "colours": [
+   "blue",
+   "red"
+  ],
+  "shapes": [
+   "diamond",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-pulse-003",
+  "kind": "pulse",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": false,
+  "colours": [
+   "green",
+   "purple"
+  ],
+  "shapes": [
+   "diamond",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-pulse-004",
+  "kind": "pulse",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": true,
+  "colours": [
+   "green",
+   "purple"
+  ],
+  "shapes": [
+   "triangle",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-pulse-005",
+  "kind": "pulse",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": false,
+  "colours": [
+   "green",
+   "purple"
+  ],
+  "shapes": [
+   "square",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-pulse-006",
+  "kind": "pulse",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": true,
+  "colours": [
+   "red",
+   "blue"
+  ],
+  "shapes": [
+   "circle",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-pulse-007",
+  "kind": "pulse",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": false,
+  "colours": [
+   "purple",
+   "green"
+  ],
+  "shapes": [
+   "circle",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-pulse-008",
+  "kind": "pulse",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": false,
+  "colours": [
+   "blue",
+   "red"
+  ],
+  "shapes": [
+   "triangle",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-pulse-009",
+  "kind": "pulse",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": false,
+  "colours": [
+   "red",
+   "blue"
+  ],
+  "shapes": [
+   "diamond",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-pulse-010",
+  "kind": "pulse",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": false,
+  "colours": [
+   "blue",
+   "red"
+  ],
+  "shapes": [
+   "circle",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-pulse-011",
+  "kind": "pulse",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": true,
+  "colours": [
+   "blue",
+   "red"
+  ],
+  "shapes": [
+   "square",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-pulse-012",
+  "kind": "pulse",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": true,
+  "colours": [
+   "green",
+   "purple"
+  ],
+  "shapes": [
+   "circle",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-pulse-013",
+  "kind": "pulse",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "anchor": "centre",
+  "image_lead_is_A": true,
+  "colours": [
+   "purple",
+   "green"
+  ],
+  "shapes": [
+   "diamond",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-pulse-014",
+  "kind": "pulse",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_actor_option_mention": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "anchor": "onset",
+  "image_lead_is_A": true,
+  "colours": [
+   "purple",
+   "green"
+  ],
+  "shapes": [
+   "square",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-pulse-015",
+  "kind": "pulse",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_actor_option_mention": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "anchor": "offset",
+  "image_lead_is_A": false,
+  "colours": [
+   "red",
+   "blue"
+  ],
+  "shapes": [
+   "square",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-vertical-000",
+  "kind": "vertical",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_mover_option_direction": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "colours": [
+   "purple",
+   "blue"
+  ],
+  "shapes": [
+   "diamond",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-vertical-001",
+  "kind": "vertical",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_mover_option_direction": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "colours": [
+   "red",
+   "green"
+  ],
+  "shapes": [
+   "square",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-vertical-002",
+  "kind": "vertical",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_mover_option_direction": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "colours": [
+   "blue",
+   "purple"
+  ],
+  "shapes": [
+   "square",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-vertical-003",
+  "kind": "vertical",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_mover_option_direction": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "colours": [
+   "red",
+   "green"
+  ],
+  "shapes": [
+   "triangle",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-vertical-004",
+  "kind": "vertical",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_mover_option_direction": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "colours": [
+   "green",
+   "red"
+  ],
+  "shapes": [
+   "triangle",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-vertical-005",
+  "kind": "vertical",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_mover_option_direction": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "colours": [
+   "blue",
+   "purple"
+  ],
+  "shapes": [
+   "triangle",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-vertical-006",
+  "kind": "vertical",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_mover_option_direction": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "colours": [
+   "green",
+   "red"
+  ],
+  "shapes": [
+   "square",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-vertical-007",
+  "kind": "vertical",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_mover_option_direction": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "colours": [
+   "purple",
+   "blue"
+  ],
+  "shapes": [
+   "triangle",
+   "circle"
+  ]
+ },
+ {
+  "family_id": "M-vertical-008",
+  "kind": "vertical",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_mover_option_direction": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "colours": [
+   "red",
+   "green"
+  ],
+  "shapes": [
+   "circle",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-vertical-009",
+  "kind": "vertical",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_mover_option_direction": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "colours": [
+   "purple",
+   "blue"
+  ],
+  "shapes": [
+   "square",
+   "diamond"
+  ]
+ },
+ {
+  "family_id": "M-vertical-010",
+  "kind": "vertical",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_mover_option_direction": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "colours": [
+   "green",
+   "red"
+  ],
+  "shapes": [
+   "diamond",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-vertical-011",
+  "kind": "vertical",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_mover_option_direction": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "colours": [
+   "blue",
+   "purple"
+  ],
+  "shapes": [
+   "circle",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-vertical-012",
+  "kind": "vertical",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_mover_option_direction": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "colours": [
+   "purple",
+   "blue"
+  ],
+  "shapes": [
+   "circle",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-vertical-013",
+  "kind": "vertical",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_mover_option_direction": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "colours": [
+   "blue",
+   "purple"
+  ],
+  "shapes": [
+   "diamond",
+   "square"
+  ]
+ },
+ {
+  "family_id": "M-vertical-014",
+  "kind": "vertical",
+  "stage": "M2",
+  "half": 1,
+  "bits_side_mover_option_direction": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "colours": [
+   "green",
+   "red"
+  ],
+  "shapes": [
+   "circle",
+   "triangle"
+  ]
+ },
+ {
+  "family_id": "M-vertical-015",
+  "kind": "vertical",
+  "stage": "M1",
+  "half": 0,
+  "bits_side_mover_option_direction": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "colours": [
+   "red",
+   "green"
+  ],
+  "shapes": [
+   "diamond",
+   "square"
+  ]
+ }
+]

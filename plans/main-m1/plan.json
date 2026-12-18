@@ -1,0 +1,3316 @@
+{
+ "analysis": "src/n13/main_analysis.py",
+ "design": "docs/MAIN-STUDY-PROPOSAL.md (rev. 2)",
+ "max_retries": 2,
+ "model_name": "pegasus1.6",
+ "order_seed": 13131001,
+ "phase": "main",
+ "plan_id": "main-m1",
+ "protocol": "docs/NOTE13-STAGED-EXECUTION.md",
+ "requests": [
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v209d4730aaab.mp4",
+   "file_sha256": "64795a34bb5aa13af0591735fa6ea4a5cd93fa9cadac7485908a5d047adb7af3",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the purple square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-009/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple square and the blue triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the purple square\".",
+   "purpose": "primary region offset v2",
+   "request_id": "M1-v209d4730aaab",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the purple square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v209d4730aaab"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vba863089cd06.mp4",
+   "file_sha256": "a6b39dfa917a59a061b8dc06fa71d6eb1a19b07cc17ef9fde2a02487bd136d16",
+   "kind": "video",
+   "options": [
+    {
+     "label": "down",
+     "text": "down"
+    },
+    {
+     "label": "up",
+     "text": "up"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-010/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green diamond and the red square. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"down\" or \"up\".",
+   "purpose": "direction_control vertical v2",
+   "request_id": "M1-vba863089cd06",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(down|up)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vba863089cd06"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v785b2baf7ae9.mp4",
+   "file_sha256": "0f47bcf9406fe6a18b2881692d448c2ae5f233240f7d03527fac7e8b1523a337",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red square"
+    },
+    {
+     "label": "o0",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-010/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue circle and the red square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the blue circle\".",
+   "purpose": "primary pulse onset v1",
+   "request_id": "M1-v785b2baf7ae9",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red square|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v785b2baf7ae9"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v742b2223cda2.mp4",
+   "file_sha256": "c3fa07f2c3a7c3a4fec4ffa1e3106af6a84a8e5b2694f7d74c310e001a5a28d9",
+   "kind": "video",
+   "options": [
+    {
+     "label": "up",
+     "text": "up"
+    },
+    {
+     "label": "down",
+     "text": "down"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-007/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue circle and the purple triangle. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"up\" or \"down\".",
+   "purpose": "direction_control vertical v2",
+   "request_id": "M1-v742b2223cda2",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(up|down)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v742b2223cda2"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/ve312546570b2.mp4",
+   "file_sha256": "27e4ef29fbae86de04b177dfaa549b36d5627232a51215714529d63c0194c3ec",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the red square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-013/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue diamond and the red square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the red square\".",
+   "purpose": "primary rise onset v2",
+   "request_id": "M1-ve312546570b2",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue diamond|the red square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "ve312546570b2"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vcfcc7c245555.mp4",
+   "file_sha256": "2a7f42bccc4f00f6a90e2dddfcdb61769177e2cbae8b246d3f9666615fe17763",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the blue square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-004/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue square and the red diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red diamond\" or \"the blue square\".",
+   "purpose": "primary rise onset v2",
+   "request_id": "M1-vcfcc7c245555",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red diamond|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vcfcc7c245555"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vae4767064386.mp4",
+   "file_sha256": "0879ad9859266ebd5f0f9ddf1f45667f1b9c5d6ff51a12c88037002e4341a194",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-013/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple diamond and the green triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the green triangle\".",
+   "purpose": "primary pulse centre v2",
+   "request_id": "M1-vae4767064386",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple diamond|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vae4767064386"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vbd3c2069838b.mp4",
+   "file_sha256": "7f99e084b3d93a4c7834d59e8f0c13bad8081e0827a04cd34e4d16d571425382",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green circle"
+    },
+    {
+     "label": "o0",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-007/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the green circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple triangle\".",
+   "purpose": "primary rise centre v2",
+   "request_id": "M1-vbd3c2069838b",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vbd3c2069838b"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vc34d06d608b8.mp4",
+   "file_sha256": "ffc264d6abf0711ec8d5e66085c66615dbbf80c40f4b7befb7910c6ac6ab0f84",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-004/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple diamond and the green triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the green triangle\".",
+   "purpose": "primary pulse centre v1",
+   "request_id": "M1-vc34d06d608b8",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple diamond|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vc34d06d608b8"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v934de372b869.mp4",
+   "file_sha256": "8c833897d9d81f935eea5554a64366df8f902b1501bc045b7c326ccae3f383a2",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the blue square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-004/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue square and the red diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red diamond\" or \"the blue square\".",
+   "purpose": "primary rise onset v1",
+   "request_id": "M1-v934de372b869",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red diamond|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v934de372b869"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v7581fc7de2e8.mp4",
+   "file_sha256": "9a0a30c02a0b3960252d1604784788f66d3a7d5c1ade1fb84de61149fc24e094",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple circle"
+    },
+    {
+     "label": "o0",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-012/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple circle and the green triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green triangle\".",
+   "purpose": "primary rise offset v1",
+   "request_id": "M1-v7581fc7de2e8",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple circle|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v7581fc7de2e8"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vf99e505b6fa9.mp4",
+   "file_sha256": "35cf4ca277aafa7944a730815326f6f7a1755d3829ac59f6aa6f80f278037db3",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red circle"
+    },
+    {
+     "label": "o1",
+     "text": "the green diamond"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-006/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green diamond and the red circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red circle\" or \"the green diamond\".",
+   "purpose": "primary region onset v2",
+   "request_id": "M1-vf99e505b6fa9",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red circle|the green diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vf99e505b6fa9"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/va53606d4974c.mp4",
+   "file_sha256": "2c691c85d574e5b8e01a973d4cb8c1619ad8aaad4f7c62c555de7f29d7555318",
+   "kind": "video",
+   "options": [
+    {
+     "label": "up",
+     "text": "up"
+    },
+    {
+     "label": "down",
+     "text": "down"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-007/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue circle and the purple triangle. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"up\" or \"down\".",
+   "purpose": "direction_control vertical v1",
+   "request_id": "M1-va53606d4974c",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(up|down)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "va53606d4974c"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vcce14b317c97.mp4",
+   "file_sha256": "ffc264d6abf0711ec8d5e66085c66615dbbf80c40f4b7befb7910c6ac6ab0f84",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-013/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple diamond and the green triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the green triangle\".",
+   "purpose": "primary pulse centre v1",
+   "request_id": "M1-vcce14b317c97",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple diamond|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vcce14b317c97"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v08ffafdf6eab.mp4",
+   "file_sha256": "56a41ed2c78bf2c9972a762b44bc899f158e63b921d1d64506c1bea84c3c8a65",
+   "kind": "video",
+   "options": [
+    {
+     "label": "down",
+     "text": "down"
+    },
+    {
+     "label": "up",
+     "text": "up"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-015/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green square and the red diamond. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"down\" or \"up\".",
+   "purpose": "direction_control vertical v1",
+   "request_id": "M1-v08ffafdf6eab",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(down|up)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v08ffafdf6eab"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vcbb29eab5e03.mp4",
+   "file_sha256": "7e05a24257795fd4a2f675f2f45226a85e3992e591366e8e638bbdcdaf5eba30",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green circle"
+    },
+    {
+     "label": "o1",
+     "text": "the red diamond"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-003/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green circle and the red diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the red diamond\".",
+   "purpose": "primary region onset v1",
+   "request_id": "M1-vcbb29eab5e03",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the red diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vcbb29eab5e03"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vac2e1350e2a6.mp4",
+   "file_sha256": "405b2681c0c6edc720c8eaae800608ebca9fba5d8ae15dd5e337e8c489f3303d",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the purple square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-008/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple square and the blue triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the purple square\".",
+   "purpose": "primary region centre v1",
+   "request_id": "M1-vac2e1350e2a6",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the purple square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vac2e1350e2a6"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vab70755368d5.mp4",
+   "file_sha256": "07ca3861127a04330c4b601dd4533e3f6b1ce0f3925f07b3adfb699cb1253e3d",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue square"
+    },
+    {
+     "label": "o1",
+     "text": "the red circle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-011/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue square and the red circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue square\" or \"the red circle\".",
+   "purpose": "primary pulse centre v1",
+   "request_id": "M1-vab70755368d5",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue square|the red circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vab70755368d5"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/va2aeb3e803fd.mp4",
+   "file_sha256": "27e4ef29fbae86de04b177dfaa549b36d5627232a51215714529d63c0194c3ec",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the red square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-014/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue diamond and the red square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the red square\".",
+   "purpose": "primary rise onset v2",
+   "request_id": "M1-va2aeb3e803fd",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue diamond|the red square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "va2aeb3e803fd"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v4194f69835f7.mp4",
+   "file_sha256": "c8f65fc185d60173cfda7b0536e02b4099b249ef3f43b16130d6371c9bed7354",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green circle"
+    },
+    {
+     "label": "o0",
+     "text": "the red diamond"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-012/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green circle and the red diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the red diamond\".",
+   "purpose": "primary region centre v2",
+   "request_id": "M1-v4194f69835f7",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the red diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v4194f69835f7"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v4457797a23c9.mp4",
+   "file_sha256": "38f53fe6a3b6f2e9a0943a00870f7e643ba8c217bc23750f85215c7298ab6080",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the blue square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-005/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue square and the red diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red diamond\" or \"the blue square\".",
+   "purpose": "primary rise offset v1",
+   "request_id": "M1-v4457797a23c9",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red diamond|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v4457797a23c9"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vd79dbc729794.mp4",
+   "file_sha256": "da2123ecbe8e600651f305831c0703a01668084144652e22403de7f9d6817016",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red square"
+    },
+    {
+     "label": "o0",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-010/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue circle and the red square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the blue circle\".",
+   "purpose": "primary pulse onset v2",
+   "request_id": "M1-vd79dbc729794",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red square|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vd79dbc729794"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/va06b87fe604e.mp4",
+   "file_sha256": "03906ca2c6fb681a8b920225adf4c0e4be3734b7678bb3b873d873f2040aa6e2",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green circle"
+    },
+    {
+     "label": "o1",
+     "text": "the red diamond"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-003/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green circle and the red diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the red diamond\".",
+   "purpose": "primary region onset v2",
+   "request_id": "M1-va06b87fe604e",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the red diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "va06b87fe604e"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vf039eff8dbdd.mp4",
+   "file_sha256": "ebac5587381152054c7798c0f7c85b5ed8cadbcc059208fba0c329ec57e8670a",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the blue square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-014/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the blue square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple triangle\" or \"the blue square\".",
+   "purpose": "primary region onset v1",
+   "request_id": "M1-vf039eff8dbdd",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple triangle|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vf039eff8dbdd"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vb43b03d080d3.mp4",
+   "file_sha256": "0dc9738cb0bf50be3514b859688f7fee765f2fd64d693e93526b72cec5ee3220",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue square"
+    },
+    {
+     "label": "o0",
+     "text": "the red circle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-006/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue square and the red circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue square\" or \"the red circle\".",
+   "purpose": "primary pulse offset v1",
+   "request_id": "M1-vb43b03d080d3",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue square|the red circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vb43b03d080d3"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v46acc4d69db0.mp4",
+   "file_sha256": "9c2e767bb8571eeca625c6cff55ec014f71b10957e5d272184181360b5199d2f",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red circle"
+    },
+    {
+     "label": "o1",
+     "text": "the green diamond"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-006/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green diamond and the red circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red circle\" or \"the green diamond\".",
+   "purpose": "primary region onset v1",
+   "request_id": "M1-v46acc4d69db0",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red circle|the green diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v46acc4d69db0"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vaa1b4634b53d.mp4",
+   "file_sha256": "037448b80e239c70e5d64478f8c3d5031b7e31505670f371833e8b9150c3701b",
+   "kind": "video",
+   "options": [
+    {
+     "label": "down",
+     "text": "down"
+    },
+    {
+     "label": "up",
+     "text": "up"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-012/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue triangle and the purple circle. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"down\" or \"up\".",
+   "purpose": "direction_control vertical v1",
+   "request_id": "M1-vaa1b4634b53d",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(down|up)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vaa1b4634b53d"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/ve18a082e0091.mp4",
+   "file_sha256": "f21b06eee019e9fab32b36325cc3607809397da779221cd045d21fcddbdfba64",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red square"
+    },
+    {
+     "label": "o1",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-015/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue circle and the red square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the blue circle\".",
+   "purpose": "primary pulse offset v2",
+   "request_id": "M1-ve18a082e0091",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red square|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "ve18a082e0091"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v95b58aa50382.mp4",
+   "file_sha256": "b60d0e241b1026ea12b3ecaf285ae6958c3dcaa4a1d44d90434d9dd7f5bea823",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the blue square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-014/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the blue square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple triangle\" or \"the blue square\".",
+   "purpose": "primary region onset v2",
+   "request_id": "M1-v95b58aa50382",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple triangle|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v95b58aa50382"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v904e45eadb6a.mp4",
+   "file_sha256": "8b93d83ea8100f9007f05395d9d4874e9d011447fda328134ccc8c10121d5bbd",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-000/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the green diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green diamond\" or \"the purple triangle\".",
+   "purpose": "primary pulse offset v1",
+   "request_id": "M1-v904e45eadb6a",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green diamond|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v904e45eadb6a"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/ve3241695a253.mp4",
+   "file_sha256": "37f67ba7585cf778cee3f7ff40af891ea242e0aa98f3e100aaa048391c9da735",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the red square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-014/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue diamond and the red square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the red square\".",
+   "purpose": "primary rise onset v1",
+   "request_id": "M1-ve3241695a253",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue diamond|the red square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "ve3241695a253"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v1b881ca6fb97.mp4",
+   "file_sha256": "12a4b82f3a01df065b367d6228a1c38f0242c08239b85ee7082158783e9537f0",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red circle"
+    },
+    {
+     "label": "o0",
+     "text": "the green diamond"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-010/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green diamond and the red circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red circle\" or \"the green diamond\".",
+   "purpose": "primary region centre v1",
+   "request_id": "M1-v1b881ca6fb97",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red circle|the green diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v1b881ca6fb97"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v27f8a0e8481a.mp4",
+   "file_sha256": "c17566b245936b2ae0818cbaaeed8c33ed7913ace4bd0beb386073b18a6ecd92",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-003/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the green diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green diamond\" or \"the purple triangle\".",
+   "purpose": "primary pulse onset v1",
+   "request_id": "M1-v27f8a0e8481a",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green diamond|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v27f8a0e8481a"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vf2e570da6cb8.mp4",
+   "file_sha256": "9399a224fab91470d49aca3a0ec3062e6ad77d68714562f04630bc8baa019e61",
+   "kind": "video",
+   "options": [
+    {
+     "label": "down",
+     "text": "down"
+    },
+    {
+     "label": "up",
+     "text": "up"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-015/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green square and the red diamond. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"down\" or \"up\".",
+   "purpose": "direction_control vertical v2",
+   "request_id": "M1-vf2e570da6cb8",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(down|up)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vf2e570da6cb8"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v4d2102dd7f6f.mp4",
+   "file_sha256": "5440c8fa3a23f8599881cbc7616ce87e64691af4b7da9fd504e6da198b938bf2",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o1",
+     "text": "the purple square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-008/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple square and the blue triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the purple square\".",
+   "purpose": "primary region centre v2",
+   "request_id": "M1-v4d2102dd7f6f",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the purple square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v4d2102dd7f6f"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v8ce25f3dae00.mp4",
+   "file_sha256": "8166e7cc6c3e0c573e3f29824d49f1e5d167519a86c059b53e8eb29f8f2c2440",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple circle"
+    },
+    {
+     "label": "o0",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-012/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple circle and the green triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green triangle\".",
+   "purpose": "primary rise offset v2",
+   "request_id": "M1-v8ce25f3dae00",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple circle|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v8ce25f3dae00"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v120d134fcd7d.mp4",
+   "file_sha256": "0dab8992db7e057513cb616bd8d8dc5e547d1324cb13282595328ecd4517062a",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple circle"
+    },
+    {
+     "label": "o1",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-000/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple circle and the green triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green triangle\".",
+   "purpose": "primary rise centre v1",
+   "request_id": "M1-v120d134fcd7d",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple circle|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v120d134fcd7d"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v34cf00e2f48e.mp4",
+   "file_sha256": "db55661bf8078a1054662a245f6e1115b8e492212b930fec2900249a7f17b008",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the blue square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-004/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the blue square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple triangle\" or \"the blue square\".",
+   "purpose": "primary region offset v2",
+   "request_id": "M1-v34cf00e2f48e",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple triangle|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v34cf00e2f48e"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v55c3e2baefcf.mp4",
+   "file_sha256": "2c691c85d574e5b8e01a973d4cb8c1619ad8aaad4f7c62c555de7f29d7555318",
+   "kind": "video",
+   "options": [
+    {
+     "label": "down",
+     "text": "down"
+    },
+    {
+     "label": "up",
+     "text": "up"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-011/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue circle and the purple triangle. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"down\" or \"up\".",
+   "purpose": "direction_control vertical v2",
+   "request_id": "M1-v55c3e2baefcf",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(down|up)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v55c3e2baefcf"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v44ecae3d5ed6.mp4",
+   "file_sha256": "037448b80e239c70e5d64478f8c3d5031b7e31505670f371833e8b9150c3701b",
+   "kind": "video",
+   "options": [
+    {
+     "label": "up",
+     "text": "up"
+    },
+    {
+     "label": "down",
+     "text": "down"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-005/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue triangle and the purple circle. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"up\" or \"down\".",
+   "purpose": "direction_control vertical v2",
+   "request_id": "M1-v44ecae3d5ed6",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(up|down)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v44ecae3d5ed6"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v2c13b173fdd7.mp4",
+   "file_sha256": "32c73fdb458d0eb94d7bdb09028bee849d883f7a6d45f8fcf694e0b0856fdc6f",
+   "kind": "video",
+   "options": [
+    {
+     "label": "down",
+     "text": "down"
+    },
+    {
+     "label": "up",
+     "text": "up"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-010/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green diamond and the red square. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"down\" or \"up\".",
+   "purpose": "direction_control vertical v1",
+   "request_id": "M1-v2c13b173fdd7",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(down|up)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v2c13b173fdd7"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vfdc2197df1c8.mp4",
+   "file_sha256": "15370ee268dccd9568aff29ca29f80ea9e6109ed328954f5acfb3c227570b469",
+   "kind": "video",
+   "options": [
+    {
+     "label": "up",
+     "text": "up"
+    },
+    {
+     "label": "down",
+     "text": "down"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-005/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue triangle and the purple circle. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"up\" or \"down\".",
+   "purpose": "direction_control vertical v1",
+   "request_id": "M1-vfdc2197df1c8",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(up|down)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vfdc2197df1c8"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/ve3e71410f7fe.mp4",
+   "file_sha256": "c59063ef982112e7a9588a1b463d560672b24b5589d95c1a8bd3ab69d9a0afdd",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue square"
+    },
+    {
+     "label": "o1",
+     "text": "the red circle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-011/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue square and the red circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue square\" or \"the red circle\".",
+   "purpose": "primary pulse centre v2",
+   "request_id": "M1-ve3e71410f7fe",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue square|the red circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "ve3e71410f7fe"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v211f428f89a1.mp4",
+   "file_sha256": "3b26e587033cb1a47ef004ed402603e0e738e122da0e351532ad7c314d9509ad",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the purple circle"
+    },
+    {
+     "label": "o1",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-000/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple circle and the green triangle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple circle\" or \"the green triangle\".",
+   "purpose": "primary rise centre v2",
+   "request_id": "M1-v211f428f89a1",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple circle|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v211f428f89a1"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vff7ce07480e6.mp4",
+   "file_sha256": "37f67ba7585cf778cee3f7ff40af891ea242e0aa98f3e100aaa048391c9da735",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the blue diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the red square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-013/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue diamond and the red square. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue diamond\" or \"the red square\".",
+   "purpose": "primary rise onset v1",
+   "request_id": "M1-vff7ce07480e6",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue diamond|the red square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vff7ce07480e6"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v97c26628d7da.mp4",
+   "file_sha256": "a6b39dfa917a59a061b8dc06fa71d6eb1a19b07cc17ef9fde2a02487bd136d16",
+   "kind": "video",
+   "options": [
+    {
+     "label": "up",
+     "text": "up"
+    },
+    {
+     "label": "down",
+     "text": "down"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-001/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green diamond and the red square. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"up\" or \"down\".",
+   "purpose": "direction_control vertical v1",
+   "request_id": "M1-v97c26628d7da",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(up|down)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v97c26628d7da"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vf01f8e26217f.mp4",
+   "file_sha256": "f159cbf83b35f19beb4f44526b630013fdf7aeb2e022d2cac5b924f90d7a6ddb",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green circle"
+    },
+    {
+     "label": "o1",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-006/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the green circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple triangle\".",
+   "purpose": "primary rise offset v2",
+   "request_id": "M1-vf01f8e26217f",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vf01f8e26217f"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/veac7b91955a2.mp4",
+   "file_sha256": "c711c13e32db03fae931d9f3595bd024e39d2af09d98a18d005e2307b18639b8",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green diamond"
+    },
+    {
+     "label": "o1",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-003/B/g96/o-24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the green diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green diamond\" or \"the purple triangle\".",
+   "purpose": "primary pulse onset v2",
+   "request_id": "M1-veac7b91955a2",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green diamond|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "veac7b91955a2"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vae16a538d368.mp4",
+   "file_sha256": "732b837c040a0029f405819a4fe94ca73f66016a86ec8351796dd58f9e07a804",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-000/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the green diamond. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green diamond\" or \"the purple triangle\".",
+   "purpose": "primary pulse offset v2",
+   "request_id": "M1-vae16a538d368",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green diamond|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vae16a538d368"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v7e4c2c715f77.mp4",
+   "file_sha256": "cedaeaf8ee9609f3939912864710c4eb92e615b0d594bcbf0bd5c0205cb6ee88",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue square"
+    },
+    {
+     "label": "o0",
+     "text": "the red circle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-006/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue square and the red circle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue square\" or \"the red circle\".",
+   "purpose": "primary pulse offset v2",
+   "request_id": "M1-v7e4c2c715f77",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue square|the red circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v7e4c2c715f77"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vf5eef53764b4.mp4",
+   "file_sha256": "15370ee268dccd9568aff29ca29f80ea9e6109ed328954f5acfb3c227570b469",
+   "kind": "video",
+   "options": [
+    {
+     "label": "down",
+     "text": "down"
+    },
+    {
+     "label": "up",
+     "text": "up"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-012/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue triangle and the purple circle. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"down\" or \"up\".",
+   "purpose": "direction_control vertical v2",
+   "request_id": "M1-vf5eef53764b4",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(down|up)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vf5eef53764b4"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v7a3e12d31a3c.mp4",
+   "file_sha256": "b7ab34142ada06a91709389dcbad5687277e17a4dc987698885a07197e68adac",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the green circle"
+    },
+    {
+     "label": "o1",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-006/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the green circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple triangle\".",
+   "purpose": "primary rise offset v1",
+   "request_id": "M1-v7a3e12d31a3c",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v7a3e12d31a3c"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v8d31cd3e385d.mp4",
+   "file_sha256": "01c4852bd7b44a3209b045a564c17d056e0088eba9ae392a8454a1703d119050",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o0",
+     "text": "the red square"
+    },
+    {
+     "label": "o1",
+     "text": "the blue circle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-015/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue circle and the red square. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red square\" or \"the blue circle\".",
+   "purpose": "primary pulse offset v1",
+   "request_id": "M1-v8d31cd3e385d",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red square|the blue circle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v8d31cd3e385d"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v3812a78f31e3.mp4",
+   "file_sha256": "56a41ed2c78bf2c9972a762b44bc899f158e63b921d1d64506c1bea84c3c8a65",
+   "kind": "video",
+   "options": [
+    {
+     "label": "up",
+     "text": "up"
+    },
+    {
+     "label": "down",
+     "text": "down"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-006/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green square and the red diamond. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"up\" or \"down\".",
+   "purpose": "direction_control vertical v2",
+   "request_id": "M1-v3812a78f31e3",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(up|down)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v3812a78f31e3"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v8353f8a87883.mp4",
+   "file_sha256": "9a6c0b1d95de4004dc8fcc25f881aac2355d3abf05340a66862c55ff95e8a014",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green circle"
+    },
+    {
+     "label": "o0",
+     "text": "the purple triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-007/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the green circle. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the purple triangle\".",
+   "purpose": "primary rise centre v1",
+   "request_id": "M1-v8353f8a87883",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the purple triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v8353f8a87883"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vc99c08aa946c.mp4",
+   "file_sha256": "e63c7ad3dd5b64e194fc796bb29d3e966ab0dffbbd1794668475e413dd10d5b8",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red circle"
+    },
+    {
+     "label": "o0",
+     "text": "the green diamond"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-010/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green diamond and the red circle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red circle\" or \"the green diamond\".",
+   "purpose": "primary region centre v2",
+   "request_id": "M1-vc99c08aa946c",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red circle|the green diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vc99c08aa946c"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v17fef654787f.mp4",
+   "file_sha256": "e7530a6eedf64e96422267f57283fe621a6a5c0ef62d73e9b5186b2b0e06c942",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the blue triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the purple square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-009/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple square and the blue triangle. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the blue triangle\" or \"the purple square\".",
+   "purpose": "primary region offset v1",
+   "request_id": "M1-v17fef654787f",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the blue triangle|the purple square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v17fef654787f"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v0dba0391d782.mp4",
+   "file_sha256": "32c73fdb458d0eb94d7bdb09028bee849d883f7a6d45f8fcf694e0b0856fdc6f",
+   "kind": "video",
+   "options": [
+    {
+     "label": "up",
+     "text": "up"
+    },
+    {
+     "label": "down",
+     "text": "down"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-001/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green diamond and the red square. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"up\" or \"down\".",
+   "purpose": "direction_control vertical v2",
+   "request_id": "M1-v0dba0391d782",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(up|down)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v0dba0391d782"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v91e6864887d6.mp4",
+   "file_sha256": "8cee53dcfd5bf0e7e1856bf07f06a4e47ea714c536153277399fa96a4c17d40e",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the red diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the blue square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-rise-005/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue square and the red diamond. Each object moves upward once and then comes back down to where it started. Which object moved upward first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the red diamond\" or \"the blue square\".",
+   "purpose": "primary rise offset v2",
+   "request_id": "M1-v91e6864887d6",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the red diamond|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v91e6864887d6"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v1d2d39d85d91.mp4",
+   "file_sha256": "b7881e1635ba7bd733328b351aa53578c3fc67c450cb7f7da3b35d64dbb1c679",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the green circle"
+    },
+    {
+     "label": "o0",
+     "text": "the red diamond"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-012/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green circle and the red diamond. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the green circle\" or \"the red diamond\".",
+   "purpose": "primary region centre v1",
+   "request_id": "M1-v1d2d39d85d91",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the green circle|the red diamond)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v1d2d39d85d91"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/v114e07a4d3b3.mp4",
+   "file_sha256": "9399a224fab91470d49aca3a0ec3062e6ad77d68714562f04630bc8baa019e61",
+   "kind": "video",
+   "options": [
+    {
+     "label": "up",
+     "text": "up"
+    },
+    {
+     "label": "down",
+     "text": "down"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-006/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the green square and the red diamond. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"up\" or \"down\".",
+   "purpose": "direction_control vertical v1",
+   "request_id": "M1-v114e07a4d3b3",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(up|down)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "v114e07a4d3b3"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vd62c8c18ff3a.mp4",
+   "file_sha256": "28d4a27bbc1c4aa42d4d6ebec296c62455c7ad7e64810385c5b656fba1b827b1",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple triangle"
+    },
+    {
+     "label": "o0",
+     "text": "the blue square"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-region-004/B/g96/o24",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple triangle and the blue square. Each object slides into the outlined box once and then slides back to where it started. Which object entered the outlined box first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple triangle\" or \"the blue square\".",
+   "purpose": "primary region offset v1",
+   "request_id": "M1-vd62c8c18ff3a",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple triangle|the blue square)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vd62c8c18ff3a"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vbcad26cdd7f2.mp4",
+   "file_sha256": "c3fa07f2c3a7c3a4fec4ffa1e3106af6a84a8e5b2694f7d74c310e001a5a28d9",
+   "kind": "video",
+   "options": [
+    {
+     "label": "down",
+     "text": "down"
+    },
+    {
+     "label": "up",
+     "text": "up"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-vertical-011/A",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the blue circle and the purple triangle. One of the objects moves. Did the moving object move up or down? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"down\" or \"up\".",
+   "purpose": "direction_control vertical v1",
+   "request_id": "M1-vbcad26cdd7f2",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(down|up)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vbcad26cdd7f2"
+  },
+  {
+   "billable_seconds": 12.0,
+   "file": "videos/vd6d96760fd9b.mp4",
+   "file_sha256": "0879ad9859266ebd5f0f9ddf1f45667f1b9c5d6ff51a12c88037002e4341a194",
+   "kind": "video",
+   "options": [
+    {
+     "label": "o1",
+     "text": "the purple diamond"
+    },
+    {
+     "label": "o0",
+     "text": "the green triangle"
+    }
+   ],
+   "pair_eligible": true,
+   "pair_key": "M-pulse-004/B/g96/o0",
+   "params": {
+    "max_tokens": 512,
+    "temperature": 0.0
+   },
+   "profile": "h264_intra_qp",
+   "prompt": "This video shows two objects: the purple diamond and the green triangle. Each object briefly grows larger once and then shrinks back to its normal size. Which object grew larger first? Respond only with JSON of the form {\"answer\": \"<option>\"}, where <option> is exactly one of: \"the purple diamond\" or \"the green triangle\".",
+   "purpose": "primary pulse centre v2",
+   "request_id": "M1-vd6d96760fd9b",
+   "response_format": {
+    "json_schema": {
+     "properties": {
+      "answer": {
+       "pattern": "^(the purple diamond|the green triangle)$",
+       "type": "string"
+      }
+     },
+     "required": [
+      "answer"
+     ],
+     "type": "object"
+    },
+    "type": "json_schema"
+   },
+   "response_format_variant": "pattern",
+   "scientific": true,
+   "stage": "M1",
+   "video_id": "vd6d96760fd9b"
+  }
+ ],
+ "settlement_model": "A_list_price",
+ "stage": "M1",
+ "status": "AUTHORISED (owner 2026-11-26): main study stage M1",
+ "stimulus_dir": "stimuli/main-v1",
+ "stimulus_manifest_sha256": "e0b3ff9b65ebd07dafdd27b81d43b058e5819032ca4bb33c2fa5142b3f845828",
+ "stimulus_set": "main-v1",
+ "uploads": [
+  {
+   "file": "videos/v209d4730aaab.mp4",
+   "file_sha256": "64795a34bb5aa13af0591735fa6ea4a5cd93fa9cadac7485908a5d047adb7af3",
+   "profile": "h264_intra_qp",
+   "size_bytes": 584652,
+   "upload_name": "u64795a34bb5aa13a.mp4",
+   "video_id": "v209d4730aaab"
+  },
+  {
+   "file": "videos/vba863089cd06.mp4",
+   "file_sha256": "a6b39dfa917a59a061b8dc06fa71d6eb1a19b07cc17ef9fde2a02487bd136d16",
+   "profile": "h264_intra_qp",
+   "size_bytes": 582021,
+   "upload_name": "ua6b39dfa917a59a0.mp4",
+   "video_id": "vba863089cd06"
+  },
+  {
+   "file": "videos/v785b2baf7ae9.mp4",
+   "file_sha256": "0f47bcf9406fe6a18b2881692d448c2ae5f233240f7d03527fac7e8b1523a337",
+   "profile": "h264_intra_qp",
+   "size_bytes": 583038,
+   "upload_name": "u0f47bcf9406fe6a1.mp4",
+   "video_id": "v785b2baf7ae9"
+  },
+  {
+   "file": "videos/v742b2223cda2.mp4",
+   "file_sha256": "c3fa07f2c3a7c3a4fec4ffa1e3106af6a84a8e5b2694f7d74c310e001a5a28d9",
+   "profile": "h264_intra_qp",
+   "size_bytes": 846462,
+   "upload_name": "uc3fa07f2c3a7c3a4.mp4",
+   "video_id": "v742b2223cda2"
+  },
+  {
+   "file": "videos/ve312546570b2.mp4",
+   "file_sha256": "27e4ef29fbae86de04b177dfaa549b36d5627232a51215714529d63c0194c3ec",
+   "profile": "h264_intra_qp",
+   "size_bytes": 647310,
+   "upload_name": "u27e4ef29fbae86de.mp4",
+   "video_id": "ve312546570b2"
+  },
+  {
+   "file": "videos/vcfcc7c245555.mp4",
+   "file_sha256": "2a7f42bccc4f00f6a90e2dddfcdb61769177e2cbae8b246d3f9666615fe17763",
+   "profile": "h264_intra_qp",
+   "size_bytes": 662464,
+   "upload_name": "u2a7f42bccc4f00f6.mp4",
+   "video_id": "vcfcc7c245555"
+  },
+  {
+   "file": "videos/vae4767064386.mp4",
+   "file_sha256": "0879ad9859266ebd5f0f9ddf1f45667f1b9c5d6ff51a12c88037002e4341a194",
+   "profile": "h264_intra_qp",
+   "size_bytes": 958030,
+   "upload_name": "u0879ad9859266ebd.mp4",
+   "video_id": "vae4767064386"
+  },
+  {
+   "file": "videos/vbd3c2069838b.mp4",
+   "file_sha256": "7f99e084b3d93a4c7834d59e8f0c13bad8081e0827a04cd34e4d16d571425382",
+   "profile": "h264_intra_qp",
+   "size_bytes": 800364,
+   "upload_name": "u7f99e084b3d93a4c.mp4",
+   "video_id": "vbd3c2069838b"
+  },
+  {
+   "file": "videos/vc34d06d608b8.mp4",
+   "file_sha256": "ffc264d6abf0711ec8d5e66085c66615dbbf80c40f4b7befb7910c6ac6ab0f84",
+   "profile": "h264_intra_qp",
+   "size_bytes": 958030,
+   "upload_name": "uffc264d6abf0711e.mp4",
+   "video_id": "vc34d06d608b8"
+  },
+  {
+   "file": "videos/v934de372b869.mp4",
+   "file_sha256": "8c833897d9d81f935eea5554a64366df8f902b1501bc045b7c326ccae3f383a2",
+   "profile": "h264_intra_qp",
+   "size_bytes": 662464,
+   "upload_name": "u8c833897d9d81f93.mp4",
+   "video_id": "v934de372b869"
+  },
+  {
+   "file": "videos/v7581fc7de2e8.mp4",
+   "file_sha256": "9a0a30c02a0b3960252d1604784788f66d3a7d5c1ade1fb84de61149fc24e094",
+   "profile": "h264_intra_qp",
+   "size_bytes": 801786,
+   "upload_name": "u9a0a30c02a0b3960.mp4",
+   "video_id": "v7581fc7de2e8"
+  },
+  {
+   "file": "videos/vf99e505b6fa9.mp4",
+   "file_sha256": "35cf4ca277aafa7944a730815326f6f7a1755d3829ac59f6aa6f80f278037db3",
+   "profile": "h264_intra_qp",
+   "size_bytes": 993246,
+   "upload_name": "u35cf4ca277aafa79.mp4",
+   "video_id": "vf99e505b6fa9"
+  },
+  {
+   "file": "videos/va53606d4974c.mp4",
+   "file_sha256": "2c691c85d574e5b8e01a973d4cb8c1619ad8aaad4f7c62c555de7f29d7555318",
+   "profile": "h264_intra_qp",
+   "size_bytes": 846462,
+   "upload_name": "u2c691c85d574e5b8.mp4",
+   "video_id": "va53606d4974c"
+  },
+  {
+   "file": "videos/v08ffafdf6eab.mp4",
+   "file_sha256": "56a41ed2c78bf2c9972a762b44bc899f158e63b921d1d64506c1bea84c3c8a65",
+   "profile": "h264_intra_qp",
+   "size_bytes": 653881,
+   "upload_name": "u56a41ed2c78bf2c9.mp4",
+   "video_id": "v08ffafdf6eab"
+  },
+  {
+   "file": "videos/vcbb29eab5e03.mp4",
+   "file_sha256": "7e05a24257795fd4a2f675f2f45226a85e3992e591366e8e638bbdcdaf5eba30",
+   "profile": "h264_intra_qp",
+   "size_bytes": 1011142,
+   "upload_name": "u7e05a24257795fd4.mp4",
+   "video_id": "vcbb29eab5e03"
+  },
+  {
+   "file": "videos/vac2e1350e2a6.mp4",
+   "file_sha256": "405b2681c0c6edc720c8eaae800608ebca9fba5d8ae15dd5e337e8c489f3303d",
+   "profile": "h264_intra_qp",
+   "size_bytes": 584652,
+   "upload_name": "u405b2681c0c6edc7.mp4",
+   "video_id": "vac2e1350e2a6"
+  },
+  {
+   "file": "videos/vab70755368d5.mp4",
+   "file_sha256": "07ca3861127a04330c4b601dd4533e3f6b1ce0f3925f07b3adfb699cb1253e3d",
+   "profile": "h264_intra_qp",
+   "size_bytes": 597584,
+   "upload_name": "u07ca3861127a0433.mp4",
+   "video_id": "vab70755368d5"
+  },
+  {
+   "file": "videos/v4194f69835f7.mp4",
+   "file_sha256": "c8f65fc185d60173cfda7b0536e02b4099b249ef3f43b16130d6371c9bed7354",
+   "profile": "h264_intra_qp",
+   "size_bytes": 1011142,
+   "upload_name": "uc8f65fc185d60173.mp4",
+   "video_id": "v4194f69835f7"
+  },
+  {
+   "file": "videos/v4457797a23c9.mp4",
+   "file_sha256": "38f53fe6a3b6f2e9a0943a00870f7e643ba8c217bc23750f85215c7298ab6080",
+   "profile": "h264_intra_qp",
+   "size_bytes": 662464,
+   "upload_name": "u38f53fe6a3b6f2e9.mp4",
+   "video_id": "v4457797a23c9"
+  },
+  {
+   "file": "videos/vd79dbc729794.mp4",
+   "file_sha256": "da2123ecbe8e600651f305831c0703a01668084144652e22403de7f9d6817016",
+   "profile": "h264_intra_qp",
+   "size_bytes": 583038,
+   "upload_name": "uda2123ecbe8e6006.mp4",
+   "video_id": "vd79dbc729794"
+  },
+  {
+   "file": "videos/va06b87fe604e.mp4",
+   "file_sha256": "03906ca2c6fb681a8b920225adf4c0e4be3734b7678bb3b873d873f2040aa6e2",
+   "profile": "h264_intra_qp",
+   "size_bytes": 1011142,
+   "upload_name": "u03906ca2c6fb681a.mp4",
+   "video_id": "va06b87fe604e"
+  },
+  {
+   "file": "videos/vf039eff8dbdd.mp4",
+   "file_sha256": "ebac5587381152054c7798c0f7c85b5ed8cadbcc059208fba0c329ec57e8670a",
+   "profile": "h264_intra_qp",
+   "size_bytes": 588654,
+   "upload_name": "uebac558738115205.mp4",
+   "video_id": "vf039eff8dbdd"
+  },
+  {
+   "file": "videos/vb43b03d080d3.mp4",
+   "file_sha256": "0dc9738cb0bf50be3514b859688f7fee765f2fd64d693e93526b72cec5ee3220",
+   "profile": "h264_intra_qp",
+   "size_bytes": 597584,
+   "upload_name": "u0dc9738cb0bf50be.mp4",
+   "video_id": "vb43b03d080d3"
+  },
+  {
+   "file": "videos/v46acc4d69db0.mp4",
+   "file_sha256": "9c2e767bb8571eeca625c6cff55ec014f71b10957e5d272184181360b5199d2f",
+   "profile": "h264_intra_qp",
+   "size_bytes": 993246,
+   "upload_name": "u9c2e767bb8571eec.mp4",
+   "video_id": "v46acc4d69db0"
+  },
+  {
+   "file": "videos/vaa1b4634b53d.mp4",
+   "file_sha256": "037448b80e239c70e5d64478f8c3d5031b7e31505670f371833e8b9150c3701b",
+   "profile": "h264_intra_qp",
+   "size_bytes": 849150,
+   "upload_name": "u037448b80e239c70.mp4",
+   "video_id": "vaa1b4634b53d"
+  },
+  {
+   "file": "videos/ve18a082e0091.mp4",
+   "file_sha256": "f21b06eee019e9fab32b36325cc3607809397da779221cd045d21fcddbdfba64",
+   "profile": "h264_intra_qp",
+   "size_bytes": 583038,
+   "upload_name": "uf21b06eee019e9fa.mp4",
+   "video_id": "ve18a082e0091"
+  },
+  {
+   "file": "videos/v95b58aa50382.mp4",
+   "file_sha256": "b60d0e241b1026ea12b3ecaf285ae6958c3dcaa4a1d44d90434d9dd7f5bea823",
+   "profile": "h264_intra_qp",
+   "size_bytes": 588654,
+   "upload_name": "ub60d0e241b1026ea.mp4",
+   "video_id": "v95b58aa50382"
+  },
+  {
+   "file": "videos/v904e45eadb6a.mp4",
+   "file_sha256": "8b93d83ea8100f9007f05395d9d4874e9d011447fda328134ccc8c10121d5bbd",
+   "profile": "h264_intra_qp",
+   "size_bytes": 934058,
+   "upload_name": "u8b93d83ea8100f90.mp4",
+   "video_id": "v904e45eadb6a"
+  },
+  {
+   "file": "videos/ve3241695a253.mp4",
+   "file_sha256": "37f67ba7585cf778cee3f7ff40af891ea242e0aa98f3e100aaa048391c9da735",
+   "profile": "h264_intra_qp",
+   "size_bytes": 647310,
+   "upload_name": "u37f67ba7585cf778.mp4",
+   "video_id": "ve3241695a253"
+  },
+  {
+   "file": "videos/v1b881ca6fb97.mp4",
+   "file_sha256": "12a4b82f3a01df065b367d6228a1c38f0242c08239b85ee7082158783e9537f0",
+   "profile": "h264_intra_qp",
+   "size_bytes": 993246,
+   "upload_name": "u12a4b82f3a01df06.mp4",
+   "video_id": "v1b881ca6fb97"
+  },
+  {
+   "file": "videos/v27f8a0e8481a.mp4",
+   "file_sha256": "c17566b245936b2ae0818cbaaeed8c33ed7913ace4bd0beb386073b18a6ecd92",
+   "profile": "h264_intra_qp",
+   "size_bytes": 934058,
+   "upload_name": "uc17566b245936b2a.mp4",
+   "video_id": "v27f8a0e8481a"
+  },
+  {
+   "file": "videos/vf2e570da6cb8.mp4",
+   "file_sha256": "9399a224fab91470d49aca3a0ec3062e6ad77d68714562f04630bc8baa019e61",
+   "profile": "h264_intra_qp",
+   "size_bytes": 653881,
+   "upload_name": "u9399a224fab91470.mp4",
+   "video_id": "vf2e570da6cb8"
+  },
+  {
+   "file": "videos/v4d2102dd7f6f.mp4",
+   "file_sha256": "5440c8fa3a23f8599881cbc7616ce87e64691af4b7da9fd504e6da198b938bf2",
+   "profile": "h264_intra_qp",
+   "size_bytes": 584652,
+   "upload_name": "u5440c8fa3a23f859.mp4",
+   "video_id": "v4d2102dd7f6f"
+  },
+  {
+   "file": "videos/v8ce25f3dae00.mp4",
+   "file_sha256": "8166e7cc6c3e0c573e3f29824d49f1e5d167519a86c059b53e8eb29f8f2c2440",
+   "profile": "h264_intra_qp",
+   "size_bytes": 801786,
+   "upload_name": "u8166e7cc6c3e0c57.mp4",
+   "video_id": "v8ce25f3dae00"
+  },
+  {
+   "file": "videos/v120d134fcd7d.mp4",
+   "file_sha256": "0dab8992db7e057513cb616bd8d8dc5e547d1324cb13282595328ecd4517062a",
+   "profile": "h264_intra_qp",
+   "size_bytes": 801786,
+   "upload_name": "u0dab8992db7e0575.mp4",
+   "video_id": "v120d134fcd7d"
+  },
+  {
+   "file": "videos/v34cf00e2f48e.mp4",
+   "file_sha256": "db55661bf8078a1054662a245f6e1115b8e492212b930fec2900249a7f17b008",
+   "profile": "h264_intra_qp",
+   "size_bytes": 588654,
+   "upload_name": "udb55661bf8078a10.mp4",
+   "video_id": "v34cf00e2f48e"
+  },
+  {
+   "file": "videos/v2c13b173fdd7.mp4",
+   "file_sha256": "32c73fdb458d0eb94d7bdb09028bee849d883f7a6d45f8fcf694e0b0856fdc6f",
+   "profile": "h264_intra_qp",
+   "size_bytes": 582021,
+   "upload_name": "u32c73fdb458d0eb9.mp4",
+   "video_id": "v2c13b173fdd7"
+  },
+  {
+   "file": "videos/vfdc2197df1c8.mp4",
+   "file_sha256": "15370ee268dccd9568aff29ca29f80ea9e6109ed328954f5acfb3c227570b469",
+   "profile": "h264_intra_qp",
+   "size_bytes": 849150,
+   "upload_name": "u15370ee268dccd95.mp4",
+   "video_id": "vfdc2197df1c8"
+  },
+  {
+   "file": "videos/ve3e71410f7fe.mp4",
+   "file_sha256": "c59063ef982112e7a9588a1b463d560672b24b5589d95c1a8bd3ab69d9a0afdd",
+   "profile": "h264_intra_qp",
+   "size_bytes": 597584,
+   "upload_name": "uc59063ef982112e7.mp4",
+   "video_id": "ve3e71410f7fe"
+  },
+  {
+   "file": "videos/v211f428f89a1.mp4",
+   "file_sha256": "3b26e587033cb1a47ef004ed402603e0e738e122da0e351532ad7c314d9509ad",
+   "profile": "h264_intra_qp",
+   "size_bytes": 801786,
+   "upload_name": "u3b26e587033cb1a4.mp4",
+   "video_id": "v211f428f89a1"
+  },
+  {
+   "file": "videos/vf01f8e26217f.mp4",
+   "file_sha256": "f159cbf83b35f19beb4f44526b630013fdf7aeb2e022d2cac5b924f90d7a6ddb",
+   "profile": "h264_intra_qp",
+   "size_bytes": 800364,
+   "upload_name": "uf159cbf83b35f19b.mp4",
+   "video_id": "vf01f8e26217f"
+  },
+  {
+   "file": "videos/veac7b91955a2.mp4",
+   "file_sha256": "c711c13e32db03fae931d9f3595bd024e39d2af09d98a18d005e2307b18639b8",
+   "profile": "h264_intra_qp",
+   "size_bytes": 934058,
+   "upload_name": "uc711c13e32db03fa.mp4",
+   "video_id": "veac7b91955a2"
+  },
+  {
+   "file": "videos/vae16a538d368.mp4",
+   "file_sha256": "732b837c040a0029f405819a4fe94ca73f66016a86ec8351796dd58f9e07a804",
+   "profile": "h264_intra_qp",
+   "size_bytes": 934058,
+   "upload_name": "u732b837c040a0029.mp4",
+   "video_id": "vae16a538d368"
+  },
+  {
+   "file": "videos/v7e4c2c715f77.mp4",
+   "file_sha256": "cedaeaf8ee9609f3939912864710c4eb92e615b0d594bcbf0bd5c0205cb6ee88",
+   "profile": "h264_intra_qp",
+   "size_bytes": 597584,
+   "upload_name": "ucedaeaf8ee9609f3.mp4",
+   "video_id": "v7e4c2c715f77"
+  },
+  {
+   "file": "videos/v7a3e12d31a3c.mp4",
+   "file_sha256": "b7ab34142ada06a91709389dcbad5687277e17a4dc987698885a07197e68adac",
+   "profile": "h264_intra_qp",
+   "size_bytes": 800364,
+   "upload_name": "ub7ab34142ada06a9.mp4",
+   "video_id": "v7a3e12d31a3c"
+  },
+  {
+   "file": "videos/v8d31cd3e385d.mp4",
+   "file_sha256": "01c4852bd7b44a3209b045a564c17d056e0088eba9ae392a8454a1703d119050",
+   "profile": "h264_intra_qp",
+   "size_bytes": 583038,
+   "upload_name": "u01c4852bd7b44a32.mp4",
+   "video_id": "v8d31cd3e385d"
+  },
+  {
+   "file": "videos/v8353f8a87883.mp4",
+   "file_sha256": "9a6c0b1d95de4004dc8fcc25f881aac2355d3abf05340a66862c55ff95e8a014",
+   "profile": "h264_intra_qp",
+   "size_bytes": 800364,
+   "upload_name": "u9a6c0b1d95de4004.mp4",
+   "video_id": "v8353f8a87883"
+  },
+  {
+   "file": "videos/vc99c08aa946c.mp4",
+   "file_sha256": "e63c7ad3dd5b64e194fc796bb29d3e966ab0dffbbd1794668475e413dd10d5b8",
+   "profile": "h264_intra_qp",
+   "size_bytes": 993246,
+   "upload_name": "ue63c7ad3dd5b64e1.mp4",
+   "video_id": "vc99c08aa946c"
+  },
+  {
+   "file": "videos/v17fef654787f.mp4",
+   "file_sha256": "e7530a6eedf64e96422267f57283fe621a6a5c0ef62d73e9b5186b2b0e06c942",
+   "profile": "h264_intra_qp",
+   "size_bytes": 584652,
+   "upload_name": "ue7530a6eedf64e96.mp4",
+   "video_id": "v17fef654787f"
+  },
+  {
+   "file": "videos/v91e6864887d6.mp4",
+   "file_sha256": "8cee53dcfd5bf0e7e1856bf07f06a4e47ea714c536153277399fa96a4c17d40e",
+   "profile": "h264_intra_qp",
+   "size_bytes": 662464,
+   "upload_name": "u8cee53dcfd5bf0e7.mp4",
+   "video_id": "v91e6864887d6"
+  },
+  {
+   "file": "videos/v1d2d39d85d91.mp4",
+   "file_sha256": "b7881e1635ba7bd733328b351aa53578c3fc67c450cb7f7da3b35d64dbb1c679",
+   "profile": "h264_intra_qp",
+   "size_bytes": 1011142,
+   "upload_name": "ub7881e1635ba7bd7.mp4",
+   "video_id": "v1d2d39d85d91"
+  },
+  {
+   "file": "videos/vd62c8c18ff3a.mp4",
+   "file_sha256": "28d4a27bbc1c4aa42d4d6ebec296c62455c7ad7e64810385c5b656fba1b827b1",
+   "profile": "h264_intra_qp",
+   "size_bytes": 588654,
+   "upload_name": "u28d4a27bbc1c4aa4.mp4",
+   "video_id": "vd62c8c18ff3a"
+  }
+ ]
+}

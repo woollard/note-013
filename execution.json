@@ -1,0 +1,14 @@
+{
+  "note13-main": {
+    "executed": true,
+    "note": "The original stages M1, M2 and M3 ran once, on 2026-11-26 (12:40-13:37 UTC); their records are in results/main/m1-m3. This public copy never re-executes them."
+  },
+  "public-smoke": {
+    "approved": false,
+    "note": "Workflow H smoke test (experiment/rerun.py smoke): two video requests to Twelve Labs Pegasus 1.6, billed to your own account. Set to true only for your own run."
+  },
+  "public-rerun-full": {
+    "approved": false,
+    "note": "Workflow H full rerun (experiment/rerun.py full): every request of a frozen plan (main-m1 64, main-m2 64, main-m3 48), billed to your own account. It also needs --confirm."
+  }
+}

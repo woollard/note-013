@@ -1,0 +1,19 @@
+Experiment Note 13 research artifact
+Copyright 2026 David M. Woollard
+
+The source code in this repository is licensed under the Apache License,
+Version 2.0 (see LICENSE). It needs Python, and the original stimulus and
+analysis modules import numpy and Pillow; stimulus regeneration and decoded-
+frame verification call ffmpeg/ffprobe with libx264. These are third-party
+software under their own licenses and are not redistributed here.
+
+Stimuli. The synthetic videos (stimuli/main-v1/videos/*.mp4) and stills
+(stimuli/main-v1/images-v2/) were generated procedurally by the code in
+src/n13 and encoded with ffmpeg/libx264 (H.264). They contain only coloured
+geometric shapes on a grey background.
+
+Model responses. results/main/m1-m3/events.jsonl contain responses generated
+by Twelve Labs' Pegasus 1.6 (model identifier pegasus1.6) through the Twelve
+Labs API, recorded on 2026-11-26 for research reproducibility. Twelve Labs and
+Pegasus are names of Twelve Labs, Inc.; this repository is not affiliated with
+or endorsed by Twelve Labs. No Twelve Labs software is included.

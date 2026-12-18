@@ -1,0 +1,35 @@
+{
+ "plan_dir": "/Users/davidwoollard/Desktop/work/note13-order-of-things/plans/main-m2",
+ "checks": {
+  "I1_no_answer_fields_in_plan": true,
+  "I2_files_match_hashes": true,
+  "I3_answer_key_consistent": true,
+  "I4_pairs_verified_at_build": true,
+  "I5_pair_members_matched": true,
+  "I6_interior_endpoints_identical": true,
+  "I7_image_control_v2": true,
+  "M1_required_decoded_endpoint_oracle_checks": true,
+  "M2_stage_membership_matches_manifest": true,
+  "M3_no_duplicate_requests": true,
+  "M4_pair_members_not_adjacent": true,
+  "M5_complete_pairs": true
+ },
+ "plan_sha256": "4f18aeaf79ac2be9d41c4d0481bd931df9335d44ccf788ea9a7e5aefa43f60c3",
+ "n_pairs": 32,
+ "image_order_vs_time": [],
+ "ok": true,
+ "failures": {
+  "files": [],
+  "answer_key": [],
+  "pairs": [],
+  "match": [],
+  "I5": [],
+  "I6": [],
+  "I7": []
+ },
+ "n_requests": 64,
+ "n_video_requests": 64,
+ "video_seconds": 768.0,
+ "all_ok": true,
+ "failures_main": []
+}

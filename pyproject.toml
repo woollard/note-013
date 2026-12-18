@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "note-013"
+version = "1.0.0"
+description = "Research artifact for Experiment Note 13: The Order of Things: Counterfactual Temporal Sensitivity in Pegasus 1.6"
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "David M. Woollard" }]
+requires-python = ">=3.12"
+# The independent verifier (workflow B) uses the standard library only. The original analysis modules
+# import numpy and Pillow transitively, so workflow A needs them: the versions used originally.
+dependencies = ["numpy==2.5.1", "Pillow==12.3.0"]
+
+# Stimulus regeneration and decoded verification additionally need ffmpeg/ffprobe with libx264 (not a Python
+# package; byte-identical output was established with ffmpeg 8.0.1 and x264 r3222). The API rerun uses the
+# standard library's urllib: there is no SDK dependency.
+
+[project.urls]
+Note = "https://labs.standard.ai/notes/Note-13.pdf"
+Repository = "https://github.com/woollard/note-013"
+
+[tool.setuptools]
+packages = []

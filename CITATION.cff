@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or data, please cite the technical note it
+  accompanies (preferred citation below) and this repository.
+type: software
+title: >-
+  Experiment Note 13 research artifact: The Order of Things: Counterfactual
+  Temporal Sensitivity in Pegasus 1.6
+abstract: >-
+  The frozen experiment of Experiment Note 13: the synthetic scene generator
+  and counterfactual pair constructor (rise, region and pulse events), the
+  intra-frame H.264 encoding, decoded-frame multiset and endpoint
+  verification, the independent pixel oracle, the frozen protocol and the
+  scene-level analysis amendment, the 102 submitted videos and 480 image-
+  control stills, the request plans and all 176 recorded responses of Twelve
+  Labs Pegasus 1.6, the original analyses and independent verifier, and
+  offline tools that reproduce every value reported in the note.
+authors:
+  - family-names: Woollard
+    given-names: David M.
+repository-code: "https://github.com/woollard/note-013"
+license: Apache-2.0
+version: 1.0.0
+keywords:
+  - experimental-notes
+  - video understanding
+  - temporal reasoning
+  - counterfactual evaluation
+  - synthetic stimuli
+  - model evaluation
+preferred-citation:
+  type: report
+  title: "The Order of Things: Counterfactual Temporal Sensitivity in Pegasus 1.6"
+  authors:
+    - family-names: Woollard
+      given-names: David M.
+      affiliation: Standard AI
+  collection-title: Experiment Notes
+  number: "13"
+  year: 2026
+  month: 12
+  url: "https://labs.standard.ai/notes/Note-13.pdf"
